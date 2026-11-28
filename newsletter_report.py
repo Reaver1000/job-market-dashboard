@@ -1,8 +1,9 @@
 """Generate the daily two-tier 'remote jobs outside the US' digest.
 
-Free tier: the top 20 NEW postings from today's sweep, chosen for region spread and
+Free tier: the top 10 NEW postings from today's sweep, chosen for region spread and
 pay-marked first. A sent-roles ledger removes anything that appeared in an earlier
-issue. Paid tier: every new role from the same sweep, plus the full snapshot CSV.
+issue. Paid tier: every new role plus every still-active remote role, plus the full
+snapshot CSV.
 
 Outputs:
   data/newsletter_YYYY-MM-DD.md        combined post with a PAYWALL marker
@@ -20,7 +21,7 @@ from datetime import date, datetime
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
-FREE_CAP = 20
+FREE_CAP = 10
 
 REGION_RULES = [
     ("United States", r"united states|\busa\b|u\.s\.|\bus\b|\bamerica\b|new york|san francisco|los angeles|chicago|boston|austin|seattle|denver|atlanta|dallas|miami|philadelphia|phoenix|houston|washington"),
@@ -225,8 +226,9 @@ def main():
 
     full_rows = dedupe_rows(eligible(today_path, date.today()))
     sent = load_sent()
-    paid_rows = [entry for entry in full_rows if "|".join(role_key(entry[0])) not in sent]
-    free_rows = pick_free(paid_rows)
+    new_rows = [entry for entry in full_rows if "|".join(role_key(entry[0])) not in sent]
+    free_rows = pick_free(new_rows)
+    paid_rows = full_rows
 
     full_path = os.path.join(DATA, "newsletter_full_%s.csv" % today)
     with open(full_path, "w", encoding="utf-8", newline="") as f:
@@ -247,8 +249,6 @@ def main():
 
     full_url = ("https://raw.githubusercontent.com/Reaver1000/job-market-dashboard/"
                 "main/data/newsletter_full_%s.csv" % today)
-    n_pay_shown = sum(1 for e in paid_rows if e[4]) + sum(1 for e in free_rows if e[4])
-
     head = "# Remote jobs outside the US, %s" % date.today().strftime("%B %d, %Y")
     method_note = ""
     if today == "2026-11-27":
@@ -257,27 +257,28 @@ def main():
             "implementation, solutions, support and data roles. The lower count is methodology, "
             "not the market."
         )
+    n_pay_shown = sum(1 for e in paid_rows if e[4])
     intro_free = (
-        "The shortlist below is today's free %d. Subscribers get every new role from each sweep: "
-        "today that is **%d new remote postings outside the US**, every posting linking to the original advert, "
-        "pay shown where the ad shows it. "
+        "The shortlist below is today's free %d. Subscribers get every still-active remote role "
+        "outside the US: that is **%d roles today, including %d new**, every posting linking to the "
+        "original advert, pay shown where the ad shows it. "
         "Generated from [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily)."
-        % (len(free_rows), len(paid_rows))
+        % (len(free_rows), len(paid_rows), len(new_rows))
     )
 
     free_body = render(free_rows, with_headers=False)
     combined = [
         head, "", intro_free, "",
         *([method_note, ""] if method_note else []),
-        "## Today's free shortlist (%d)" % len(free_rows), "",
+        "## Today's free shortlist (%d new)" % len(free_rows), "",
         free_body.rstrip(),
         "",
         "=== PAYWALL: everything below goes in the paid section ===",
         "",
-        "## Every new role from this sweep (%d postings)" % len(paid_rows), "",
+        "## All still-active roles (%d postings, %d new today)" % (len(paid_rows), len(new_rows)), "",
         render(paid_rows, with_headers=True).rstrip(),
         "",
-        "Full snapshot CSV, all %d roles including carryovers: %s" % (len(full_rows), full_url),
+        "Full snapshot CSV, all %d roles: %s" % (len(full_rows), full_url),
         "",
         "---",
         "Method: [remote-job-engine](https://github.com/Reaver1000/remote-job-engine) sweeps 80+ public sources. "
@@ -293,8 +294,8 @@ def main():
     free_only = [
         head, "",
         "The daily free shortlist: %d new remote postings outside the US. "
-        "Subscribers to the newsletter get every new role from each sweep (%d new today). "
-        % (len(free_rows), len(paid_rows)),
+        "Subscribers to the newsletter get every still-active remote role, %d today including %d new. "
+        % (len(free_rows), len(paid_rows), len(new_rows)),
         *([method_note, ""] if method_note else []),
         "", "## Free shortlist (%s)" % today, "",
         free_body.rstrip(),
@@ -309,7 +310,7 @@ def main():
     with open(os.path.join(DATA, "newsletter_free_%s.md" % today), "w", encoding="utf-8") as f:
         f.write("\n".join(free_only))
 
-    for entry in paid_rows:
+    for entry in new_rows:
         row = entry[0]
         key = "|".join(role_key(row))
         sent.setdefault(key, {
@@ -319,7 +320,7 @@ def main():
         })
     save_sent(sent)
 
-    print("new roles: %d | full snapshot: %d | free: %d" % (len(paid_rows), len(full_rows), len(free_rows)))
+    print("new roles: %d | all still active: %d | free: %d" % (len(new_rows), len(paid_rows), len(free_rows)))
     print("pay-marked across both: %d" % n_pay_shown)
     print("wrote newsletter_%s.md, newsletter_free_%s.md, newsletter_full_%s.csv" % (today, today, today))
 
