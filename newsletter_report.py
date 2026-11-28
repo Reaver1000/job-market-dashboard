@@ -2,8 +2,8 @@
 
 Free tier: the top 10 NEW postings from today's sweep, chosen for region spread and
 pay-marked first. A sent-roles ledger removes anything that appeared in an earlier
-issue. Paid tier: every new role plus every still-active remote role, plus the full
-snapshot CSV.
+issue. Paid tier: every new role plus every still-active remote role. The paid list
+stays inside the paywalled post.
 
 Outputs:
   data/newsletter_YYYY-MM-DD.md        combined post with a PAYWALL marker
@@ -247,8 +247,6 @@ def main():
                 "pay_shown": "yes" if pay else "",
             })
 
-    full_url = ("https://raw.githubusercontent.com/Reaver1000/job-market-dashboard/"
-                "main/data/newsletter_full_%s.csv" % today)
     head = "# Remote jobs outside the US, %s" % date.today().strftime("%B %d, %Y")
     method_note = ""
     if today == "2026-11-27":
@@ -277,8 +275,6 @@ def main():
         "",
         "## All still-active roles (%d postings, %d new today)" % (len(paid_rows), len(new_rows)), "",
         render(paid_rows, with_headers=True).rstrip(),
-        "",
-        "Full snapshot CSV, all %d roles: %s" % (len(full_rows), full_url),
         "",
         "---",
         "Method: [remote-job-engine](https://github.com/Reaver1000/remote-job-engine) sweeps 80+ public sources. "
