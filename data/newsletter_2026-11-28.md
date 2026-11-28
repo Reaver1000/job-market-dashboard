@@ -1,11 +1,11 @@
 # Remote jobs outside the US, November 28, 2026
 
-The shortlist below is today's free 20. Subscribers get the full list with every sweep: today that is **369 fresh remote postings outside the US**, every posting linking to the original advert, pay shown where the ad shows it. Generated from [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily).
+The shortlist below is today's free 20. Subscribers get the full list with every sweep: today that is **345 fresh remote postings outside the US**, every posting linking to the original advert, pay shown where the ad shows it. Generated from [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily).
 
 ## Today's free shortlist (20)
 
 - **BC Support Consultant Fully Remote Up to £50,000** @ Pearson Carter [pay shown] (United Kingdom, posted 2026-11-24) - https://www.adzuna.co.uk/jobs/details/5976663338
-- **Software Engineer (L2) SuperNetwork** @ Twilio (Remote, worldwide, posted 2026-11-27) - https://job-boards.greenhouse.io/twilio/jobs/8405807
+- **Expert Talent Pool Associate, AI Feedback and Alignment** @ clera (Remote, worldwide, posted 2026-11-27) - https://jobs.ashbyhq.com/clera/b2967c3a-9c4d-4567-8f98-d9e60565db3b
 - **Senior Consultant ERP | Warenwirtschaft, Logistik | bis 60% Home Office, bis 99.000 € (mwd)** @ Vesterling AG [pay shown] (Germany, posted 2026-11-27) - https://de.linkedin.com/jobs/view/senior-consultant-erp-warenwirtschaft-logistik-bis-60%25-home-office-bis-99-000-%e2%82%ac-mwd-at-vesterling-ag-4314605589
 - **DevOps Engineer (Observability)** @ Twilio (Europe, posted 2026-11-27) - https://job-boards.greenhouse.io/twilio/jobs/8108771
 - **Applications Engineer 2** @ Twilio (APAC, posted 2026-11-27) - https://job-boards.greenhouse.io/twilio/jobs/7781659
@@ -14,7 +14,7 @@ The shortlist below is today's free 20. Subscribers get the full list with every
 - **P2P Regional Operations - Africa** @ Bybit (Africa, posted 2026-11-25) - https://job-boards.eu.greenhouse.io/bybit/jobs/5029234101
 - **Global Mobility & Immigration Specialist** @ Remote People (EMEA, posted 2026-11-27) - https://job-boards.eu.greenhouse.io/remotepeople/jobs/5054226101
 - **Forward Deployed Engineer – Ship AI into Enterprise Operations | UK / London | £160k+ Equity** @ Fullstack Talents | IT Talent Solutions [pay shown] (United Kingdom, posted 2026-11-23) - https://recruiterflow.com/fullstacktalents/jobs/285
-- **Expert Talent Pool Associate, AI Feedback and Alignment** @ clera (Remote, worldwide, posted 2026-11-27) - https://jobs.ashbyhq.com/clera/b2967c3a-9c4d-4567-8f98-d9e60565db3b
+- **Data Operations Associate, Expert Talent Pool** @ clera (Remote, worldwide, posted 2026-11-27) - https://jobs.ashbyhq.com/clera/899eafad-72c7-4423-8bad-dfc077df3774
 - **(Junior) Sales Manager B2B / Telesales - mit Home Office (d/m/w)** @ AUTO1 Group (Germany, posted 2026-11-27) - https://job-boards.eu.greenhouse.io/auto1group/jobs/5031348101
 - **Payroll Tax and Compliance Analyst** @ Twilio (Europe, posted 2026-11-27) - https://job-boards.greenhouse.io/twilio/jobs/8265268
 - **Machine Learning Engineer (L3)** @ Twilio (APAC, posted 2026-11-27) - https://job-boards.greenhouse.io/twilio/jobs/8258587
@@ -23,34 +23,22 @@ The shortlist below is today's free 20. Subscribers get the full list with every
 - **Database Administrator** @ HiredBuddy (Africa, posted 2026-11-23) - https://www.linkedin.com/jobs/view/4493176461
 - **Platform Engineer - Database** @ supabase (EMEA, posted 2026-11-26) - https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9
 - **Director, Professional Services** @ Abnormal (United Kingdom, posted 2026-11-28) - https://www.adzuna.co.uk/jobs/details/5981241417
-- **Data Operations Associate, Expert Talent Pool** @ clera (Remote, worldwide, posted 2026-11-27) - https://jobs.ashbyhq.com/clera/899eafad-72c7-4423-8bad-dfc077df3774
+- **Italian Sales Intern** @ clera (Remote, worldwide, posted 2026-11-27) - https://jobs.ashbyhq.com/clera/977262c5-32f1-4140-96d0-c99af8bd7bf6
 
 === PAYWALL: everything below goes in the paid section ===
 
-## The full list from this sweep (369 postings)
+## The full list from this sweep (345 postings)
 
-## United Kingdom (92)
+## United Kingdom (83)
 
-- **Community Manager – French Speaking (12-Month Contract)** @ Reddit
-  Remote - United Kingdom | posted 2026-11-23 - https://job-boards.greenhouse.io/reddit/jobs/8143677
-- **Engineering Manager, Ads Product Catalogs** @ Reddit
-  Remote - United Kingdom | posted 2026-11-23 - https://job-boards.greenhouse.io/reddit/jobs/8330450
 - **Growth Manager (Contract)** @ Reddit
   Remote - United Kingdom | posted 2026-11-25 - https://job-boards.greenhouse.io/reddit/jobs/8143702
 - **International Payroll Analyst** @ Reddit
   Remote - United Kingdom | posted 2026-11-27 - https://job-boards.greenhouse.io/reddit/jobs/8234154
 - **Manager, EMEA Community (Contract)** @ Reddit
   Remote - United Kingdom | posted 2026-11-23 - https://job-boards.greenhouse.io/reddit/jobs/8318010
-- **Staff Machine Learning Engineer, Ads Foundational Representations** @ Reddit
-  Remote - United Kingdom | posted 2026-11-23 - https://job-boards.greenhouse.io/reddit/jobs/8018513
-- **Certificate Authority Program Steward** @ Mozilla
-  Remote UK | posted 2026-11-25 - https://job-boards.greenhouse.io/mozilla/jobs/8417059
 - **Contract Senior Data Analyst, Firefox** @ Mozilla
   Remote UK | posted 2026-11-24 - https://job-boards.greenhouse.io/mozilla/jobs/8324476
-- **Contract Senior Software Engineer, Firefox** @ Mozilla
-  Remote UK | posted 2026-11-24 - https://job-boards.greenhouse.io/mozilla/jobs/8287980
-- **Contract Staff Software Engineer, Firefox** @ Mozilla
-  Remote UK | posted 2026-11-24 - https://job-boards.greenhouse.io/mozilla/jobs/8324517
 - **New Business Account Executive** @ Twilio
   Remote - United Kingdom | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8385420
 - **New Business Account Executive (French speaker)** @ Twilio
@@ -71,8 +59,6 @@ The shortlist below is today's free 20. Subscribers get the full list with every
   Remote - UK, Spain, Ireland | posted 2026-11-26 - https://job-boards.greenhouse.io/twilio/jobs/8405811
 - **Senior Strategic Account Executive (French Speaker)** @ Twilio
   Remote - United Kingdom | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8157507
-- **Strategic Account Executive** @ Twilio
-  Remote - United Kingdom | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8160532
 - **Strategic Account Executive 3 (Central EMEA)** @ Twilio
   Remote - UK, Spain, Ireland | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8405815
 - **Concierge Specialist III** @ Coinbase
@@ -93,8 +79,6 @@ The shortlist below is today's free 20. Subscribers get the full list with every
   Remote Ireland; Remote, Austria; Remote, France; Remote, Ger | posted 2026-11-23 - https://job-boards.greenhouse.io/gitlab/jobs/8936153002
 - **Manager, Software Engineering** @ Affirm
   Remote UK | posted 2026-11-24 - https://job-boards.greenhouse.io/affirm/jobs/8199288003
-- **Senior Software Engineer, Fullstack (International Accelerator)** @ Affirm
-  Remote UK | posted 2026-11-27 - https://job-boards.greenhouse.io/affirm/jobs/7827039003
 - **Account Executive** @ Lokalise
   Remote role Latvia; Remote role Spain; Remote role United Ki | posted 2026-11-26 - https://lokalise.com/job
 - **Head of Compliance Advisory - Payments and Mobile, (12 month fixed term contract)** @ Monzo
@@ -113,8 +97,6 @@ The shortlist below is today's free 20. Subscribers get the full list with every
   Abu Dhabi, UAE; APAC - Remote; Dubai, UAE; Europe - Remote;  | posted 2026-11-25 - https://job-boards.eu.greenhouse.io/bybit/jobs/5025343101
 - **Senior Learning & Development Director** @ Bybit
   Abu Dhabi, UAE; APAC - Remote; Dubai, UAE; Europe - Remote;  | posted 2026-11-25 - https://job-boards.eu.greenhouse.io/bybit/jobs/5025345101
-- **Email Deliverability Consultant** @ Braze
-  Remote - UK | posted 2026-11-27 - https://job-boards.greenhouse.io/braze/jobs/8416593
 - **Mid-Market Sales Leader EMEA (Remote)** @ n8n
   United Kingdom | posted 2026-11-25 - https://jobs.ashbyhq.com/n8n/69d7e8c9-84ce-40e3-b3c5-0ba04ab1bdd3
 - **Salesforce Lead Consultant** @ AspireCRM
@@ -216,28 +198,18 @@ The shortlist below is today's free 20. Subscribers get the full list with every
 - **Junior Business Analyst (Remote UK)** @ CV-BRIDGE LTD
   Greater London, England, United Kingdom | posted 2026-11-27 - https://uk.linkedin.com/jobs/view/junior-business-analyst-remote-uk-at-cv-bridge-ltd-4495077453
 
-## Germany (65)
+## Germany (60)
 
 - **(Junior) Sales Manager B2B / Telesales - mit Home Office (d/m/w)** @ AUTO1 Group
   HQ Berlin - Bergmannstr 214|Bergmannstr, 72|10961|Berlin|Ger | posted 2026-11-27 - https://job-boards.eu.greenhouse.io/auto1group/jobs/5031348101
-- **Certificate Authority Program Steward** @ Mozilla
-  Remote Germany | posted 2026-11-24 - https://job-boards.greenhouse.io/mozilla/jobs/8259822
-- **Contract Senior Data Analyst, Firefox** @ Mozilla
-  Remote Germany | posted 2026-11-24 - https://job-boards.greenhouse.io/mozilla/jobs/8324482
-- **Contract Senior Software Engineer, Firefox** @ Mozilla
-  Remote Germany | posted 2026-11-24 - https://job-boards.greenhouse.io/mozilla/jobs/8287978
 - **Contract Staff Software Engineer, Firefox** @ Mozilla
   Remote Germany | posted 2026-11-24 - https://job-boards.greenhouse.io/mozilla/jobs/8247430
-- **Senior Solutions Engineer (DACH), Firefox Enterprise** @ Mozilla
-  Remote Germany | posted 2026-11-23 - https://job-boards.greenhouse.io/mozilla/jobs/7921645
 - **Enterprise Sales Engineer - Germany** @ Datadog
   Germany, Remote | posted 2026-11-26 - https://careers.datadoghq.com/detail/8414434
 - **Country Manager, Germany** @ Bybit
   Germany - Remote | posted 2026-11-25 - https://job-boards.eu.greenhouse.io/bybit/jobs/4918264101
 - **(Senior) Sales Manager (f/m/d) - North Germany** @ forto
   Remote Germany | posted 2026-11-24 - https://jobs.ashbyhq.com/forto/7286924c-5d23-4cb6-abcb-3fb55984d07c
-- **Email Deliverability Consultant** @ Braze
-  Remote - Germany | posted 2026-11-27 - https://job-boards.greenhouse.io/braze/jobs/8416592
 - **Senior Solutions Engineer (Remote Europe)** @ n8n
   Berlin, Germany | posted 2026-11-26 - https://jobs.ashbyhq.com/n8n/92208273-951b-4388-935b-037624fe1725
 - **Senior Customer Success Manager - German Speaking (Remote)** @ n8n
@@ -349,7 +321,7 @@ The shortlist below is today's free 20. Subscribers get the full list with every
 - **Remote Disponent / Personaleinsatzplaner (m/w/d) in Norddeutschland** @ DPS - Das Prüfunternehmen
   Erkrath, North Rhine-Westphalia, Germany | posted 2026-11-23 - https://de.linkedin.com/jobs/view/remote-disponent-personaleinsatzplaner-m-w-d-in-norddeutschland-at-dps-das-pr%c3%bcfunternehmen-4493669037
 
-## Europe (50)
+## Europe (49)
 
 - **Community Manager, Dutch Speaking (Contract)** @ Reddit
   Remote - The Netherlands | posted 2026-11-23 - https://job-boards.greenhouse.io/reddit/jobs/8275952
@@ -409,8 +381,6 @@ The shortlist below is today's free 20. Subscribers get the full list with every
   Remote - Poland | posted 2026-11-25 - https://jobs.dropbox.com/listing/6333181
 - **Technical Architect** @ Dropbox
   Remote - Ireland | posted 2026-11-25 - https://jobs.dropbox.com/listing/8359352
-- **Staff Software Engineer** @ Wrike
-  Poland - Remote | posted 2026-11-25 - https://job-boards.greenhouse.io/wrike/jobs/4719807005
 - **[EU] Business Development Specialist, France** @ Bybit
   France - Remote | posted 2026-11-25 - https://job-boards.eu.greenhouse.io/bybit/jobs/5024572101
 - **[EU] Business Development Specialist, Poland** @ Bybit
@@ -459,7 +429,7 @@ The shortlist below is today's free 20. Subscribers get the full list with every
 - **Platform Engineer - Database** @ supabase
   Remote, EMEA | posted 2026-11-26 - https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9
 
-## Canada (33)
+## Canada (31)
 
 - **Senior Machine Learning Engineer** @ Reddit
   Remote - Ontario, Canada | posted 2026-11-23 - https://job-boards.greenhouse.io/reddit/jobs/6960833
@@ -473,8 +443,6 @@ The shortlist below is today's free 20. Subscribers get the full list with every
   Remote - British Columbia, Canada | posted 2026-11-27 - https://job-boards.greenhouse.io/reddit/jobs/8103609
 - **Staff Data Scientist, Marketing** @ Reddit
   Remote - Ontario, Canada | posted 2026-11-27 - https://job-boards.greenhouse.io/reddit/jobs/7931000
-- **Certificate Authority Program Steward** @ Mozilla
-  Remote Canada | posted 2026-11-25 - https://job-boards.greenhouse.io/mozilla/jobs/8417094
 - **Senior Associate, Strategic Finance** @ Mozilla
   Remote Canada | posted 2026-11-23 - https://job-boards.greenhouse.io/mozilla/jobs/8386459
 - **Senior Staff Partnerships Lead, Gaming** @ Mozilla
@@ -517,8 +485,6 @@ The shortlist below is today's free 20. Subscribers get the full list with every
   Remote - Canada: Select locations | posted 2026-11-25 - https://jobs.dropbox.com/listing/8177610
 - **Security Engineer, IAM** @ Dropbox
   Remote - Canada: Select locations | posted 2026-11-25 - https://jobs.dropbox.com/listing/8328537
-- **Senior Client Platform Engineer, Endpoint Platform & Automation** @ Dropbox
-  Remote - Canada: Select locations | posted 2026-11-25 - https://jobs.dropbox.com/listing/8356942
 - **Senior Corporate Enterprise Platform Engineer, Windows** @ Dropbox
   Remote - Canada: Select locations | posted 2026-11-25 - https://jobs.dropbox.com/listing/8280094
 - **Senior Oracle Functional Lead - Record to Report** @ Dropbox
@@ -528,14 +494,12 @@ The shortlist below is today's free 20. Subscribers get the full list with every
 - **Senior Manager, Controller** @ rewind
   Canada - remote | posted 2026-11-24 - https://jobs.ashbyhq.com/rewind/c68f34f2-242f-4af3-8db6-73455f6d5040
 
-## APAC (35)
+## APAC (33)
 
 - **Applications Engineer 2** @ Twilio
   Remote - India | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/7781659
 - **Machine Learning Engineer (L3)** @ Twilio
   Remote - India | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8258587
-- **New Business Account Executive** @ Twilio
-  Remote - Japan | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8125581
 - **Onboarding Operations Specialist 1** @ Twilio
   Remote - India | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8261279
 - **Personalized Support Engineer** @ Twilio
@@ -558,8 +522,6 @@ The shortlist below is today's free 20. Subscribers get the full list with every
   Remote - Singapore | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8114393
 - **Staff Machine Learning Engineer (L4)** @ Twilio
   Remote - India | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8258593
-- **Staff, Software Engineer (L4)** @ Twilio
-  Remote - India | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8319434
 - **Staff, Technical Account Manager** @ Twilio
   Remote - India | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8385881
 - **Strategic Account Executive** @ Twilio
@@ -601,7 +563,7 @@ The shortlist below is today's free 20. Subscribers get the full list with every
 - **Field Marketing Manager, ASEAN** @ temporal
   Singapore (Remote) | posted 2026-11-23 - https://jobs.ashbyhq.com/temporal/823d280d-e52e-4671-9d34-14011ef7fe16
 
-## LATAM (21)
+## LATAM (17)
 
 - **Strategic Account Executive** @ Datadog
   Colombia, Remote | posted 2026-11-25 - https://careers.datadoghq.com/detail/8356637
@@ -609,8 +571,6 @@ The shortlist below is today's free 20. Subscribers get the full list with every
   Remote - Mexico | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8261245
 - **Executive Assistant 3** @ Twilio
   Remote - Colombia | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8281950
-- **Personalized Support Engineer 2** @ Twilio
-  Remote - Colombia | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8406763
 - **Personalized Support Manager** @ Twilio
   Remote - Colombia | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8366792
 - **Principal Presales Engineer, Product Specialist** @ Twilio
@@ -621,22 +581,16 @@ The shortlist below is today's free 20. Subscribers get the full list with every
   Remote - Colombia | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8379039
 - **Technical Account Manager 3** @ Twilio
   Remote - Colombia | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8028958
-- **Technical Support Engineer 2** @ Twilio
-  Remote - Colombia | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8383319
 - **Technical Support Expert 2** @ Twilio
   Remote - Colombia | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8280711
 - **Application Security Engineer** @ Dropbox
   Remote - Mexico | posted 2026-11-25 - https://jobs.dropbox.com/listing/8328516
 - **Backend Product Software Engineer** @ Dropbox
   Remote - Mexico | posted 2026-11-25 - https://jobs.dropbox.com/listing/7752226
-- **Full Stack Product Software Engineer** @ Dropbox
-  Remote - Mexico | posted 2026-11-25 - https://jobs.dropbox.com/listing/7172839
 - **Infrastructure Software Engineer** @ Dropbox
   Remote - Mexico | posted 2026-11-25 - https://jobs.dropbox.com/listing/7172713
 - **Security Engineer, Offensive Security** @ Dropbox
   Remote - Mexico | posted 2026-11-25 - https://jobs.dropbox.com/listing/8328573
-- **Senior Atlassian Cloud Engineer, Jira Service Management** @ Dropbox
-  Remote - Mexico | posted 2026-11-25 - https://jobs.dropbox.com/listing/8328519
 - **Senior Security Engineer, Offensive Security** @ Dropbox
   Remote - Mexico | posted 2026-11-25 - https://jobs.dropbox.com/listing/8328561
 - **Business Development Specialist** @ Bybit
@@ -655,14 +609,12 @@ The shortlist below is today's free 20. Subscribers get the full list with every
 - **Database Administrator** @ HiredBuddy
   Egypt | posted 2026-11-23 - https://www.linkedin.com/jobs/view/4493176461
 
-## Remote, worldwide (68)
+## Remote, worldwide (67)
 
 - **Senior Solutions Engineer (DACH), Firefox Enterprise** @ Mozilla
   Remote | posted 2026-11-23 - https://job-boards.greenhouse.io/mozilla/jobs/7921523
 - **Staff Marketing Data Scientist** @ Mozilla
   Remote | posted 2026-11-25 - https://job-boards.greenhouse.io/mozilla/jobs/8265662
-- **Software Engineer (L2) SuperNetwork** @ Twilio
-  Remote - Estonia | posted 2026-11-27 - https://job-boards.greenhouse.io/twilio/jobs/8405807
 - **Curriculum Manager - Cyber Security** @ DataCamp
   Remote | posted 2026-11-24 - https://job-boards.greenhouse.io/datacamp/jobs/8401848
 - **Customer Enablement Manager** @ Asana

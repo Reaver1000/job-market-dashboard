@@ -136,11 +136,12 @@ def pick_free(rows, cap=FREE_CAP):
 
 
 def dedupe_rows(rows):
-    """Drop the same role arriving through different boards.
+    """Drop the same role arriving through different boards or locations.
 
     The snapshot dedupes by URL, so one advert can still appear once per
-    aggregator. Key on the normalised title, company and region, which keeps
-    genuinely different locations while removing the obvious repeats.
+    aggregator or once per location. Key on the normalised title and company,
+    keep the first occurrence, and drop the repeats. A role that is genuinely
+    open in three countries is still one job for the reader.
     """
     seen = set()
     out = []
@@ -148,7 +149,7 @@ def dedupe_rows(rows):
         row, _, _, region, _ = entry
         title = re.sub(r"[^a-z0-9]+", " ", (row.get("title") or "").lower()).strip()
         company = re.sub(r"[^a-z0-9]+", " ", (row.get("company") or "").lower()).strip()
-        key = (title, company, region)
+        key = (title, company)
         if key in seen:
             continue
         seen.add(key)
