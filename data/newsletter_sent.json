@@ -13138,5 +13138,670 @@
   "title": "Customer Support | Remote",
   "company": "Rextons",
   "first_sent": "2026-11-30"
+ },
+ "senior software engineer installer updater|mozilla": {
+  "title": "Senior Software Engineer, Installer/Updater",
+  "company": "Mozilla",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer windows enterprise|mozilla": {
+  "title": "Senior Software Engineer, Windows/Enterprise",
+  "company": "Mozilla",
+  "first_sent": "2026-12-01"
+ },
+ "staff security grc engineer|mozilla": {
+  "title": "Staff Security GRC Engineer",
+  "company": "Mozilla",
+  "first_sent": "2026-12-01"
+ },
+ "staff software engineer windows enterprise|mozilla": {
+  "title": "Staff Software Engineer, Windows/Enterprise",
+  "company": "Mozilla",
+  "first_sent": "2026-12-01"
+ },
+ "backend engineer go primitives workflow engine|gitlab": {
+  "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+  "company": "GitLab",
+  "first_sent": "2026-12-01"
+ },
+ "intermediate backend engineer abuse engineering|gitlab": {
+  "title": "Intermediate Backend Engineer, Abuse Engineering",
+  "company": "GitLab",
+  "first_sent": "2026-12-01"
+ },
+ "manager sales recruiting apj|gitlab": {
+  "title": "Manager, Sales Recruiting (APJ)",
+  "company": "GitLab",
+  "first_sent": "2026-12-01"
+ },
+ "manager smb regional sales|gitlab": {
+  "title": "Manager, SMB Regional Sales",
+  "company": "GitLab",
+  "first_sent": "2026-12-01"
+ },
+ "senior contracts manager commercial emea|gitlab": {
+  "title": "Senior Contracts Manager, Commercial (EMEA)",
+  "company": "GitLab",
+  "first_sent": "2026-12-01"
+ },
+ "junior sales manager 100 remote d m w|auto1 group": {
+  "title": "(Junior) Sales Manager - 100% Remote (d/m/w)",
+  "company": "AUTO1 Group",
+  "first_sent": "2026-12-01"
+ },
+ "mitarbeiter im vertrieb keine kaltakquise fully remote d m w|auto1 group": {
+  "title": "Mitarbeiter im Vertrieb - keine Kaltakquise, fully remote (d/m/w)",
+  "company": "AUTO1 Group",
+  "first_sent": "2026-12-01"
+ },
+ "director latam carrier relations|twilio": {
+  "title": "Director, LATAM Carrier Relations",
+  "company": "Twilio",
+  "first_sent": "2026-12-01"
+ },
+ "director supplier relations apac|twilio": {
+  "title": "Director, Supplier Relations APAC",
+  "company": "Twilio",
+  "first_sent": "2026-12-01"
+ },
+ "fraud specialist supplier operations governance|twilio": {
+  "title": "Fraud Specialist, Supplier Operations & Governance",
+  "company": "Twilio",
+  "first_sent": "2026-12-01"
+ },
+ "senior account executive|twilio": {
+  "title": "Senior Account Executive",
+  "company": "Twilio",
+  "first_sent": "2026-12-01"
+ },
+ "senior accounting manager|twilio": {
+  "title": "Senior Accounting Manager",
+  "company": "Twilio",
+  "first_sent": "2026-12-01"
+ },
+ "senior manager customer success|twilio": {
+  "title": "Senior Manager, Customer Success",
+  "company": "Twilio",
+  "first_sent": "2026-12-01"
+ },
+ "senior manager strategic accounts|twilio": {
+  "title": "Senior Manager, Strategic Accounts",
+  "company": "Twilio",
+  "first_sent": "2026-12-01"
+ },
+ "senior strategic account executive sea|twilio": {
+  "title": "Senior Strategic Account Executive - SEA",
+  "company": "Twilio",
+  "first_sent": "2026-12-01"
+ },
+ "engineering manager platform security|discord": {
+  "title": "Engineering Manager, Platform Security",
+  "company": "Discord",
+  "first_sent": "2026-12-01"
+ },
+ "apj communications lead|dropbox": {
+  "title": "APJ Communications Lead",
+  "company": "Dropbox",
+  "first_sent": "2026-12-01"
+ },
+ "product designer|dropbox": {
+  "title": "Product Designer",
+  "company": "Dropbox",
+  "first_sent": "2026-12-01"
+ },
+ "software asset management analyst|dropbox": {
+  "title": "Software Asset Management Analyst",
+  "company": "Dropbox",
+  "first_sent": "2026-12-01"
+ },
+ "forward deployed engineer|honeycomb io": {
+  "title": "Forward Deployed Engineer",
+  "company": "Honeycomb.io",
+  "first_sent": "2026-12-01"
+ },
+ "analytics lead full stack|affirm": {
+  "title": "Analytics Lead, Full Stack",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "analytics lead full stack collections recoveries|affirm": {
+  "title": "Analytics Lead, Full Stack (Collections & Recoveries)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "compensation analyst ii programs partnerships|affirm": {
+  "title": "Compensation Analyst II (Programs & Partnerships)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "compliance manager card|affirm": {
+  "title": "Compliance Manager, Card",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "financial model risk management lead|affirm": {
+  "title": "Financial Model Risk Management Lead",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "it product manager|affirm": {
+  "title": "IT Product Manager",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "lead technical account management smb merchants|affirm": {
+  "title": "Lead, Technical Account Management (SMB Merchants)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "machine learning engineer ii roa ltv ml|affirm": {
+  "title": "Machine Learning Engineer II (ROA + LTV ML)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "manager fraud operations|affirm": {
+  "title": "Manager, Fraud Operations",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "manager machine learning engineering checkout|affirm": {
+  "title": "Manager, Machine Learning Engineering, Checkout",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "manager software engineering code standards|affirm": {
+  "title": "Manager, Software Engineering (Code Standards)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "manager software engineering identity|affirm": {
+  "title": "Manager, Software Engineering (Identity)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "manager software engineering marketing and privacy engineering|affirm": {
+  "title": "Manager, Software Engineering (Marketing and Privacy Engineering)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "manager software engineering resilience engineering|affirm": {
+  "title": "Manager, Software Engineering (Resilience Engineering)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "operations enablement lead|affirm": {
+  "title": "Operations Enablement Lead",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "operations enablement manager|affirm": {
+  "title": "Operations Enablement Manager",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "partner marketing lead|affirm": {
+  "title": "Partner Marketing Lead",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "platform marketing lead|affirm": {
+  "title": "Platform Marketing Lead",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "quantitative analyst ii capital structuring analytics|affirm": {
+  "title": "Quantitative Analyst II (Capital Structuring & Analytics)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior analyst|affirm": {
+  "title": "Senior Analyst",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior machine learning engineer fraud|affirm": {
+  "title": "Senior Machine Learning Engineer (Fraud)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior manager narrative intelligence|affirm": {
+  "title": "Senior Manager, Narrative Intelligence",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior manager programs global expansion and new initiatives|affirm": {
+  "title": "Senior Manager, Programs - Global Expansion and New Initiatives",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior manager security incident response|affirm": {
+  "title": "Senior Manager, Security Incident Response",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior product manager|affirm": {
+  "title": "Senior Product Manager",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior product manager 1 many merchant growth|affirm": {
+  "title": "Senior Product Manager, 1: Many Merchant Growth",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior product manager checkout|affirm": {
+  "title": "Senior Product Manager, Checkout",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior product manager consumer payments|affirm": {
+  "title": "Senior Product Manager, Consumer Payments",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior product manager credit pricing|affirm": {
+  "title": "Senior Product Manager, Credit & Pricing",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior sales engineer|affirm": {
+  "title": "Senior Sales Engineer",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior security engineer insider threat|affirm": {
+  "title": "Senior Security Engineer - Insider Threat",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend ai platform|affirm": {
+  "title": "Senior Software Engineer, Backend (AI Platform)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend card integrations and payments experience|affirm": {
+  "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend comms core|affirm": {
+  "title": "Senior Software Engineer, Backend (Comms Core)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend consumer|affirm": {
+  "title": "Senior Software Engineer, Backend (Consumer)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend continuous delivery|affirm": {
+  "title": "Senior Software Engineer, Backend (Continuous Delivery)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend international payments|affirm": {
+  "title": "Senior Software Engineer, Backend (International Payments)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend lakehouse infra|affirm": {
+  "title": "Senior Software Engineer, Backend (Lakehouse Infra)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend ml feature platform|affirm": {
+  "title": "Senior Software Engineer, Backend (ML Feature Platform)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend ml training and serving|affirm": {
+  "title": "Senior Software Engineer, Backend (ML Training and Serving)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend online storage|affirm": {
+  "title": "Senior Software Engineer, backend (Online Storage)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend pba growth|affirm": {
+  "title": "Senior Software Engineer, Backend (PBA - Growth)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend trust safety|affirm": {
+  "title": "Senior Software Engineer, Backend (Trust & Safety)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer backend workload safety|affirm": {
+  "title": "Senior Software Engineer, Backend (Workload Safety)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer frontend app experience|affirm": {
+  "title": "Senior Software Engineer, Frontend (App Experience)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer fullstack app experience|affirm": {
+  "title": "Senior Software Engineer, Fullstack (App Experience)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer fullstack repayments ux|affirm": {
+  "title": "Senior Software Engineer, Fullstack (Repayments UX)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior software engineer mobile repayment ux|affirm": {
+  "title": "Senior Software Engineer, Mobile (Repayment UX)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior staff software engineer backend compute platform|affirm": {
+  "title": "Senior Staff Software Engineer, Backend (Compute Platform)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "senior technical account manager strategic alliances|affirm": {
+  "title": "Senior Technical Account Manager (Strategic Alliances)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "software engineer i backend continuous delivery|affirm": {
+  "title": "Software Engineer I, Backend (Continuous Delivery)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "software engineer i fullstack search|affirm": {
+  "title": "Software Engineer I, Fullstack (Search)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "software engineer ii ciam|affirm": {
+  "title": "Software Engineer II - CIAM",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "software engineer ii enterprise iam|affirm": {
+  "title": "Software Engineer II - Enterprise IAM",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "software engineer ii fullstack ads platform|affirm": {
+  "title": "Software Engineer II, Fullstack (Ads Platform)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "software engineer ii fullstack app experience|affirm": {
+  "title": "Software Engineer II, Fullstack (App Experience)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "software engineer ii full stack card acquisition|affirm": {
+  "title": "Software Engineer II, Full Stack (Card Acquisition)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "software engineer ii full stack card pre swipe experience|affirm": {
+  "title": "Software Engineer II, Full Stack (Card Pre-Swipe Experience)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "software engineer ii fullstack contact channels|affirm": {
+  "title": "Software Engineer II, Fullstack (Contact Channels)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "software engineer ii fullstack repayment ux|affirm": {
+  "title": "Software Engineer II, Fullstack (Repayment UX)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff machine learning engineer credit international ml|affirm": {
+  "title": "Staff Machine Learning Engineer (Credit International ML)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff partner engineer|affirm": {
+  "title": "Staff Partner Engineer",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff product manager consumer growth loyalty|affirm": {
+  "title": "Staff Product Manager, Consumer Growth Loyalty",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff product manager credit pricing|affirm": {
+  "title": "Staff Product Manager, Credit & Pricing",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff security engineer enterprise ai|affirm": {
+  "title": "Staff Security Engineer, Enterprise AI",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff software engineer backend cost engineering|affirm": {
+  "title": "Staff Software Engineer, Backend (Cost Engineering)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff software engineer backend identity decisioning|affirm": {
+  "title": "Staff Software Engineer, Backend (Identity Decisioning)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff software engineer backend identity international|affirm": {
+  "title": "Staff Software Engineer, Backend (Identity International)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff software engineer backend observability|affirm": {
+  "title": "Staff Software Engineer, Backend (Observability)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff software engineer backend recoveries|affirm": {
+  "title": "Staff Software Engineer, Backend (Recoveries)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff software engineer frontend decisions orchestration|affirm": {
+  "title": "Staff Software Engineer, Frontend (Decisions Orchestration)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff software engineer fullstack account management|affirm": {
+  "title": "Staff Software Engineer, Fullstack (Account Management)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff software engineer fullstack auth experiences|affirm": {
+  "title": "Staff Software Engineer, Fullstack (Auth Experiences)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "staff software engineer fullstack card experiences|affirm": {
+  "title": "Staff Software Engineer, Fullstack (Card Experiences)",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "visual designer ii|affirm": {
+  "title": "Visual Designer II",
+  "company": "Affirm",
+  "first_sent": "2026-12-01"
+ },
+ "anaplan support analyst|monzo": {
+  "title": "Anaplan Support Analyst",
+  "company": "Monzo",
+  "first_sent": "2026-12-01"
+ },
+ "senior data scientist|monzo": {
+  "title": "Senior Data Scientist",
+  "company": "Monzo",
+  "first_sent": "2026-12-01"
+ },
+ "techops platform specialist|monzo": {
+  "title": "TechOps Platform Specialist",
+  "company": "Monzo",
+  "first_sent": "2026-12-01"
+ },
+ "community engagement manager data centres australia|anthropic": {
+  "title": "Community Engagement Manager, Data Centres (Australia)",
+  "company": "Anthropic",
+  "first_sent": "2026-12-01"
+ },
+ "data center capacity delivery canada|anthropic": {
+  "title": "Data Center Capacity Delivery, Canada",
+  "company": "Anthropic",
+  "first_sent": "2026-12-01"
+ },
+ "transaction manager canada|anthropic": {
+  "title": "Transaction Manager, Canada",
+  "company": "Anthropic",
+  "first_sent": "2026-12-01"
+ },
+ "tradfi solutions expert|bybit": {
+  "title": "TradFi Solutions Expert",
+  "company": "Bybit",
+  "first_sent": "2026-12-01"
+ },
+ "general manager southeast asia|okx": {
+  "title": "General Manager, Southeast Asia",
+  "company": "OKX",
+  "first_sent": "2026-12-01"
+ },
+ "account executive enterprise financial services|elevenlabs": {
+  "title": "Account Executive - Enterprise - Financial Services",
+  "company": "elevenlabs",
+  "first_sent": "2026-12-01"
+ },
+ "account executive latin america|snowflake": {
+  "title": "Account Executive, Latin America",
+  "company": "snowflake",
+  "first_sent": "2026-12-01"
+ },
+ "senior district manager|snowflake": {
+  "title": "Senior District Manager",
+  "company": "snowflake",
+  "first_sent": "2026-12-01"
+ },
+ "partner delivery manager remote europe|n8n": {
+  "title": "Partner Delivery Manager | Remote | Europe",
+  "company": "n8n",
+  "first_sent": "2026-12-01"
+ },
+ "enterprise content marketing manager remote europe|n8n": {
+  "title": "Enterprise Content Marketing Manager (Remote Europe)",
+  "company": "n8n",
+  "first_sent": "2026-12-01"
+ },
+ "head of field partner marketing remote europe east coast|n8n": {
+  "title": "Head of Field & Partner Marketing (Remote Europe / East Coast)",
+  "company": "n8n",
+  "first_sent": "2026-12-01"
+ },
+ "junior growth associate|ostrom": {
+  "title": "(Junior) Growth Associate",
+  "company": "ostrom",
+  "first_sent": "2026-12-01"
+ },
+ "technical consultant etrm zema|talent international uk ltd": {
+  "title": "Technical Consultant (ETRM/Zema)",
+  "company": "TALENT INTERNATIONAL UK LTD",
+  "first_sent": "2026-12-01"
+ },
+ "lead engineer kafka and java|experis uk": {
+  "title": "Lead Engineer - Kafka and Java",
+  "company": "Experis UK",
+  "first_sent": "2026-12-01"
+ },
+ "data engineer|curaleaf international": {
+  "title": "Data Engineer",
+  "company": "Curaleaf International",
+  "first_sent": "2026-12-01"
+ },
+ "data migration lead developer|equans": {
+  "title": "Data Migration Lead Developer",
+  "company": "Equans",
+  "first_sent": "2026-12-01"
+ },
+ "business analyst|carmichael uk": {
+  "title": "Business Analyst",
+  "company": "Carmichael UK",
+  "first_sent": "2026-12-01"
+ },
+ "data analyst remote|cv bridge ltd": {
+  "title": "Data Analyst (Remote)",
+  "company": "CV-BRIDGE LTD",
+  "first_sent": "2026-12-01"
+ },
+ "forward deployed engineer german speaker f m d remote europe|otera": {
+  "title": "Forward Deployed Engineer - German Speaker (f/m/d) - Remote Europe",
+  "company": "Otera",
+  "first_sent": "2026-12-01"
+ },
+ "technical account manager mid market remote deu|crowdstrike": {
+  "title": "Technical Account Manager - Mid-Market (Remote, DEU)",
+  "company": "CrowdStrike",
+  "first_sent": "2026-12-01"
+ },
+ "pricing analyst w m d 80 homeoffice|righthead gmbh": {
+  "title": "Pricing Analyst (w/m/d) 80% Homeoffice",
+  "company": "Righthead GmbH",
+  "first_sent": "2026-12-01"
+ },
+ "technical service specialist m w d in berlin technischer kundensupport amp remote service|francotyp postalia vertrieb und service gmbh": {
+  "title": "Technical Service Specialist (m/w/d) in Berlin Technischer Kundensupport &amp; Remote Service",
+  "company": "Francotyp-Postalia Vertrieb und Service GmbH",
+  "first_sent": "2026-12-01"
+ },
+ "senior kundenservice mitarbeiter m w d schwerpunkt remotefix|tchibo coffee service team gmbh": {
+  "title": "Senior Kundenservice-Mitarbeiter (m/w/d) - Schwerpunkt Remotefix",
+  "company": "Tchibo Coffee SERVICE-TEAM GmbH",
+  "first_sent": "2026-12-01"
+ },
+ "automatisierungsingenieur pcs 7 m w d remote|aconext": {
+  "title": "Automatisierungsingenieur PCS 7 (m/w/d) | Remote",
+  "company": "ACONEXT",
+  "first_sent": "2026-12-01"
+ },
+ "senior sap consultant circular economy m w d remote de|prologa gmbh": {
+  "title": "Senior SAP Consultant Circular Economy (m/w/d) - remote DE",
+  "company": "PROLOGA GmbH",
+  "first_sent": "2026-12-01"
+ },
+ "sap prozessberater mm s 4hana m w d remote first|promize consulting gmbh": {
+  "title": "SAP Prozessberater MM / S/4HANA (m/w/d) - Remote First",
+  "company": "Promize Consulting GmbH",
+  "first_sent": "2026-12-01"
+ },
+ "senior consultant manager data amp ai in financial services remote deutschlandweit|23data": {
+  "title": "Senior Consultant / Manager – Data &amp; AI in Financial Services – remote – deutschlandweit",
+  "company": "23DATA",
+  "first_sent": "2026-12-01"
+ },
+ "wertpapierspezialist m w d securities operations mit homeoffice option|timeconsult gmbh": {
+  "title": "Wertpapierspezialist (m/w/d)* Securities Operations mit Homeoffice-Option",
+  "company": "TIMEConsult GmbH",
+  "first_sent": "2026-12-01"
+ },
+ "remote customer care associate|rightway resources": {
+  "title": "Remote Customer Care Associate",
+  "company": "Rightway Resources",
+  "first_sent": "2026-12-01"
+ },
+ "customer support remote|rightway resources": {
+  "title": "Customer Support | Remote",
+  "company": "Rightway Resources",
+  "first_sent": "2026-12-01"
+ },
+ "support specialist d m w steuerkanzleien remote|lexware": {
+  "title": "Support Specialist (d/m/w) Steuerkanzleien - Remote",
+  "company": "Lexware",
+  "first_sent": "2026-12-01"
  }
 }
