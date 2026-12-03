@@ -13803,5 +13803,470 @@
   "title": "Support Specialist (d/m/w) Steuerkanzleien - Remote",
   "company": "Lexware",
   "first_sent": "2026-12-01"
+ },
+ "senior solution architect|staffbase": {
+  "title": "Senior Solution Architect",
+  "company": "Staffbase",
+  "first_sent": "2026-12-03"
+ },
+ "principal security architect|mozilla": {
+  "title": "Principal Security Architect",
+  "company": "Mozilla",
+  "first_sent": "2026-12-03"
+ },
+ "staff data scientist firefox|mozilla": {
+  "title": "Staff Data Scientist, Firefox",
+  "company": "Mozilla",
+  "first_sent": "2026-12-03"
+ },
+ "staff security vulnerability management engineer|mozilla": {
+  "title": "Staff Security Vulnerability Management Engineer",
+  "company": "Mozilla",
+  "first_sent": "2026-12-03"
+ },
+ "senior data scientist guest host|airbnb": {
+  "title": "Senior Data Scientist, Guest & Host",
+  "company": "Airbnb",
+  "first_sent": "2026-12-03"
+ },
+ "senior mobile software engineer quality engineering|airbnb": {
+  "title": "Senior Mobile Software Engineer, Quality Engineering",
+  "company": "Airbnb",
+  "first_sent": "2026-12-03"
+ },
+ "senior staff data scientist guest host|airbnb": {
+  "title": "Senior Staff Data Scientist, Guest & Host",
+  "company": "Airbnb",
+  "first_sent": "2026-12-03"
+ },
+ "senior staff software engineer payments|airbnb": {
+  "title": "Senior Staff Software Engineer, Payments",
+  "company": "Airbnb",
+  "first_sent": "2026-12-03"
+ },
+ "systems engineer tech foundations jira cloud|airbnb": {
+  "title": "Systems Engineer, Tech Foundations (Jira cloud)",
+  "company": "Airbnb",
+  "first_sent": "2026-12-03"
+ },
+ "technical trainer vce|verkada": {
+  "title": "Technical Trainer, VCE",
+  "company": "Verkada",
+  "first_sent": "2026-12-03"
+ },
+ "complaints analyst iii|coinbase": {
+  "title": "Complaints Analyst III",
+  "company": "Coinbase",
+  "first_sent": "2026-12-03"
+ },
+ "software engineer security platform|coinbase": {
+  "title": "Software Engineer, Security Platform",
+  "company": "Coinbase",
+  "first_sent": "2026-12-03"
+ },
+ "specialist market operations|coinbase": {
+  "title": "Specialist, Market Operations",
+  "company": "Coinbase",
+  "first_sent": "2026-12-03"
+ },
+ "staff software engineer|coinbase": {
+  "title": "Staff Software Engineer",
+  "company": "Coinbase",
+  "first_sent": "2026-12-03"
+ },
+ "staff software engineer security platform|coinbase": {
+  "title": "Staff Software Engineer, Security Platform",
+  "company": "Coinbase",
+  "first_sent": "2026-12-03"
+ },
+ "emea partner alliances lead|launchdarkly": {
+  "title": "EMEA Partner & Alliances Lead",
+  "company": "LaunchDarkly",
+  "first_sent": "2026-12-03"
+ },
+ "business development representative|gitlab": {
+  "title": "Business Development Representative",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "engineering manager dedicated integrations|gitlab": {
+  "title": "Engineering Manager, Dedicated Integrations",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "intermediate software engineer security factory vulnerability management|gitlab": {
+  "title": "Intermediate Software Engineer, Security Factory: Vulnerability Management",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "manager assigned support engineering emea|gitlab": {
+  "title": "Manager, Assigned Support Engineering (EMEA)",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "professional services technical architect emea|gitlab": {
+  "title": "Professional Services Technical Architect, EMEA",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "recruiter gtm emea|gitlab": {
+  "title": "Recruiter, GTM (EMEA)",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "recruiter sales apj|gitlab": {
+  "title": "Recruiter, Sales (APJ)",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "senior account based marketing manager|gitlab": {
+  "title": "Senior Account Based Marketing Manager",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "senior cx services program mgr|gitlab": {
+  "title": "Senior CX Services Program Mgr",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "smb account executive growth|gitlab": {
+  "title": "SMB Account Executive, Growth",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "solutions architect|gitlab": {
+  "title": "Solutions Architect",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "staff solutions architect ai subject matter expert|gitlab": {
+  "title": "Staff Solutions Architect, AI Subject Matter Expert",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "strategic account executive mexico|gitlab": {
+  "title": "Strategic Account Executive, Mexico",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "threat research engineer security factory threat research|gitlab": {
+  "title": "Threat Research Engineer, Security Factory: Threat Research",
+  "company": "GitLab",
+  "first_sent": "2026-12-03"
+ },
+ "sales manager 100 remote d m w|auto1 group": {
+  "title": "Sales Manager - 100% Remote (d/m/w)",
+  "company": "AUTO1 Group",
+  "first_sent": "2026-12-03"
+ },
+ "devops engineer edge and developer experience remote eligible in bulgaria|smartsheet": {
+  "title": "DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)",
+  "company": "Smartsheet",
+  "first_sent": "2026-12-03"
+ },
+ "manager engineering remote eligible in bulgaria|smartsheet": {
+  "title": "Manager, Engineering (Remote Eligible in Bulgaria)",
+  "company": "Smartsheet",
+  "first_sent": "2026-12-03"
+ },
+ "software engineer mobile ios remote eligible in bulgaria|smartsheet": {
+  "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
+  "company": "Smartsheet",
+  "first_sent": "2026-12-03"
+ },
+ "sr technical program manager remote eligible in bulgaria|smartsheet": {
+  "title": "Sr. Technical Program Manager (Remote Eligible in Bulgaria)",
+  "company": "Smartsheet",
+  "first_sent": "2026-12-03"
+ },
+ "customer success business operations manager|dropbox": {
+  "title": "Customer Success Business Operations Manager",
+  "company": "Dropbox",
+  "first_sent": "2026-12-03"
+ },
+ "developer marketing manager campaigns ecosystem|dropbox": {
+  "title": "Developer Marketing Manager, Campaigns & Ecosystem",
+  "company": "Dropbox",
+  "first_sent": "2026-12-03"
+ },
+ "finsys record to report functional lead|dropbox": {
+  "title": "Finsys Record to Report Functional Lead",
+  "company": "Dropbox",
+  "first_sent": "2026-12-03"
+ },
+ "product marketing manager dbx platforms|dropbox": {
+  "title": "Product Marketing Manager, DBX Platforms",
+  "company": "Dropbox",
+  "first_sent": "2026-12-03"
+ },
+ "research operations lead|dropbox": {
+  "title": "Research Operations Lead",
+  "company": "Dropbox",
+  "first_sent": "2026-12-03"
+ },
+ "senior product manager web experience|dropbox": {
+  "title": "Senior Product Manager, Web Experience",
+  "company": "Dropbox",
+  "first_sent": "2026-12-03"
+ },
+ "senior program manager talent acquisition strategy|dropbox": {
+  "title": "Senior Program Manager, Talent Acquisition Strategy",
+  "company": "Dropbox",
+  "first_sent": "2026-12-03"
+ },
+ "account manager l4 dach|wrike": {
+  "title": "Account Manager L4 - DACH",
+  "company": "Wrike",
+  "first_sent": "2026-12-03"
+ },
+ "business systems security analyst|wrike": {
+  "title": "Business Systems Security Analyst",
+  "company": "Wrike",
+  "first_sent": "2026-12-03"
+ },
+ "senior data scientist|wrike": {
+  "title": "Senior Data Scientist",
+  "company": "Wrike",
+  "first_sent": "2026-12-03"
+ },
+ "senior product builder talent pool|wrike": {
+  "title": "Senior Product Builder - Talent Pool",
+  "company": "Wrike",
+  "first_sent": "2026-12-03"
+ },
+ "senior product manager ai platform ecosystem|wrike": {
+  "title": "Senior Product Manager, AI Platform & Ecosystem",
+  "company": "Wrike",
+  "first_sent": "2026-12-03"
+ },
+ "senior professional services consultant german|wrike": {
+  "title": "Senior Professional Services Consultant- German",
+  "company": "Wrike",
+  "first_sent": "2026-12-03"
+ },
+ "forward deployed engineer emea|honeycomb io": {
+  "title": "Forward Deployed Engineer - EMEA",
+  "company": "Honeycomb.io",
+  "first_sent": "2026-12-03"
+ },
+ "internal controls specialist ii|affirm": {
+  "title": "Internal Controls Specialist II",
+  "company": "Affirm",
+  "first_sent": "2026-12-03"
+ },
+ "senior accountant|affirm": {
+  "title": "Senior Accountant",
+  "company": "Affirm",
+  "first_sent": "2026-12-03"
+ },
+ "software engineer ii fullstack zero to one labs|affirm": {
+  "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+  "company": "Affirm",
+  "first_sent": "2026-12-03"
+ },
+ "staff software engineer frontend marketing and privacy engineering|affirm": {
+  "title": "Staff Software Engineer, Frontend (Marketing and Privacy Engineering)",
+  "company": "Affirm",
+  "first_sent": "2026-12-03"
+ },
+ "staff software engineer mobile card experiences|affirm": {
+  "title": "Staff Software Engineer, Mobile (Card Experiences)",
+  "company": "Affirm",
+  "first_sent": "2026-12-03"
+ },
+ "backend engineer iii|monzo": {
+  "title": "Backend Engineer III",
+  "company": "Monzo",
+  "first_sent": "2026-12-03"
+ },
+ "social motion brand designer|okx": {
+  "title": "Social & Motion Brand Designer",
+  "company": "OKX",
+  "first_sent": "2026-12-03"
+ },
+ "direct tax lead|elevenlabs": {
+  "title": "Direct Tax Lead",
+  "company": "elevenlabs",
+  "first_sent": "2026-12-03"
+ },
+ "gtm enablement onboarding operations|elevenlabs": {
+  "title": "GTM Enablement - Onboarding & Operations",
+  "company": "elevenlabs",
+  "first_sent": "2026-12-03"
+ },
+ "hyperscaler systems integrator partner manager north america|elevenlabs": {
+  "title": "Hyperscaler & Systems Integrator Partner Manager (North America)",
+  "company": "elevenlabs",
+  "first_sent": "2026-12-03"
+ },
+ "solution engineer|snowflake": {
+  "title": "Solution Engineer",
+  "company": "snowflake",
+  "first_sent": "2026-12-03"
+ },
+ "solution engineering manager acquisition|snowflake": {
+  "title": "Solution Engineering Manager (Acquisition)",
+  "company": "snowflake",
+  "first_sent": "2026-12-03"
+ },
+ "director of sec reporting|talkiatry": {
+  "title": "Director of SEC Reporting",
+  "company": "talkiatry",
+  "first_sent": "2026-12-03"
+ },
+ "growth manager geo aeo|supabase": {
+  "title": "Growth Manager, GEO / AEO",
+  "company": "supabase",
+  "first_sent": "2026-12-03"
+ },
+ "software engineer pipelines|supabase": {
+  "title": "Software Engineer - Pipelines",
+  "company": "supabase",
+  "first_sent": "2026-12-03"
+ },
+ "engineering manager data api|supabase": {
+  "title": "Engineering Manager - Data API",
+  "company": "supabase",
+  "first_sent": "2026-12-03"
+ },
+ "engineering manager warehouse|supabase": {
+  "title": "Engineering Manager - Warehouse",
+  "company": "supabase",
+  "first_sent": "2026-12-03"
+ },
+ "head of product marketing remote europe|n8n": {
+  "title": "Head of Product Marketing (Remote Europe)",
+  "company": "n8n",
+  "first_sent": "2026-12-03"
+ },
+ "head of field partner marketing remote europe|n8n": {
+  "title": "Head of Field & Partner Marketing (Remote Europe)",
+  "company": "n8n",
+  "first_sent": "2026-12-03"
+ },
+ "head of field partner marketing remote east coast central|n8n": {
+  "title": "Head of Field & Partner Marketing (Remote East Coast / Central)",
+  "company": "n8n",
+  "first_sent": "2026-12-03"
+ },
+ "sales director cemea|temporal": {
+  "title": "Sales Director, CEMEA",
+  "company": "temporal",
+  "first_sent": "2026-12-03"
+ },
+ "senior account executive growth australia|temporal": {
+  "title": "Senior Account Executive, Growth - Australia",
+  "company": "temporal",
+  "first_sent": "2026-12-03"
+ },
+ "senior manager professional services|talkdesk": {
+  "title": "Senior Manager, Professional Services",
+  "company": "Talkdesk",
+  "first_sent": "2026-12-03"
+ },
+ "automation engineer data|adoreal": {
+  "title": "Automation Engineer, Data",
+  "company": "Adoreal",
+  "first_sent": "2026-12-03"
+ },
+ "gds business analyst|identify solutions": {
+  "title": "GDS Business Analyst",
+  "company": "Identify Solutions",
+  "first_sent": "2026-12-03"
+ },
+ "junior power platform tester|fdm group": {
+  "title": "Junior Power Platform Tester",
+  "company": "FDM Group",
+  "first_sent": "2026-12-03"
+ },
+ "junior cloud engineer|the ninth seat": {
+  "title": "Junior Cloud Engineer",
+  "company": "The Ninth Seat",
+  "first_sent": "2026-12-03"
+ },
+ "pre sales engineer uk based remote|duvo ai": {
+  "title": "Pre-sales Engineer (UK Based - Remote)",
+  "company": "duvo.ai",
+  "first_sent": "2026-12-03"
+ },
+ "fachinformatiker f r systemintegration systemadministration m w d 100 remote|hausverwalter ai": {
+  "title": "🇩🇪 Fachinformatiker für Systemintegration / Systemadministration (m/w/d) – 100% Remote",
+  "company": "Hausverwalter.ai",
+  "first_sent": "2026-12-03"
+ },
+ "presales consultant w m d remote|bechtle": {
+  "title": "Presales Consultant (w/m/d) (Remote)",
+  "company": "Bechtle",
+  "first_sent": "2026-12-03"
+ },
+ "kyc specialist m w d 50 remote|jobactive gmbh": {
+  "title": "KYC-Specialist (m/w/d) 50 % remote",
+  "company": "Jobactive GmbH",
+  "first_sent": "2026-12-03"
+ },
+ "sap data engineer data integration amp etl inhouse bis 60 home office m glich mwd|vesterling ag": {
+  "title": "SAP Data Engineer | Data Integration &amp; ETL | Inhouse, bis 60% Home Office möglich (mwd)",
+  "company": "Vesterling AG",
+  "first_sent": "2026-12-03"
+ },
+ "senior qa engineer remote|kake": {
+  "title": "Senior QA Engineer - Remote",
+  "company": "Kake",
+  "first_sent": "2026-12-03"
+ },
+ "engineer remote support with dutch|rockwell automation": {
+  "title": "Engineer, Remote Support (with Dutch)",
+  "company": "Rockwell Automation",
+  "first_sent": "2026-12-03"
+ },
+ "sap inhouse consultant hcm focus on payroll amp time management m f d remote within germany jobbird com|jobster": {
+  "title": "SAP Inhouse Consultant HCM - Focus on Payroll &amp; Time Management (m/f/d) | Remote within Germany - Jobbird.com",
+  "company": "Jobster",
+  "first_sent": "2026-12-03"
+ },
+ "senior sap successfactors consultant gn employee central amp time tracking 100 remote m glich|duerenhoff gmbh": {
+  "title": "Senior SAP SuccessFactors Consultant (gn) – Employee Central &amp; Time Tracking | 100 % Remote möglich",
+  "company": "duerenhoff GmbH",
+  "first_sent": "2026-12-03"
+ },
+ "senior technischer spezialist qgrid remote service automation amp network technology m w d|rolls royce": {
+  "title": "Senior Technischer Spezialist QGrid Remote Service – Automation &amp; Network Technology (m/w/d)",
+  "company": "Rolls-Royce",
+  "first_sent": "2026-12-03"
+ },
+ "site reliability engineer m w d grafana elk amp kubernetes remote in deutschland|hcltech germany": {
+  "title": "Site Reliability Engineer (m/w/d) | Grafana, ELK &amp; Kubernetes | Remote in Deutschland",
+  "company": "HCLTech Germany",
+  "first_sent": "2026-12-03"
+ },
+ "remote customer care associate|revotech services": {
+  "title": "Remote Customer Care Associate",
+  "company": "RevoTech Services",
+  "first_sent": "2026-12-03"
+ },
+ "customer support remote|revotech services": {
+  "title": "Customer Support | Remote",
+  "company": "RevoTech Services",
+  "first_sent": "2026-12-03"
+ },
+ "kundenservice inbound amp backoffice m w d photovoltaik und solar 100 homeoffice|hey contact heroes gmbh": {
+  "title": "Kundenservice Inbound &amp; Backoffice (m/w/d) - Photovoltaik und Solar 100% HomeOffice",
+  "company": "hey contact heroes GmbH",
+  "first_sent": "2026-12-03"
+ },
+ "kundenberater telekommunikation m w d 100 homeoffice|hey contact heroes gmbh": {
+  "title": "Kundenberater Telekommunikation (m/w/d) | 100% Homeoffice",
+  "company": "hey contact heroes GmbH",
+  "first_sent": "2026-12-03"
+ },
+ "operation support nord m w d remote|dps das pr funternehmen": {
+  "title": "Operation Support Nord (m/w/d) Remote",
+  "company": "DPS - Das Prüfunternehmen",
+  "first_sent": "2026-12-03"
+ },
+ "founders associate operations high growth start up 75k ote remote oder lissabon|planeco building": {
+  "title": "🚀 Founders Associate Operations | High Growth Start-Up | 75k OTE | Remote oder Lissabon",
+  "company": "Planeco Building",
+  "first_sent": "2026-12-03"
  }
 }
