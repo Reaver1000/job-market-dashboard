@@ -13824,18 +13824,8 @@
   "company": "Mozilla",
   "first_sent": "2026-12-03"
  },
- "senior data scientist guest host|airbnb": {
-  "title": "Senior Data Scientist, Guest & Host",
-  "company": "Airbnb",
-  "first_sent": "2026-12-03"
- },
  "senior mobile software engineer quality engineering|airbnb": {
   "title": "Senior Mobile Software Engineer, Quality Engineering",
-  "company": "Airbnb",
-  "first_sent": "2026-12-03"
- },
- "senior staff data scientist guest host|airbnb": {
-  "title": "Senior Staff Data Scientist, Guest & Host",
   "company": "Airbnb",
   "first_sent": "2026-12-03"
  },
@@ -13847,11 +13837,6 @@
  "systems engineer tech foundations jira cloud|airbnb": {
   "title": "Systems Engineer, Tech Foundations (Jira cloud)",
   "company": "Airbnb",
-  "first_sent": "2026-12-03"
- },
- "technical trainer vce|verkada": {
-  "title": "Technical Trainer, VCE",
-  "company": "Verkada",
   "first_sent": "2026-12-03"
  },
  "complaints analyst iii|coinbase": {

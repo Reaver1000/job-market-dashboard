@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import urllib.request
 from collections import defaultdict
 from datetime import date, datetime
 
@@ -52,8 +53,40 @@ US_SIGNAL = re.compile(
     r"new mexico|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|"
     r"south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming|"
     r"nyc|new york|san francisco|los angeles|chicago|boston|austin|seattle|denver|atlanta|dallas|miami|"
-    r"philadelphia|phoenix|houston|washington d\.?c\.?", re.I,
+    r"philadelphia|phoenix|houston|washington d\.?c\.?|west coast", re.I,
 )
+
+# Postings the sweep labelled "Remote, worldwide" but whose own advert says US-only.
+# Keep this list for the day the guard below cannot read the page.
+US_ONLY_URLS = {
+    "https://careers.airbnb.com/positions/7662244",
+    "https://careers.airbnb.com/positions/7107054",
+    "https://job-boards.greenhouse.io/verkada/jobs/5313949007",
+    "https://job-boards.greenhouse.io/discord/jobs/8649856002",
+}
+
+_PAGE_US_CACHE = {}
+
+
+def page_says_us(url):
+    """Airbnb posts generic 'Remote' in the sweep but names the country in the ad."""
+    if url in _PAGE_US_CACHE:
+        return _PAGE_US_CACHE[url]
+    result = False
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"},
+        )
+        raw = urllib.request.urlopen(req, timeout=15).read().decode("utf-8", "replace")
+        text = re.sub(r"<script.*?</script>", " ", raw, flags=re.S | re.I)
+        text = re.sub(r"<[^>]+>", " ", text)
+        text = re.sub(r"\s+", " ", text)
+        result = bool(re.search(r"this position is us\b|us\s*-\s*remote eligible", text, re.I))
+    except Exception:
+        result = False
+    _PAGE_US_CACHE[url] = result
+    return result
 
 
 def region_of(loc):
@@ -86,7 +119,12 @@ def eligible(csv_path, as_of):
         for r in csv.DictReader(f):
             if str(r.get("remote")) != "1":
                 continue
-            if us_only_title(r.get("title")):
+            if us_only_title(r.get("title")) or us_only_title(r.get("location")):
+                continue
+            url = (r.get("url") or "").strip()
+            if url in US_ONLY_URLS:
+                continue
+            if "careers.airbnb.com" in url and page_says_us(url):
                 continue
             # never publish corrupted text: some sweep lanes bake in mojibake
             if "\ufffd" in ((r.get("title") or "") + (r.get("location") or "") + (r.get("company") or "")):

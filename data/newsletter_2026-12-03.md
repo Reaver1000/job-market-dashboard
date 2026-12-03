@@ -1,11 +1,11 @@
 # Remote jobs outside the US, December 03, 2026
 
-The shortlist below is today's free 10. Subscribers get every still-active remote role outside the US: that is **384 roles today, including 93 new**, every posting linking to the original advert, pay shown where the ad shows it. Generated from [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily).
+The shortlist below is today's free 10. Subscribers get every still-active remote role outside the US: that is **380 roles today, including 90 new**, every posting linking to the original advert, pay shown where the ad shows it. Generated from [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily).
 
 ## Today's free shortlist (10 new)
 
 - **Sales Manager - 100% Remote (d/m/w)** @ AUTO1 Group (Germany, posted 2026-12-03) - https://job-boards.eu.greenhouse.io/auto1group/jobs/5051157101
-- **Senior Data Scientist, Guest & Host** @ Airbnb (Remote, worldwide, posted 2026-12-03) - https://careers.airbnb.com/positions/7662244
+- **Business Systems Security Analyst** @ Wrike (Remote, worldwide, posted 2026-12-03) - https://job-boards.greenhouse.io/wrike/jobs/4738294005
 - **Social & Motion Brand Designer** @ OKX (United Kingdom, posted 2026-12-03) - https://job-boards.greenhouse.io/okx/jobs/8223101003
 - **Customer Success Business Operations Manager** @ Dropbox (Canada, posted 2026-12-02) - https://jobs.dropbox.com/listing/8411604
 - **Account Manager L4 - DACH** @ Wrike (Europe, posted 2026-12-03) - https://job-boards.greenhouse.io/wrike/jobs/4692015005
@@ -13,11 +13,11 @@ The shortlist below is today's free 10. Subscribers get every still-active remot
 - **Senior Mobile Software Engineer, Quality Engineering** @ Airbnb (LATAM, posted 2026-12-03) - https://careers.airbnb.com/positions/7453190
 - **EMEA Partner & Alliances Lead** @ LaunchDarkly (EMEA, posted 2026-12-01) - https://job-boards.greenhouse.io/launchdarkly/jobs/8221527003
 - **Senior Technischer Spezialist QGrid Remote Service – Automation &amp; Network Technology (m/w/d)** @ Rolls-Royce (Germany, posted 2026-12-03) - https://de.linkedin.com/jobs/view/senior-technischer-spezialist-qgrid-remote-service-%e2%80%93-automation-network-technology-m-w-d-at-rolls-royce-4497121235
-- **Senior Staff Data Scientist, Guest & Host** @ Airbnb (Remote, worldwide, posted 2026-12-03) - https://careers.airbnb.com/positions/7107054
+- **Senior Professional Services Consultant- German** @ Wrike (Remote, worldwide, posted 2026-12-03) - https://job-boards.greenhouse.io/wrike/jobs/4630650005
 
 === PAYWALL: everything below goes in the paid section ===
 
-## All still-active roles (384 postings, 93 new today)
+## All still-active roles (380 postings, 90 new today)
 
 ## United Kingdom (68)
 
@@ -722,26 +722,18 @@ The shortlist below is today's free 10. Subscribers get every still-active remot
 - **Senior Solution Engineer** @ snowflake
   BR-Brazil-Remote | posted 2026-12-02 - https://jobs.ashbyhq.com/snowflake/149bb5c8-3281-4a6e-9924-2218038c9070
 
-## Remote, worldwide (43)
+## Remote, worldwide (39)
 
 - **Staff Software Engineer, Data** @ Stability AI
   Remote | posted 2026-11-29 - https://job-boards.eu.greenhouse.io/stabilityai/jobs/5018185101
 - **Staff Data Scientist, Firefox** @ Mozilla
   Remote | posted 2026-12-01 - https://job-boards.greenhouse.io/mozilla/jobs/8265662
-- **Senior Data Scientist, Guest & Host** @ Airbnb
-  Remote | posted 2026-12-03 - https://careers.airbnb.com/positions/7662244
-- **Senior Staff Data Scientist, Guest & Host** @ Airbnb
-  Remote | posted 2026-12-03 - https://careers.airbnb.com/positions/7107054
-- **Technical Trainer, VCE** @ Verkada
-  Remote | posted 2026-12-02 - https://job-boards.greenhouse.io/verkada/jobs/5313949007
 - **Staff Software Engineer** @ Coinbase
   Remote - Israel | posted 2026-12-01 - https://www.coinbase.com/careers/positions/8021650
 - **Senior CX Services Program Mgr** @ GitLab
   Remote | posted 2026-12-02 - https://job-boards.greenhouse.io/gitlab/jobs/8957964002
 - **Solutions Architect** @ GitLab
   Remote | posted 2026-12-02 - https://job-boards.greenhouse.io/gitlab/jobs/8943104002
-- **Engineering Manager, Platform Security** @ Discord
-  Remote (West Coast) | posted 2026-11-30 - https://job-boards.greenhouse.io/discord/jobs/8649856002
 - **DevOps Engineer, Edge and Developer Experience (Remote Eligible in Bulgaria)** @ Smartsheet
   -REMOTE, BULGARIA- | posted 2026-12-01 - https://job-boards.greenhouse.io/smartsheet/jobs/8317967
 - **Manager, Engineering (Remote Eligible in Bulgaria)** @ Smartsheet
