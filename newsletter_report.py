@@ -63,9 +63,36 @@ US_ONLY_URLS = {
     "https://careers.airbnb.com/positions/7107054",
     "https://job-boards.greenhouse.io/verkada/jobs/5313949007",
     "https://job-boards.greenhouse.io/discord/jobs/8649856002",
+    "https://jobs.ashbyhq.com/posthog/a1639467-d34d-4817-835a-b4b5be320129",
 }
 
 _PAGE_US_CACHE = {}
+_ASHBY_CACHE = {}
+
+
+def ashby_says_us(url):
+    """Ashby publishes the job's address country in its public board API."""
+    match = re.match(r"https?://jobs\.ashbyhq\.com/([^/]+)/([^/?#]+)", url or "", re.I)
+    if not match:
+        return False
+    board, job_id = match.group(1), match.group(2)
+    if board not in _ASHBY_CACHE:
+        jobs = {}
+        try:
+            req = urllib.request.Request(
+                "https://api.ashbyhq.com/posting-api/job-board/%s?includeCompensation=false" % board,
+                headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0", "Accept": "application/json"},
+            )
+            data = json.loads(urllib.request.urlopen(req, timeout=15).read().decode("utf-8", "replace"))
+            jobs = {j.get("id"): j for j in (data.get("jobs") or [])}
+        except Exception:
+            jobs = {}
+        _ASHBY_CACHE[board] = jobs
+    job = _ASHBY_CACHE[board].get(job_id)
+    if not job:
+        return False
+    country = ((job.get("address") or {}).get("postalAddress") or {}).get("addressCountry", "")
+    return str(country).upper() in ("USA", "US")
 
 
 def page_says_us(url):
@@ -125,6 +152,8 @@ def eligible(csv_path, as_of):
             if url in US_ONLY_URLS:
                 continue
             if "careers.airbnb.com" in url and page_says_us(url):
+                continue
+            if "jobs.ashbyhq.com" in url and ashby_says_us(url):
                 continue
             # never publish corrupted text: some sweep lanes bake in mojibake
             if "\ufffd" in ((r.get("title") or "") + (r.get("location") or "") + (r.get("company") or "")):
