@@ -64,6 +64,14 @@ US_ONLY_URLS = {
     "https://job-boards.greenhouse.io/verkada/jobs/5313949007",
     "https://job-boards.greenhouse.io/discord/jobs/8649856002",
     "https://jobs.ashbyhq.com/posthog/a1639467-d34d-4817-835a-b4b5be320129",
+    "https://www.asana.com/jobs/apply/8447897",
+    "https://www.adzuna.co.uk/jobs/details/5990354155",
+    "https://www.adzuna.co.uk/jobs/details/5990354198",
+}
+
+# Same role, different ad copy. Keep the newer posting.
+SUPPRESS_URLS = {
+    "https://www.adzuna.co.uk/jobs/details/5985620464",
 }
 
 _PAGE_US_CACHE = {}
@@ -150,6 +158,8 @@ def eligible(csv_path, as_of):
                 continue
             url = (r.get("url") or "").strip()
             if url in US_ONLY_URLS:
+                continue
+            if url in SUPPRESS_URLS:
                 continue
             if "careers.airbnb.com" in url and page_says_us(url):
                 continue

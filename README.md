@@ -1,7 +1,7 @@
 # Job Market Dashboard
 
-A BI dashboard over a snapshot of **19,198 live job postings** collected from **1,039
-companies** on **2026-12-04** by my own job discovery pipeline
+A BI dashboard over a snapshot of **19,261 live job postings** collected from **1,071
+companies** on **2026-12-05** by my own job discovery pipeline
 ([remote-job-engine](https://github.com/Reaver1000/remote-job-engine)). The sweep runs daily
 and `data/latest.csv` is refreshed with it.
 
