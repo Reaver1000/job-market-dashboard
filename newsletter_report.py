@@ -15,6 +15,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from collections import defaultdict
 from datetime import date, datetime
@@ -67,19 +69,73 @@ US_ONLY_URLS = {
     "https://www.asana.com/jobs/apply/8447897",
     "https://www.adzuna.co.uk/jobs/details/5990354155",
     "https://www.adzuna.co.uk/jobs/details/5990354198",
+    "https://www.adzuna.co.uk/jobs/details/5991245977",
+    "https://www.adzuna.co.uk/jobs/details/5991245980",
+    "https://jobs.ashbyhq.com/clera/b801d846-77c6-490d-b095-099584c704f3",
+    "https://jobs.ashbyhq.com/clera/7017bdbc-73ce-473d-bf0a-7e71a6570aa3",
 }
 
 # Same role, different ad copy. Keep the newer posting.
 SUPPRESS_URLS = {
     "https://www.adzuna.co.uk/jobs/details/5985620464",
+    "https://www.adzuna.co.uk/jobs/land/ad/5990991008",
+    "https://www.adzuna.co.uk/jobs/land/ad/5991284631",
 }
 
 _PAGE_US_CACHE = {}
 _ASHBY_CACHE = {}
+_ADZUNA_CACHE = {}
+
+
+def adzuna_says_us(url):
+    """Adzuna UK lists jobs from other countries. The detail page names the country."""
+    if url in _ADZUNA_CACHE:
+        return _ADZUNA_CACHE[url]
+    result = False
+    raw = ""
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(
+                url,
+                headers={
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
+                    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+                    "Accept-Language": "en-GB,en;q=0.9",
+                    "Referer": "https://www.adzuna.co.uk/",
+                },
+            )
+            raw = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "replace")
+            break
+        except urllib.error.HTTPError as exc:
+            if exc.code == 410:
+                result = True
+                break
+            if attempt < 2:
+                time.sleep(5 + attempt * 5)
+        except Exception:
+            if attempt < 2:
+                time.sleep(5 + attempt * 5)
+    if raw:
+        if "Cannot find page" in raw:
+            result = True
+        block = re.search(r"job_desc_modal_details\s*=\s*\{(.*?)\}", raw, re.S)
+        location = ""
+        if block:
+            found = re.search(r'location\s*:\s*"([^"]*)"', block.group(1))
+            if found:
+                location = found.group(1)
+        if not location:
+            found = re.search(r"ui-location[^>]*>\s*<span>(.*?)</span>", raw, re.S)
+            if found:
+                location = re.sub(r"<[^>]+>", " ", found.group(1))
+        if re.search(r"\bUnited States\b|\bUS\b", location, re.I):
+            result = True
+    _ADZUNA_CACHE[url] = result
+    return result
 
 
 def ashby_says_us(url):
-    """Ashby publishes the job's address country in its public board API."""
+    """Ashby publishes the job's address country and description in its board API."""
     match = re.match(r"https?://jobs\.ashbyhq\.com/([^/]+)/([^/?#]+)", url or "", re.I)
     if not match:
         return False
@@ -100,7 +156,16 @@ def ashby_says_us(url):
     if not job:
         return False
     country = ((job.get("address") or {}).get("postalAddress") or {}).get("addressCountry", "")
-    return str(country).upper() in ("USA", "US")
+    if str(country).upper() in ("USA", "US"):
+        return True
+    description = "%s %s" % (job.get("descriptionPlain") or "", job.get("descriptionHtml") or "")
+    return bool(re.search(
+        r"remote within the (?:united states|u\.s\.)|eligible central u\.s\.|"
+        r"must be based in the (?:us|united states)|authorized to work in the (?:us|united states)|"
+        r"remote within the us\b",
+        description,
+        re.I,
+    ))
 
 
 def page_says_us(url):
@@ -164,6 +229,8 @@ def eligible(csv_path, as_of):
             if "careers.airbnb.com" in url and page_says_us(url):
                 continue
             if "jobs.ashbyhq.com" in url and ashby_says_us(url):
+                continue
+            if "adzuna." in url and adzuna_says_us(url):
                 continue
             # never publish corrupted text: some sweep lanes bake in mojibake
             if "\ufffd" in ((r.get("title") or "") + (r.get("location") or "") + (r.get("company") or "")):
