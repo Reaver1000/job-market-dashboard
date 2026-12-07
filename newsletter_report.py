@@ -48,6 +48,25 @@ MONEY = re.compile(
 )
 
 
+US_POSTAL = set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC".split())
+# Country codes that collide with US state codes when a lane writes "Remote - DE".
+US_POSTAL_AMBIGUOUS = {"DE", "IN", "CA", "IL", "GA", "AR", "CO", "PA", "VA", "MD", "MT", "WA", "ID"}
+
+
+def us_postal_signal(text):
+    """Workday-style locations such as Remote-MO or Remote, TX are US-only even
+    though the word Remote alone reads as worldwide."""
+    s = text or ""
+    for m in re.finditer(r"remote[\s_-]*-\s*([A-Za-z]{2})\b", s, re.I):
+        code = m.group(1).upper()
+        if code in US_POSTAL and code not in US_POSTAL_AMBIGUOUS and not re.search(r"-\s", m.group(0)):
+            return True
+    for m in re.finditer(r",\s*([A-Z]{2})\b", s):
+        if m.group(1) in US_POSTAL and m.group(1) not in US_POSTAL_AMBIGUOUS:
+            return True
+    return False
+
+
 US_SIGNAL = re.compile(
     r"united states|\busa\b|u\.s\.|\bus only\b|alabama|alaska|arizona|arkansas|california|colorado|connecticut|"
     r"delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|"
@@ -220,6 +239,8 @@ def eligible(csv_path, as_of):
             if str(r.get("remote")) != "1":
                 continue
             if us_only_title(r.get("title")) or us_only_title(r.get("location")):
+                continue
+            if us_postal_signal(r.get("location")):
                 continue
             url = (r.get("url") or "").strip()
             if url in US_ONLY_URLS:

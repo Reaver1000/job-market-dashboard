@@ -59,10 +59,27 @@ def region_of(loc):
 def sanity_checks(rows):
     """Fail loudly on the two failure classes from 2026-11-21/26:
     date parsing coverage, and forced remote flags that the lane's own text
-    does not support (the LinkedIn f_WT lesson)."""
+    does not support (the LinkedIn f_WT lesson).
+
+    Workday, Personio and BambooHR boards do not publish a posting date in
+    the block the scanner reads, so the coverage guard is applied to the
+    lanes that do carry dates, plus a looser overall floor. The undated
+    count is printed by source so a regression in a date-carrying lane still
+    shows up."""
+    dateless = {"ats_workday", "ats_personio", "ats_bamboohr"}
     dated = sum(1 for r in rows if (r.get("posted") or "").strip())
     cov = dated / max(1, len(rows))
-    assert cov >= 0.95, "dated coverage regressed: %.1f%% of rows carry a date" % (100 * cov)
+    datable = [r for r in rows if (r.get("source") or "") not in dateless]
+    datable_dated = sum(1 for r in datable if (r.get("posted") or "").strip())
+    cov_datable = datable_dated / max(1, len(datable))
+    assert cov_datable >= 0.99, "dated coverage regressed: %.1f%% of date-carrying lane rows carry a date" % (100 * cov_datable)
+    assert cov >= 0.90, "dated coverage regressed: %.1f%% of all rows carry a date" % (100 * cov)
+    undated_by_source = {}
+    for r in rows:
+        if (r.get("posted") or "").strip():
+            continue
+        s = r.get("source") or "?"
+        undated_by_source[s] = undated_by_source.get(s, 0) + 1
 
     lanes = {}
     for r in rows:
@@ -84,8 +101,10 @@ def sanity_checks(rows):
             raise AssertionError(
                 "lane group %r flags %.0f%% remote while only %.0f%% of its text says remote - forced flags without evidence"
                 % (g, 100 * rshare, 100 * tshare))
-    print("sanity checks pass: dated %.1f%%, %d lane groups verified (flags backed by text evidence)"
-          % (100 * cov, len(lanes)))
+    print("sanity checks pass: dated %.1f%% overall, %.1f%% among date-carrying lanes, %d lane groups verified (flags backed by text evidence)"
+          % (100 * cov, 100 * cov_datable, len(lanes)))
+    if undated_by_source:
+        print("undated by source: %s" % ", ".join("%s %d" % (k, v) for k, v in sorted(undated_by_source.items(), key=lambda x: -x[1])))
 
 
 def main():
