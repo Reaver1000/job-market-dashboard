@@ -1,6 +1,6 @@
 # Remote jobs outside the US, December 09, 2026
 
-The shortlist below is today's free 10. Subscribers get every still-active remote role outside the US: that is **665 roles today, including 183 new**, every posting linking to the original advert, pay shown where the ad shows it. Generated from [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily).
+The shortlist below is today's free 10. Subscribers get every still-active remote role outside the US: that is **563 roles today, including 183 new**, every posting linking to the original advert, pay shown where the ad shows it. Generated from [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily).
 
 ## Today's free shortlist (10 new)
 
@@ -17,7 +17,7 @@ The shortlist below is today's free 10. Subscribers get every still-active remot
 
 === PAYWALL: everything below goes in the paid section ===
 
-## All still-active roles (665 postings, 183 new today)
+## All still-active roles (563 postings, 183 new today)
 
 ## United Kingdom (77)
 
@@ -1023,7 +1023,7 @@ The shortlist below is today's free 10. Subscribers get every still-active remot
 - **Video Editor** @ zeely
   Remote | posted 2026-12-02 - https://jobs.ashbyhq.com/zeely/cd4d5800-dd23-4d2b-aa08-5fe64bd9a08a
 
-## Other (country-locked or unmapped) (175)
+## Other (country-locked or unmapped) (73)
 
 - **Social Media Intern** @ Bybit
   Pakistan - Remote | posted 2026-12-09 - https://job-boards.eu.greenhouse.io/bybit/jobs/5072571101
@@ -1031,10 +1031,6 @@ The shortlist below is today's free 10. Subscribers get every still-active remot
   Remote job | posted 2026-12-09 - https://careers.acturis.com/o/junior-insurance-technology-sales-executive
 - **Advanced Operations Project Engineer Ostomy Care** @ convatec
   Remote, Slovakia | posted 2026-12-09 - https://convatec.wd1.myworkdayjobs.com/en-us/convatec/job/remote-slovakia/advanced-operations-project-engineer-ostomy-care_jr00022266
-- **Director, Analytics Platform & Delivery** @ exactcare
-  NJ - Remote | posted 2026-12-09 - https://exactcare.wd1.myworkdayjobs.com/en-us/anewhealth_career_site/job/nj---remote/director--analytics-platform---delivery_r-109182
-- **Clinical Medicaid Program Integrity SME (RN/LPN)** @ gdit
-  Any Location / Remote | posted 2026-12-09 - https://gdit.wd5.myworkdayjobs.com/en-us/external_career_site/job/any-location--remote/clinical-medicaid-program-integrity-sme--rn-lpn-_rq233530-1
 - **Site Contracts Specialist II - Shanghai** @ syneoshealth
   CHN-Remote | posted 2026-12-09 - https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/chn-remote/site-contracts-specialist-i-ii-sr_25115004
 - **CRA II - Wuhan** @ syneoshealth
@@ -1093,80 +1089,8 @@ The shortlist below is today's free 10. Subscribers get every still-active remot
   Global (Remote) | posted 2026-12-07 - https://jobs.ashbyhq.com/rwazi/4538a33f-563f-4ca2-bed2-f20d86942fee
 - **Sales Director** @ rwazi
   Global (Remote) | posted 2026-12-07 - https://jobs.ashbyhq.com/rwazi/0af98d2a-c467-4637-a4fd-150b9203714e
-- **Associate Decision Support Analyst** @ acxiomllc
-  Remote/Homebased | posted 2026-12-07 - https://acxiomllc.wd5.myworkdayjobs.com/en-us/acxiomusa/job/remotehomebased/associate-decision-support-analyst_jr014791
-- **Program Director** @ amn
-  Remote - CT | posted 2026-12-07 - https://amn.wd1.myworkdayjobs.com/en-us/amn_careers/job/remote---ct/program-director_req24025
-- **Strategic Account Manager** @ amn
-  Remote - MA | posted 2026-12-07 - https://amn.wd1.myworkdayjobs.com/en-us/amn_careers/job/remote---ma/strategic-account-manager_req24059
-- **Agent(e) des ventes internes** @ allstate
-  CAN - QC (Remote) | posted 2026-12-07 - https://allstate.wd5.myworkdayjobs.com/en-us/allstate_careers/job/can---qc-remote/agent-e--des-ventes-internes_r35665
-- **Property Claims Advisor** @ allstate
-  Can - ON Outside GTA (Remote) | posted 2026-12-07 - https://allstate.wd5.myworkdayjobs.com/en-us/allstate_careers/job/can---on-outside-gta-remote/property-claims-advisor_r37390
-- **Business Analyst III Claims, DRG** @ centene
-  Remote-IN | posted 2026-12-07 - https://centene.wd5.myworkdayjobs.com/en-us/centene_external/job/remote-in/business-analyst-iii-claims--drg_1672988-1
-- **Member Support Intern - Remote** @ cisecurity
-  Remote | posted 2026-12-07 - https://cisecurity.wd1.myworkdayjobs.com/en-us/cis_external_career_site/job/remote/member-support-intern---remote_jr100256
-- **Senior Staff Premier Support Engineer (Security Clearance Required)** @ cloudera
-  Israel-Remote | posted 2026-12-07 - https://cloudera.wd5.myworkdayjobs.com/en-us/external_career/job/israel-remote/senior-staff-premier-support-engineer--security-clearence-_261613
-- **Certified Pharmacy Technician - Care** @ exactcare
-  OH - Remote | posted 2026-12-07 - https://exactcare.wd1.myworkdayjobs.com/en-us/anewhealth_career_site/job/oh---remote/certified-pharmacy-technician---care_r-108946
-- **Engagement Technician (Weekdays + Saturday)** @ exactcare
-  OH - Remote | posted 2026-12-07 - https://exactcare.wd1.myworkdayjobs.com/en-us/anewhealth_career_site/job/oh---remote/engagement-technician--weekdays---saturday-_r-109026-1
-- **Technical Support Analyst** @ fullsteam
-  CAN-ON-Remote | posted 2026-12-07 - https://fullsteam.wd1.myworkdayjobs.com/en-us/external/job/can-on-remote/technical-support-analyst_jr102381
-- **Assistant General Counsel - Technology & AI Contracting** @ ferguson
-  Remote | posted 2026-12-07 - https://ferguson.wd1.myworkdayjobs.com/en-us/ferguson_experienced/job/remote/assistant-general-counsel---technology---ai-contracting_r-142698
-- **Legal Contract Technology Manager - Ironclad** @ ferguson
-  Remote | posted 2026-12-07 - https://ferguson.wd1.myworkdayjobs.com/en-us/ferguson_experienced/job/remote/legal-contract-technology-manager---ironclad_r-142627
-- **Senior Manager of Technical Recovery** @ ferguson
-  Remote | posted 2026-12-07 - https://ferguson.wd1.myworkdayjobs.com/en-us/ferguson_experienced/job/remote/senior-manager-of-technical-recovery_r-142670
-- **Quality Lead Specialist** @ gehc
-  Remote | posted 2026-12-07 - https://gehc.wd5.myworkdayjobs.com/en-us/gehc_externalsite/job/remote/quality-lead-specialist_r4049315-1
-- **Client Service Technician** @ gehc
-  Remote | posted 2026-12-07 - https://gehc.wd5.myworkdayjobs.com/en-us/gehc_externalsite/job/remote/cyber-client-service-technician_r4049602-1
-- **Clinical Applications Specialist - Periop (Bilingual)** @ gehc
-  Remote | posted 2026-12-07 - https://gehc.wd5.myworkdayjobs.com/en-us/gehc_externalsite/job/remote/clinical-applications-specialist---periop--bilingual-_r4047595-1
-- **Data Engineer / Software Developer** @ gdit
-  Any Location / Remote | posted 2026-12-07 - https://gdit.wd5.myworkdayjobs.com/en-us/external_career_site/job/any-location--remote/software-developer-principal_rq232573-2
-- **DSNP Care Coordinator** @ healthfirst
-  Remote | posted 2026-12-07 - https://healthfirst.wd1.myworkdayjobs.com/en-us/healthfirst/job/remote/care-coordinator_r022872
-- **Senior Analytics Solutions Engineer** @ humana
-  Remote Nationwide | posted 2026-12-07 - https://humana.wd5.myworkdayjobs.com/en-us/humana_external_career_site/job/remote-nationwide/senior-analytics-solutions-engineer_r-433143
-- **Senior Business Intelligence** @ humana
-  Remote Nationwide | posted 2026-12-07 - https://humana.wd5.myworkdayjobs.com/en-us/humana_external_career_site/job/remote-nationwide/senior-business-intelligence_r-435568-1
-- **Contracts Counsel, Commercial** @ nant
-  Remote | posted 2026-12-07 - https://nant.wd5.myworkdayjobs.com/en-us/immunitybio/job/remote/contracts-counsel--commercial-contracts_r3144
-- **Solutions Consultant – Next Gen** @ nelnet
-  Remote | posted 2026-12-07 - https://nelnet.wd1.myworkdayjobs.com/en-us/mynelnet/job/remote/solutions-consultant---next-gen_r23441
-- **Implementation Project Manager – Financial Aid Solutions/ Student Systems** @ nelnet
-  Remote | posted 2026-12-07 - https://nelnet.wd1.myworkdayjobs.com/en-us/mynelnet/job/remote/implementation-project-manager---financial-aid-solutions--student-systems_r23443
-- **API Platform Administrator - AI Gateway - Remote US** @ situsamc
-  Remote | posted 2026-12-07 - https://situsamc.wd1.myworkdayjobs.com/en-us/situsamc/job/remote/associate--ai-operations-administrator_jr03323
-- **Platform Engineer - Remote** @ situsamc
-  Remote | posted 2026-12-07 - https://situsamc.wd1.myworkdayjobs.com/en-us/situsamc/job/remote/sr-platform-engineer---remote-us_jr02900
-- **Lead Site Reliability Engineer - Gen AI Team - Remote** @ situsamc
-  Remote | posted 2026-12-07 - https://situsamc.wd1.myworkdayjobs.com/en-us/situsamc/job/remote/lead-site-reliability-engineer---gen-ai-team---remote_jr03283
-- **Sr Site Reliability Engineer -Remote US** @ situsamc
-  Remote | posted 2026-12-07 - https://situsamc.wd1.myworkdayjobs.com/en-us/situsamc/job/remote/sr-site-reliability-engineer--remote-us_jr03043
-- **Lead Site Reliability Engineer - Remote** @ situsamc
-  Remote | posted 2026-12-07 - https://situsamc.wd1.myworkdayjobs.com/en-us/situsamc/job/remote/vp--site-reliability-engineer_jr03313
-- **Kiteworks System Administrator – 8-12 month Contract - Remote US** @ situsamc
-  Remote | posted 2026-12-07 - https://situsamc.wd1.myworkdayjobs.com/en-us/situsamc/job/remote/systems-administrator---kiteworks_jr03287
-- **Manager, Learning and Development** @ taxwell
-  Remote Location - All States | posted 2026-12-07 - https://taxwell.wd1.myworkdayjobs.com/en-us/taxwell/job/remote-location---all-states/manager--learning-and-development_r0003972
-- **Advanced Solutions Manager** @ ur
-  Remote Office | posted 2026-12-07 - https://ur.wd1.myworkdayjobs.com/en-us/urcareers/job/remote-office/advanced-solutions-manager_103339
-- **Long Haul Fiber Technician III (West Lafayette, IN area)** @ zayo
-  Remote - IN | posted 2026-12-07 - https://zayo.wd1.myworkdayjobs.com/en-us/zayo_careers/job/remote---in/long-haul-technician--portland-to-california-_r0017330
 - **Outcome Executive** @ gainsight
   MEX - Remote | posted 2026-12-05 - https://jobs.ashbyhq.com/gainsight/2b5e8768-cb7f-463d-ac44-73572d353008
-- **Technical Implementation Manager, Epic Vendor Integrations** @ amn
-  Remote - TX | posted 2026-12-05 - https://amn.wd1.myworkdayjobs.com/en-us/amn_careers/job/remote---tx/technical-implementation-manager--epic-vendor-integrations_req24080
-- **Business Process Analyst Senior – Electronic Health Records** @ gdit
-  Any Location / Remote | posted 2026-12-05 - https://gdit.wd5.myworkdayjobs.com/en-us/external_career_site/job/any-location--remote/business-process-analyst-senior---electronic-health-records_rq233030
-- **Strategic Account Executive - MENA** @ GitLab
-  Remote, KSA; Remote, UAE | posted 2026-12-04 - https://job-boards.greenhouse.io/gitlab/jobs/8637995002
 - **Business Development Assistant** @ Bybit
   Europe - Remote | posted 2026-12-04 - https://job-boards.eu.greenhouse.io/bybit/jobs/5003454101
 - **Client Services Analyst - Swedish** @ Bybit
@@ -1179,36 +1103,8 @@ The shortlist below is today's free 10. Subscribers get every still-active remot
   Europe - Remote | posted 2026-12-04 - https://job-boards.eu.greenhouse.io/bybit/jobs/5048918101
 - **Care Solutions Consultant** @ Honor
   Remote Position | posted 2026-12-04 - https://boards.greenhouse.io/honor/jobs/8909956002
-- **Inbound Sales Manager** @ Honor
-  Remote Position | posted 2026-12-04 - https://boards.greenhouse.io/honor/jobs/8973241002
 - **Community Lead & Talent Acquisition Advisor - DACH** @ ashby
   Remote - European Union | posted 2026-12-04 - https://jobs.ashbyhq.com/ashby/1f7e3bd7-a3a6-4ead-ab68-f126084868e3
-- **Product Line Marketing Manager, CIS Hardened Images - Remote** @ cisecurity
-  Remote | posted 2026-12-04 - https://cisecurity.wd1.myworkdayjobs.com/en-us/cis_external_career_site/job/remote/product-line-marketing-manager--cis-hardened-images---remote_jr100253
-- **Vice President of Software Engineering - Remote** @ cisecurity
-  Remote | posted 2026-12-04 - https://cisecurity.wd1.myworkdayjobs.com/en-us/cis_external_career_site/job/remote/vice-president-of-software-engineering---remote_jr100236
-- **Account Executive - Remote** @ cisecurity
-  Remote | posted 2026-12-04 - https://cisecurity.wd1.myworkdayjobs.com/en-us/cis_external_career_site/job/remote/account-executive---remote_jr100251
-- **Sr Principal Specialist Regulatory Affairs** @ convatec
-  LEX - Lexington MA Remote Worker | posted 2026-12-04 - https://convatec.wd1.myworkdayjobs.com/en-us/convatec/job/lex---lexington-ma-remote-worker/sr-principal-specialist-regulatory-affairs_jr00022079
-- **Sales Manager, Bangalore** @ envista
-  IND - Remote | posted 2026-12-04 - https://envista.wd1.myworkdayjobs.com/en-us/envistacareers/job/ind---remote/sales-manager--bangalore_r5028094
-- **Principal Engineer, Cloud Systems** @ healthfirst
-  Remote - FL | posted 2026-12-04 - https://healthfirst.wd1.myworkdayjobs.com/en-us/healthfirst/job/remote---fl/principal-engineer--cloud-systems_r022044
-- **Clinical Implementation Manager** @ nant
-  Remote | posted 2026-12-04 - https://nant.wd5.myworkdayjobs.com/en-us/immunitybio/job/remote/clinical-implementation-nurse-manager_r3146
-- **Clinical Trials Manager** @ nant
-  Remote | posted 2026-12-04 - https://nant.wd5.myworkdayjobs.com/en-us/immunitybio/job/remote/clinical-trials-manager_r3178-1
-- **Trial Master File Analyst** @ nant
-  Remote | posted 2026-12-04 - https://nant.wd5.myworkdayjobs.com/en-us/immunitybio/job/remote/trial-master-file-analyst_r3170
-- **Full Stack Software Engineer II - C#, .NET, Angular** @ nelnet
-  Remote | posted 2026-12-04 - https://nelnet.wd1.myworkdayjobs.com/en-us/mynelnet/job/remote/full-stack-software-engineer-ii---c---net--angular_r23446
-- **Senior Business Analyst - Digital Products & Integrations** @ oneok
-  Remote | posted 2026-12-04 - https://oneok.wd1.myworkdayjobs.com/en-us/oneok/job/remote/senior-business-analyst---digital-products---integrations_r9235-1
-- **HRIS Analyst** @ ryder
-  CAN - Remote ON | posted 2026-12-04 - https://ryder.wd5.myworkdayjobs.com/en-us/rydercareers/job/can---remote-on/hris-analyst_r191035
-- **Loan Remittance - SBO Product Support - Remote US** @ situsamc
-  Remote | posted 2026-12-04 - https://situsamc.wd1.myworkdayjobs.com/en-us/situsamc/job/remote/associate--product-support_jr03297
 - **Senior, Business Analyst** @ teladoc
   IND - Hyderabad - Remote | posted 2026-12-04 - https://teladoc.wd503.myworkdayjobs.com/en-us/teladochealth_is_hiring/job/ind---hyderabad---remote/senior--business-analyst_jr21342
 - **Team Lead, Engineering Technical Support** @ teladoc
@@ -1223,20 +1119,10 @@ The shortlist below is today's free 10. Subscribers get every still-active remot
   IND - Hyderabad - Remote | posted 2026-12-04 - https://teladoc.wd503.myworkdayjobs.com/en-us/teladochealth_is_hiring/job/ind---hyderabad---remote/senior-manager--software-engineering---oracle-financials_jr21363-1
 - **Senior OIC Engineer/APEX** @ teladoc
   IND - Hyderabad - Remote | posted 2026-12-04 - https://teladoc.wd503.myworkdayjobs.com/en-us/teladochealth_is_hiring/job/ind---hyderabad---remote/senior-oic-engineer-apex_jr21369
-- **Analyst Governance Risk & Compliance** @ trimble
-  Ukraine - Remote | posted 2026-12-04 - https://trimble.wd1.myworkdayjobs.com/en-us/trimblecareers/job/ukraine---remote/analyst--governance-risk---compliance_r58165
-- **Long Haul Technician III - Bellmead, TX** @ zayo
-  Remote - TX | posted 2026-12-04 - https://zayo.wd1.myworkdayjobs.com/en-us/zayo_careers/job/remote---tx/long-haul-technician--denver---salt-lake-city--2_r0017372
-- **Long Haul Technician III-Levittown, PA (Levittown, PA/ Somerton, PA/ Ewing, NJ or Hillsborough, NJ)** @ zayo
-  Remote - NJ | posted 2026-12-04 - https://zayo.wd1.myworkdayjobs.com/en-us/zayo_careers/job/remote---nj/long-haul-technician--columbus---toledo--1_r0017344
-- **Long Haul Fiber Technician III - The Dalles, OR** @ zayo
-  Remote - OR | posted 2026-12-04 - https://zayo.wd1.myworkdayjobs.com/en-us/zayo_careers/job/remote---or/long-haul-fiber-technician-iii---the-dalles--or_r0017621
 - **Business Systems Security Analyst** @ Wrike
   Estonia - Remote | posted 2026-12-03 - https://job-boards.greenhouse.io/wrike/jobs/4738294005
 - **Senior CloudOps Engineer (Network Engineer)** @ Wrike
   Estonia - Remote | posted 2026-12-03 - https://job-boards.greenhouse.io/wrike/jobs/4759123005
-- **Senior Product Builder - Talent Pool** @ Wrike
-  European Union - Remote | posted 2026-12-03 - https://job-boards.greenhouse.io/wrike/jobs/4710247005
 - **Senior Professional Services Consultant- German** @ Wrike
   Estonia - Remote | posted 2026-12-03 - https://job-boards.greenhouse.io/wrike/jobs/4630650005
 - **Staff Software Engineer** @ Wrike
@@ -1269,46 +1155,8 @@ The shortlist below is today's free 10. Subscribers get every still-active remot
   Montréal - Remote | posted 2026-12-03 - https://jobs.ashbyhq.com/hopper/2e8076c1-7d0d-419f-8bfd-a2d0f7442dd2
 - **Product Manager, Core** @ xbowcareers
   Europe (Remote) | posted 2026-12-03 - https://jobs.ashbyhq.com/xbowcareers/19f4e084-5dd0-4dfe-9d30-e8cb00b71642
-- **Technical QA and Automation Lead** @ appliedis
-  Remote - VA | posted 2026-12-03 - https://appliedis.wd5.myworkdayjobs.com/en-us/ais_careers/job/remote---va/technical-qa-and-automation-lead_jr2026001421
-- **Sr. Principal Solution Consultant** @ aspentech
-  Saudi Arabia (remote) | posted 2026-12-03 - https://aspentech.wd5.myworkdayjobs.com/en-us/aspentech/job/saudi-arabia-remote/sr-principal-solution-consultant_r9873
-- **Account Executive, Solutions (TX)** @ cambiumlearning
-  Remote | posted 2026-12-03 - https://cambiumlearning.wd1.myworkdayjobs.com/en-us/camb/job/remote/account-executive--solutions--tx-_req-4680
-- **Senior Manager, Ecommerce & Conversion** @ cambiumlearning
-  Remote | posted 2026-12-03 - https://cambiumlearning.wd1.myworkdayjobs.com/en-us/camb/job/remote/senior-manager--ecommerce---conversion_req-4698
-- **Business Development Representative** @ envista
-  FRA - Remote | posted 2026-12-03 - https://envista.wd1.myworkdayjobs.com/en-us/envistacareers/job/fra---remote/business-development-representative_r5027994
-- **Sales Manager, Kerr** @ envista
-  IND - Remote | posted 2026-12-03 - https://envista.wd1.myworkdayjobs.com/en-us/envistacareers/job/ind---remote/sales-manager--kerr_r5026724
-- **Senior Territory Manager** @ envista
-  ITA - Remote | posted 2026-12-03 - https://envista.wd1.myworkdayjobs.com/en-us/envistacareers/job/ita---remote/senior-territory-manager_r5027982-1
-- **Certified Pharmacy Technician - Start of Care** @ exactcare
-  OH - Remote | posted 2026-12-03 - https://exactcare.wd1.myworkdayjobs.com/en-us/anewhealth_career_site/job/oh---remote/certified-pharmacy-technician---start-of-care_r-109240
-- **Certified Pharmacy Technician - Patient Engagement (10:00AM - 6:30PM ET)** @ exactcare
-  OH - Remote | posted 2026-12-03 - https://exactcare.wd1.myworkdayjobs.com/en-us/anewhealth_career_site/job/oh---remote/certified-pharmacy-technician---patient-engagement--10-00am---6-30pm-et-_r-109241
-- **Call Center Pharmacy Technician - (Thursday to Monday, 3:30PM - 12:00AM ET)** @ exactcare
-  NJ - Remote | posted 2026-12-03 - https://exactcare.wd1.myworkdayjobs.com/en-us/anewhealth_career_site/job/nj---remote/pharmacy-technician---atm-cpn--thursday-to-monday--3-30pm---12-00am-et-_r-109060
-- **Associate Field Auditor** @ ferguson
-  Remote | posted 2026-12-03 - https://ferguson.wd1.myworkdayjobs.com/en-us/ferguson_experienced/job/remote/associate-field-auditor_r-139857-1
-- **Global Senior Sourcing Manager - HVAC** @ ferguson
-  Remote | posted 2026-12-03 - https://ferguson.wd1.myworkdayjobs.com/en-us/ferguson_experienced/job/remote/global-senior-sourcing-manager---hvac_r-139277
-- **Oracle Data Appliance Specialist** @ gdit
-  Any Location / Remote | posted 2026-12-03 - https://gdit.wd5.myworkdayjobs.com/en-us/external_career_site/job/any-location--remote/oracle-data-appliance-specialist_rq233445
 - **Relationship Manager (Alberta)** @ myhcm
   Remote Alberta | posted 2026-12-03 - https://myhcm.wd3.myworkdayjobs.com/en-us/betway/job/remote-alberta/customer-relationship-manager--alberta-_jr12582
-- **Strategic Business Development Director** @ nextgen
-  Remote GA | posted 2026-12-03 - https://nextgen.wd5.myworkdayjobs.com/en-us/nextgen_careers/job/remote-ga/strategic-business-development-director_r-101849
-- **Director, Product Management Data & Analytics** @ nextgen
-  Remote GA | posted 2026-12-03 - https://nextgen.wd5.myworkdayjobs.com/en-us/nextgen_careers/job/remote-ga/director--product-management-data---analytics_r-101835
-- **Senior Workday Developer** @ oneok
-  Remote | posted 2026-12-03 - https://oneok.wd1.myworkdayjobs.com/en-us/oneok/job/remote/it-applications-professional-iv_r9259-1
-- **Manager Advisory Services** @ premierinc
-  Remote | posted 2026-12-03 - https://premierinc.wd1.myworkdayjobs.com/en-us/external_professional/job/remote/manager-advisory-services_r0008556
-- **Compliance Analyst** @ swbc
-  Remote | posted 2026-12-03 - https://swbc.wd1.myworkdayjobs.com/en-us/swbccareers/job/remote/compliance-analyst_r0015847
-- **Transaction Monitoring Manager** @ swbc
-  Remote | posted 2026-12-03 - https://swbc.wd1.myworkdayjobs.com/en-us/swbccareers/job/remote/transaction-monitoring-manager_r0015850-2
 - **Risk Analyst I** @ Motive
   Pakistan - Remote | posted 2026-12-02 - https://job-boards.greenhouse.io/gomotive/jobs/8917785002
 - **Sales Compliance Analyst I** @ Motive
@@ -1323,57 +1171,5 @@ The shortlist below is today's free 10. Subscribers get every still-active remot
   Remote-Taipei | posted 2026-12-02 - https://jobs.ashbyhq.com/uipath/c7ebfe37-6340-4111-a7c0-4872c3c37eb7
 - **Data Governance Analyst - Full Time Hybrid - Temp to Perm** @ ACCUFILE, INC.
   Remote job | posted 2026-12-02 - https://accufilecareers.recruitee.com/o/data-governance-analyst-full-time-hybrid-temp-to-perm
-- **Forensic Accountant** @ appliedis
-  Remote - VA | posted 2026-12-02 - https://appliedis.wd5.myworkdayjobs.com/en-us/ais_careers/job/remote---va/forensic-accountant_jr2026001481
-- **Senior Data Scientist** @ automationanywhere
-  IN Bengaluru Remote | posted 2026-12-02 - https://automationanywhere.wd5.myworkdayjobs.com/en-us/automationanywherejobs/job/in-bengaluru-remote/senior-data-scientist_jr1557
-- **Senior Psychometrician** @ cambiumlearning
-  Remote | posted 2026-12-02 - https://cambiumlearning.wd1.myworkdayjobs.com/en-us/camb/job/remote/senior-psychometrician_req-4710
-- **Sales Development Specialist, SMB** @ choicehotels
-  Field/Remote | posted 2026-12-02 - https://choicehotels.wd5.myworkdayjobs.com/en-us/external/job/fieldremote/sales-development-specialist--smb_r22770
-- **Senior Cybersecurity Solutions Engineer - Remote** @ cisecurity
-  Remote | posted 2026-12-02 - https://cisecurity.wd1.myworkdayjobs.com/en-us/cis_external_career_site/job/remote/senior-cybersecurity-solutions-engineer---remote_jr100238
-- **Retention Specialist** @ exactcare
-  OH - Remote | posted 2026-12-02 - https://exactcare.wd1.myworkdayjobs.com/en-us/anewhealth_career_site/job/oh---remote/retention-specialist_r-109215
-- **Pharmacy Technician - Call Center** @ exactcare
-  NJ - Remote | posted 2026-12-02 - https://exactcare.wd1.myworkdayjobs.com/en-us/anewhealth_career_site/job/nj---remote/pharmacy-technician---call-center_r-109239
-- **Clinical Pharmacist - Care** @ exactcare
-  OH - Remote | posted 2026-12-02 - https://exactcare.wd1.myworkdayjobs.com/en-us/anewhealth_career_site/job/oh---remote/clinical-pharmacist---care_r-108999
-- **Events Manager** @ fullsteam
-  CAN-ON-Remote | posted 2026-12-02 - https://fullsteam.wd1.myworkdayjobs.com/en-us/external/job/can-on-remote/events-manager_jr102354
-- **Ecommerce Personalization Specialist - Remote** @ ferguson
-  Remote | posted 2026-12-02 - https://ferguson.wd1.myworkdayjobs.com/en-us/ferguson_experienced/job/remote/ecommerce-personalization-specialist---remote_r-142628
-- **Sales Representative – Commercial Replacement, Baltics (Latvia & Estonia)** @ goodyear
-  Estonia > Remote | posted 2026-12-02 - https://goodyear.wd1.myworkdayjobs.com/en-us/goodyearcareers/job/estonia--remote/job-posting-title-sales-representative---commercial-replacement--baltics--latvia---estonia-_jr-40114884
-- **Data Analyst Senior** @ gdit
-  Any Location / Remote | posted 2026-12-02 - https://gdit.wd5.myworkdayjobs.com/en-us/external_career_site/job/any-location--remote/data-analyst-senior_rq233153-1
-- **Data Architect / Integration Engineer** @ gdit
-  Any Location / Remote | posted 2026-12-02 - https://gdit.wd5.myworkdayjobs.com/en-us/external_career_site/job/any-location--remote/data-architect---integration-engineer_rq232922
-- **Senior Healthcare Data Analyst** @ healthfirst
-  Remote | posted 2026-12-02 - https://healthfirst.wd1.myworkdayjobs.com/en-us/healthfirst/job/remote/senior-healthcare-data-analyst_r022742
-- **Director, Care Management** @ humana
-  Remote Nationwide | posted 2026-12-02 - https://humana.wd5.myworkdayjobs.com/en-us/humana_external_career_site/job/remote-nationwide/director--care-management_r-436201
-- **Sales Executive** @ nextgen
-  Remote GA | posted 2026-12-02 - https://nextgen.wd5.myworkdayjobs.com/en-us/nextgen_careers/job/remote-ga/sales-executive_r-101848
-- **Data Engineer** @ nelnet
-  Remote | posted 2026-12-02 - https://nelnet.wd1.myworkdayjobs.com/en-us/mynelnet/job/remote/data-engineer_r23435
-- **Senior Director, Strategic Supplier Engagement (SSE), Clinical** @ premierinc
-  Remote | posted 2026-12-02 - https://premierinc.wd1.myworkdayjobs.com/en-us/external_professional/job/remote/senior-director--strategic-supplier-engagement--sse---clinical_r0008606
-- **Senior FP&A Implementation Specialist** @ rkl
-  Remote | posted 2026-12-02 - https://rkl.wd1.myworkdayjobs.com/en-us/rkl/job/remote/senior-fp-a-specialist_r1627
-- **Solution Architect** @ sailpoint
-  Remote (Dubai, UAE) | posted 2026-12-02 - https://sailpoint.wd1.myworkdayjobs.com/en-us/sailpoint/job/remote-dubai-uae/solution-architect_r014565
-- **Director Program Management** @ swbc
-  Remote Site - TX | posted 2026-12-02 - https://swbc.wd1.myworkdayjobs.com/en-us/swbccareers/job/remote-site---tx/director-program-management_r0015852-1
-- **VOC Analyst** @ swbc
-  Remote Site - TX | posted 2026-12-02 - https://swbc.wd1.myworkdayjobs.com/en-us/swbccareers/job/remote-site---tx/voc-analyst-1_r0015828-2
-- **HR Systems Analyst - Workday Payroll** @ virtua
-  100% Remote | posted 2026-12-02 - https://virtua.wd1.myworkdayjobs.com/en-us/virtua_health_external_career_site/job/100-remote/hr-systems-analyst---workday-payroll_r1063449
-- **HIM Coder - Remote/Willingboro (PT) CCS Required** @ virtua
-  100% Remote | posted 2026-12-02 - https://virtua.wd1.myworkdayjobs.com/en-us/virtua_health_external_career_site/job/100-remote/him-coder---remote-willingboro--pt--ccs-required_r1064005-1
-- **MPS Market Manager - Bilingual Armenian Required (LA Metro/North Hollywood - Surrounding Areas)** @ usbank
-  Remote, CA | posted 2026-12-02 - https://usbank.wd1.myworkdayjobs.com/en-us/elavon_careers/job/remote-ca/mps-market-manager---bilingual-armenian-required--la-metro-north-hollywood---surrounding-areas-_2026-0031979-1
-- **MPS Market Manager - Bilingual Russian Required (LA Metro/West Hollywood - Surrounding Areas)** @ usbank
-  Remote, CA | posted 2026-12-02 - https://usbank.wd1.myworkdayjobs.com/en-us/elavon_careers/job/remote-ca/mps-market-manager---bilingual-russian-required--la-metro-west-hollywood---surrounding-areas-_2026-0031978-1
 ---
 Method: [remote-job-engine](https://github.com/Reaver1000/remote-job-engine) sweeps 80+ public sources. The digest keeps remote postings whose recognised region is not the United States, posted within 7 days. No aggregator spam, no ghost-padding: everything here was live on an employer board this week. Subscribe for the daily issue: https://remotenotamerica.substack.com. Open archive of the free shortlists: https://github.com/Reaver1000/remote-jobs-outside-the-us

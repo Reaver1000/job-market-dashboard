@@ -1,6 +1,6 @@
 # Remote jobs outside the US, December 09, 2026
 
-The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 665 today including 183 new. 
+The daily free shortlist: 10 new remote postings outside the US. Subscribers to the newsletter get every still-active remote role, 563 today including 183 new. 
 
 ## Free shortlist (2026-12-09)
 
