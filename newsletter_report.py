@@ -620,10 +620,17 @@ def render(entries, with_headers=True):
         by_reg = defaultdict(list)
         for e in entries:
             by_reg[e[3]].append(e)
-        for reg in REGION_ORDER:
+        # Every region must appear or the count in the heading lies. "Other"
+        # (country-locked or unmapped) used to be dropped silently: on
+        # 2026-12-09 the paid post promised 665 roles and listed 490.
+        order = list(REGION_ORDER) + sorted(
+            (r for r in by_reg if r not in REGION_ORDER), key=lambda r: -len(by_reg[r])
+        )
+        for reg in order:
             if reg not in by_reg:
                 continue
-            lines.append("## %s (%d)" % (reg, len(by_reg[reg])))
+            label = "Other (country-locked or unmapped)" if reg == "Other" else reg
+            lines.append("## %s (%d)" % (label, len(by_reg[reg])))
             lines.append("")
             for r, p, age, _, pay in by_reg[reg]:
                 lines.append(entry_lines(r, p, pay))
