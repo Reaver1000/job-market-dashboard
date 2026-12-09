@@ -19,6 +19,7 @@ import time
 import urllib.error
 import urllib.request
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -28,10 +29,10 @@ FREE_CAP = 10
 
 REGION_RULES = [
     ("United States", r"united states|\busa\b|u\.s\.|\bus\b|\bamerica\b|new york|san francisco|los angeles|chicago|boston|austin|seattle|denver|atlanta|dallas|miami|philadelphia|phoenix|houston|washington"),
-    ("Canada", r"canada|toronto|vancouver|montreal|ottawa|calgary"),
+    ("Canada", r"canada|toronto|vancouver|montreal|ottawa|calgary|british columbia|victoria(?=,?\s*b\.?c\b)"),
     ("United Kingdom", r"united kingdom|\buk\b|\bengland\b|scotland|wales|london|manchester|birmingham|\bleeds\b|bristol|edinburgh|glasgow"),
     ("Germany", r"germany|deutschland|berlin|munich|m\u00fcnchen|hamburg|frankfurt|cologne|k\u00f6ln|leipzig|stuttgart|d\u00fcsseldorf|dusseldorf|dresden|nuremberg|heidelberg"),
-    ("Europe", r"france|paris|netherlands|amsterdam|spain|madrid|barcelona|italy|milan|rome|poland|warsaw|ireland|dublin|austria|vienna|switzerland|zurich|belgium|brussels|sweden|stockholm|denmark|copenhagen|finland|helsinki|norway|oslo|portugal|lisbon|czech|prague"),
+    ("Europe", r"france|paris|netherlands|amsterdam|spain|madrid|barcelona|italy|milan|rome|poland|warsaw|ireland|dublin|austria|vienna|switzerland|zurich|belgium|brussels|sweden|stockholm|denmark|copenhagen|finland|helsinki|norway|oslo|portugal|lisbon|czech|prague|\beu\b"),
     ("EMEA", r"emea"),
     ("APAC", r"apac|asia|singapore|japan|tokyo|india|australia|sydney|china|hong kong|korea|taiwan|new zealand|vietnam|thailand|indonesia|philippines|malaysia"),
     ("LATAM", r"latam|brazil|mexico|argentina|colombia|chile|peru"),
@@ -82,6 +83,9 @@ US_SIGNAL = re.compile(
 US_ONLY_URLS = {
     "https://careers.airbnb.com/positions/7662244",
     "https://careers.airbnb.com/positions/7107054",
+    # EQT tax roles apply through a US form (OMB burden statement) and the
+    # advert works on US international tax filings; location just says Remote.
+    "https://job-boards.greenhouse.io/eqtcorporation/jobs/5486035008",
     "https://job-boards.greenhouse.io/verkada/jobs/5313949007",
     "https://job-boards.greenhouse.io/discord/jobs/8649856002",
     "https://jobs.ashbyhq.com/posthog/a1639467-d34d-4817-835a-b4b5be320129",
@@ -92,6 +96,17 @@ US_ONLY_URLS = {
     "https://www.adzuna.co.uk/jobs/details/5991245980",
     "https://jobs.ashbyhq.com/clera/b801d846-77c6-490d-b095-099584c704f3",
     "https://jobs.ashbyhq.com/clera/7017bdbc-73ce-473d-bf0a-7e71a6570aa3",
+    # "This position may be performed remotely from anywhere in the United States."
+    "https://job-boards.greenhouse.io/eclinicalsolutions/jobs/5319168007",
+    # US healthcare company; application form asks "Are you legally authorized
+    # to work in the United States of America?" and the role needs 50% US travel.
+    "https://job-boards.greenhouse.io/garnerhealth/jobs/6283917004",
+}
+
+# Whole Workday tenants that only hire in the United States. CareSource is a US
+# Medicaid insurer and every one of its boards names a US city or state.
+US_ONLY_HOSTS = {
+    "caresource.wd1.myworkdayjobs.com",
 }
 
 # Same role, different ad copy. Keep the newer posting.
@@ -104,6 +119,19 @@ SUPPRESS_URLS = {
 _PAGE_US_CACHE = {}
 _ASHBY_CACHE = {}
 _ADZUNA_CACHE = {}
+_WD_CACHE = {}
+_PAGE_BLOCK_CACHE = {}
+
+US_PAGE_SIGNAL = re.compile(
+    r"remotely (?:from|within) (?:anywhere in )?the (?:united states|u\.s\.)|"
+    r"remote within the (?:united states|u\.s\.)|"
+    r"must (?:be |live |reside ){0,2}(?:located |based )?in the (?:united states|u\.s\.)|"
+    r"this (?:position|role|job) (?:is|will be) (?:based|located) in the (?:united states|u\.s\.)|"
+    r"open (?:only )?to (?:candidates|applicants) (?:located|residing) in the (?:us|united states)|"
+    r"authorized to work in the (?:united states|us)(?!\w)|"
+    r"us[- ]only\b",
+    re.I,
+)
 
 
 def adzuna_says_us(url):
@@ -175,7 +203,12 @@ def ashby_says_us(url):
     if not job:
         return False
     country = ((job.get("address") or {}).get("postalAddress") or {}).get("addressCountry", "")
-    if str(country).upper() in ("USA", "US"):
+    # Ashby returns either the code (US) or the full name (United States),
+    # depending on the board. Both mean the same thing, and Talkiatry and Kin
+    # slipped into the 2026-12-08 free list because only the code was handled.
+    if re.sub(r"[^a-z]", "", str(country).lower()) in (
+        "us", "usa", "unitedstates", "unitedstatesofamerica",
+    ):
         return True
     description = "%s %s" % (job.get("descriptionPlain") or "", job.get("descriptionHtml") or "")
     return bool(re.search(
@@ -208,13 +241,212 @@ def page_says_us(url):
     return result
 
 
-def region_of(loc):
+def workday_country(url):
+    """Workday job pages carry JSON-LD with the job's country. The sweep only
+    sees location "Remote" for most Workday rows, which is how CareSource, a
+    US Medicaid insurer hiring in Dayton, reached the 2026-12-08 free list.
+
+    Returns "us", "other" or "unknown". Workday rate-limits hard, so a failed
+    fetch is unknown, never US: the caller keeps the role in the paid list but
+    strips its worldwide label, which keeps it out of the free ten without
+    pretending a Swiss or German role is American.
+    """
+    if url in _WD_CACHE:
+        return _WD_CACHE[url]
+    _WD_CACHE[url] = _fetch_workday_country(url)
+    return _WD_CACHE[url]
+
+
+def _fetch_workday_country(url):
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(
+                url,
+                headers={
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0",
+                    "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
+                    "Accept-Language": "en-US,en;q=0.9",
+                },
+            )
+            raw = urllib.request.urlopen(req, timeout=10).read().decode("utf-8", "replace")
+            found = re.search(r'"addressCountry"\s*:\s*"([^"]+)"', raw)
+            if not found:
+                found = re.search(
+                    r'"applicantLocationRequirements"\s*:\s*\{[^{}]*"name"\s*:\s*"([^"]+)"', raw
+                )
+            if not found:
+                return "unknown"
+            country = re.sub(r"[^a-z]", "", found.group(1).lower())
+            if country in ("us", "usa", "unitedstates", "unitedstatesofamerica"):
+                return "us"
+            return "other" if country else "unknown"
+        except urllib.error.HTTPError:
+            # 429 and friends will not improve on an immediate retry.
+            return "unknown"
+        except Exception:
+            if attempt == 0:
+                time.sleep(1.5)
+    return "unknown"
+
+
+def _wd_candidate(r):
+    """Cheap pre-filter for the Workday country check, kept in sync with the
+    guards in eligible()."""
+    if str(r.get("remote")) != "1":
+        return False
+    url = (r.get("url") or "").strip()
+    if "myworkdayjobs.com" not in url:
+        return False
+    if us_only_title(r.get("title")) or us_only_title(r.get("location")):
+        return False
+    if us_postal_signal(r.get("location")):
+        return False
+    return region_of(r.get("location"), r.get("title")) in ("Remote, worldwide", "Other")
+
+
+def prefetch_workday(rows):
+    """One HTTP request per ambiguous Workday row, hundreds a day, so run them
+    concurrently. Four workers keeps Workday's rate limiter from answering 429
+    to everything. Verdicts are cached on disk because a posting's country does
+    not change once published."""
+    load_wd_cache()
+    urls = [r["url"].strip() for r in rows if _wd_candidate(r) and r["url"].strip() not in _WD_CACHE]
+    if not urls:
+        return
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results = list(pool.map(_fetch_workday_country, urls))
+    for url, result in zip(urls, results):
+        _WD_CACHE[url] = result
+    save_wd_cache()
+
+
+WD_CACHE_FILE = os.path.join(DATA, "workday_country.json")
+
+
+def load_wd_cache():
+    if _WD_CACHE or not os.path.exists(WD_CACHE_FILE):
+        return
+    try:
+        _WD_CACHE.update(json.loads(open(WD_CACHE_FILE, encoding="utf-8").read()))
+    except Exception:
+        pass
+
+
+def save_wd_cache():
+    # "unknown" is a rate-limit answer, not a fact about the posting, so it is
+    # kept out of the cache and retried on the next run.
+    try:
+        stable = {k: v for k, v in _WD_CACHE.items() if v != "unknown"}
+        with open(WD_CACHE_FILE, "w", encoding="utf-8") as f:
+            json.dump(stable, f, ensure_ascii=False, indent=0)
+    except Exception:
+        pass
+
+
+def _page_candidate(r):
+    """Rows that would be labelled "Remote, worldwide" and whose provider has
+    no structured country field, so the advert page is the only evidence."""
+    if str(r.get("remote")) != "1":
+        return False
+    url = (r.get("url") or "").strip()
+    if not url or any(h in url for h in ("jobs.ashbyhq.com", "adzuna.", "myworkdayjobs.com", "careers.airbnb.com")):
+        return False
+    if us_only_title(r.get("title")) or us_only_title(r.get("location")):
+        return False
+    if us_postal_signal(r.get("location")):
+        return False
+    return region_of(r.get("location"), r.get("title")) == "Remote, worldwide"
+
+
+def prefetch_pages(rows):
+    """Same idea as the Workday prefetch: read the world-wide-labelled adverts
+    concurrently once, then the filter loop reads the cache."""
+    urls = [r["url"].strip() for r in rows if _page_candidate(r) and r["url"].strip() not in _PAGE_BLOCK_CACHE]
+    if not urls:
+        return
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        results = list(pool.map(page_verdict, urls))
+    for url, result in zip(urls, results):
+        _PAGE_BLOCK_CACHE[url] = result
+
+
+def page_verdict(url, retry_unknown=False):
+    """The advert itself can name a US-only restriction that the sweep's
+    location field misses. Only strong location phrases count: "United States"
+    on its own appears in equal-opportunity boilerplate on almost every US
+    company page, including genuinely global roles.
+
+    Returns "us", "other" or "unknown". The three-way answer matters because
+    a failed fetch must not read as "not US": on 2026-12-09 Garner Health
+    (a US-only role) took a free slot after its page returned nothing during
+    the concurrent prefetch. The paid list may keep an unverified row; a free
+    slot needs positive proof."""
+    cached = _PAGE_BLOCK_CACHE.get(url)
+    if cached is not None and not (retry_unknown and cached == "unknown"):
+        return cached
+    result = "unknown"
+    for attempt in range(2 if retry_unknown else 1):
+        try:
+            req = urllib.request.Request(
+                url,
+                headers={
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0",
+                    "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
+                    "Accept-Language": "en-US,en;q=0.9",
+                },
+            )
+            raw = urllib.request.urlopen(req, timeout=12).read().decode("utf-8", "replace")
+            text = re.sub(r"<script.*?</script>|<style.*?</style>", " ", raw, flags=re.S | re.I)
+            text = re.sub(r"<[^>]+>", " ", text)
+            text = re.sub(r"\s+", " ", text)
+            result = "us" if US_PAGE_SIGNAL.search(text) else "other"
+            break
+        except Exception:
+            result = "unknown"
+            if attempt == 0:
+                time.sleep(1.5)
+    _PAGE_BLOCK_CACHE[url] = result
+    return result
+
+
+def page_us_only(url):
+    return page_verdict(url) == "us"
+
+
+def region_of(loc, title=""):
     s = " %s " % str(loc or "").lower()
+    # "New South Wales" contains "wales", which the UK rule caught, so an
+    # Alcon job in remote New South Wales was published as United Kingdom on
+    # 2026-12-09. Australian states are settled before the country rules run.
+    if re.search(
+        r"new south wales|queensland|tasmania|western australia|south australia"
+        r"|\bvictoria\b(?!\s*,?\s*(?:bc\b|b\.c\.|british columbia|canada))",
+        s,
+    ):
+        return "APAC"
     for label, pattern in REGION_RULES:
         if re.search(pattern, s):
             return label
-    if re.search(r"remote|anywhere|worldwide|global", s):
+    # A place named in the title settles it when the location field is vague:
+    # "B2B Marketing - India" arrived with location "Remote" and was labelled
+    # worldwide. US titles are already dropped by us_only_title, so the US
+    # rule is not reused here (it would match the word "us").
+    t = " %s " % str(title or "").lower()
+    for label, pattern in REGION_RULES:
+        if label != "United States" and re.search(pattern, t):
+            return label
+    # Only a bare remote/anywhere/worldwide value earns the worldwide label.
+    # "Remote - Islamabad" or "Pakistan - Remote" names a country we do not
+    # map, and calling that worldwide is how Pakistan-only roles crept into
+    # the free shortlist on 2026-12-08.
+    if re.fullmatch(
+        r"\s*(?:remote|anywhere|worldwide|global)"
+        r"(?:\s*[-/|,]\s*(?:remote|anywhere|worldwide|global))?\s*",
+        str(loc or "").strip().lower(),
+    ):
         return "Remote, worldwide"
+    if re.search(r"remote|anywhere|worldwide|global", s):
+        return "Other"
     return None
 
 
@@ -235,36 +467,59 @@ def eligible(csv_path, as_of):
     """Fresh (<=7d), remote, non-US rows with region, from one snapshot."""
     out = []
     with open(csv_path, encoding="utf-8", newline="") as f:
-        for r in csv.DictReader(f):
-            if str(r.get("remote")) != "1":
+        rows = list(csv.DictReader(f))
+    prefetch_workday(rows)
+    prefetch_pages(rows)
+    for r in rows:
+        if str(r.get("remote")) != "1":
+            continue
+        if us_only_title(r.get("title")) or us_only_title(r.get("location")):
+            continue
+        if us_postal_signal(r.get("location")):
+            continue
+        url = (r.get("url") or "").strip()
+        if url in US_ONLY_URLS:
+            continue
+        if url in SUPPRESS_URLS:
+            continue
+        if re.sub(r"^https?://", "", url).split("/")[0].lower() in US_ONLY_HOSTS:
+            continue
+        if "careers.airbnb.com" in url and page_says_us(url):
+            continue
+        if "jobs.ashbyhq.com" in url and ashby_says_us(url):
+            continue
+        if "adzuna." in url and adzuna_says_us(url):
+            continue
+        # never publish corrupted text: some sweep lanes bake in mojibake
+        if "\ufffd" in ((r.get("title") or "") + (r.get("location") or "") + (r.get("company") or "")):
+            continue
+        reg = region_of(r.get("location"), r.get("title"))
+        if reg is None or reg == "United States":
+            continue
+        # "Remote" with no country is the weakest claim in the list, so read
+        # the advert before standing behind it. Structured providers were
+        # already checked above.
+        if reg == "Remote, worldwide" and not any(
+            h in url for h in ("jobs.ashbyhq.com", "adzuna.", "myworkdayjobs.com", "careers.airbnb.com")
+        ):
+            if page_us_only(url):
                 continue
-            if us_only_title(r.get("title")) or us_only_title(r.get("location")):
+        # A bare "Remote" on Workday hides the real country in the page's
+        # JSON-LD; check it before claiming the role is open anywhere. If the
+        # page cannot be read, the role keeps its place in the paid list but
+        # loses the worldwide label, so it cannot take a free slot.
+        if reg in ("Remote, worldwide", "Other") and "myworkdayjobs.com" in url:
+            verdict = workday_country(url)
+            if verdict == "us":
                 continue
-            if us_postal_signal(r.get("location")):
-                continue
-            url = (r.get("url") or "").strip()
-            if url in US_ONLY_URLS:
-                continue
-            if url in SUPPRESS_URLS:
-                continue
-            if "careers.airbnb.com" in url and page_says_us(url):
-                continue
-            if "jobs.ashbyhq.com" in url and ashby_says_us(url):
-                continue
-            if "adzuna." in url and adzuna_says_us(url):
-                continue
-            # never publish corrupted text: some sweep lanes bake in mojibake
-            if "\ufffd" in ((r.get("title") or "") + (r.get("location") or "") + (r.get("company") or "")):
-                continue
-            reg = region_of(r.get("location"))
-            if reg is None or reg == "United States":
-                continue
-            p = (r.get("posted") or "").strip()
-            if not re.match(r"\d{4}-\d{2}-\d{2}$", p):
-                continue
-            age = (as_of - datetime.strptime(p, "%Y-%m-%d").date()).days
-            if 0 <= age <= 7:
-                out.append((r, p, age, reg, has_pay(r)))
+            if verdict == "unknown":
+                reg = "Other"
+        p = (r.get("posted") or "").strip()
+        if not re.match(r"\d{4}-\d{2}-\d{2}$", p):
+            continue
+        age = (as_of - datetime.strptime(p, "%Y-%m-%d").date()).days
+        if 0 <= age <= 7:
+            out.append((r, p, age, reg, has_pay(r)))
     return out
 
 
@@ -287,6 +542,13 @@ def role_key(row):
     )
 
 
+def url_key(u):
+    """A posting keeps its URL when the title is reworded, so the ledger also
+    matches on URL. Query strings and trailing slashes are ignored."""
+    u = re.sub(r"[?#].*$", "", str(u or "").strip()).rstrip("/").lower()
+    return u
+
+
 def load_sent():
     if not os.path.exists(SENT_FILE):
         return {}
@@ -302,9 +564,9 @@ def save_sent(sent):
         json.dump(sent, f, ensure_ascii=False, indent=1)
 
 
-def pick_free(rows, cap=FREE_CAP):
+def pick_order(rows):
     """Round-robin across regions (biggest regions first), pay-marked and
-    freshest first within each region."""
+    freshest first within each region, as one flat list."""
     rows = dedupe_rows(rows)
     by_reg = defaultdict(list)
     for entry in rows:
@@ -314,18 +576,20 @@ def pick_free(rows, cap=FREE_CAP):
     order = sorted(by_reg, key=lambda r: -len(by_reg[r]))
     picked = []
     i = 0
-    while len(picked) < cap:
+    while True:
         added = False
         for reg in order:
             if i < len(by_reg[reg]):
                 picked.append(by_reg[reg][i])
                 added = True
-                if len(picked) >= cap:
-                    break
         if not added:
             break
         i += 1
     return picked
+
+
+def pick_free(rows, cap=FREE_CAP):
+    return pick_order(rows)[:cap]
 
 
 def dedupe_rows(rows):
@@ -391,8 +655,32 @@ def main():
 
     full_rows = dedupe_rows(eligible(today_path, date.today()))
     sent = load_sent()
-    new_rows = [entry for entry in full_rows if "|".join(role_key(entry[0])) not in sent]
-    free_rows = pick_free(new_rows)
+    sent_urls = {url_key(v.get("url")) for v in sent.values() if v.get("url")}
+    new_rows = [
+        entry for entry in full_rows
+        if "|".join(role_key(entry[0])) not in sent
+        and url_key(entry[0].get("url")) not in sent_urls
+    ]
+    # Country-locked roles stay in the paid list with an Other label but do not
+    # take a free slot that a genuinely open role could use.
+    free_rows = []
+    for entry in pick_order([e for e in new_rows if e[3] != "Other"]):
+        url = (entry[0].get("url") or "").strip()
+        # A free slot has to be provable. Ashby, Adzuna and Workday rows were
+        # already checked against structured country data in eligible(); for
+        # everything else the advert page itself has to say something other
+        # than the US, and a page we could not read does not count.
+        if any(h in url for h in ("jobs.ashbyhq.com", "adzuna.", "myworkdayjobs.com", "careers.airbnb.com")):
+            verdict = "other"
+        else:
+            verdict = page_verdict(url, retry_unknown=True)
+        if verdict != "other":
+            print("  dropped from free (%s): %s @ %s"
+                  % (verdict, (entry[0].get("title") or "")[:50], entry[0].get("company")))
+            continue
+        free_rows.append(entry)
+        if len(free_rows) >= FREE_CAP:
+            break
     paid_rows = full_rows
 
     full_path = os.path.join(DATA, "newsletter_full_%s.csv" % today)
@@ -477,6 +765,7 @@ def main():
         sent.setdefault(key, {
             "title": (row.get("title") or "").strip(),
             "company": (row.get("company") or "").strip(),
+            "url": (row.get("url") or "").strip(),
             "first_sent": today,
         })
     save_sent(sent)

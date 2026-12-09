@@ -1,13 +1,14 @@
 # Job Market Dashboard
 
-A BI dashboard over a snapshot of **64,891 live job postings** collected from **2,024
-companies** on **2026-12-07** by my own job discovery pipeline
+A BI dashboard over a snapshot of **64,573 live job postings** collected from **1,997
+companies** on **2026-12-09** by my own job discovery pipeline
 ([remote-job-engine](https://github.com/Reaver1000/remote-job-engine)). The sweep runs daily
 and `data/latest.csv` is refreshed with it.
 
 On 7 December 2026 the engine's Workday, Personio and BambooHR coverage widened sharply, so counts
 before and after that date are not directly comparable. The engine carries 1,365 ATS boards across
-eleven providers as of the same release.
+eleven providers as of the same release. Around 6,900 Workday, Personio and BambooHR rows carry no
+posting date, because those boards do not publish one in the block the scanner reads.
 
 On 27 November 2026 the sweep query pack narrowed to mid-level and junior operations,
 implementation, solutions, support and data roles. Row counts before and after that date
