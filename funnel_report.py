@@ -14,10 +14,11 @@ Also counts the keyword blind spot (titles like "new grad" or "early careers"
 that the junior filter misses) and writes the final pool to
 data/apply_pool_YYYY-MM-DD.csv.
 
-Region rules mirror web/app.js with one refinement: a bare "US" token in a
-location string counts as United States, so "Remote - US" no longer lands in
-the unspecified bucket. The refinement is stated here because it changes the
-eligible pool.
+Region rules are imported from newsletter_report, not kept here. The old local
+copy treated any location containing "remote" as "Remote (unspecified)" and
+eligible, which let US postal locations and unmapped cities into the pool.
+A row now needs a named eligible region, must clear the postal and US-title
+guards, and "Other" or no region is rejected.
 """
 import csv
 import os
@@ -29,31 +30,32 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 HERE = os.path.dirname(os.path.abspath(__file__))
 LATEST = os.path.join(HERE, "data", "latest.csv")
 
+# Reuse the newsletter's region rules. This file used to keep its own looser
+# copy in which any location mentioning "remote" fell through to
+# "Remote (unspecified)" and counted as eligible. That is how Centene
+# "Remote, MO" and a Teladoc Hyderabad role reached the 2026-12-08 apply pool:
+# neither country rule fired, the word remote did, and the pool called them
+# eligible. The newsletter rules end in "Other" or None instead, and both are
+# now rejected here.
+sys.path.insert(0, HERE)
+from newsletter_report import region_of, us_postal_signal, us_only_title
+
 JUNIOR_RE = re.compile(r"junior|graduate|entry", re.I)
 EXTRA_JR_RE = re.compile(r"early career|new grad|university grad|studenten|praktikant|trainee|apprentice", re.I)
 
-REGION_RULES = [
-    ("United States", r"united states|\busa\b|u\.s\.|\bus\b|\bamerica\b|new york|san francisco|los angeles|chicago|boston|austin|seattle|denver|atlanta|dallas|miami|philadelphia|phoenix|houston|washington"),
-    ("Canada", r"canada|toronto|vancouver|montreal|ottawa|calgary"),
-    ("United Kingdom", r"united kingdom|\buk\b|\bengland\b|scotland|wales|london|manchester|birmingham|\bleeds\b|bristol|edinburgh|glasgow"),
-    ("Germany", r"germany|deutschland|berlin|munich|münchen|hamburg|frankfurt|cologne|köln|leipzig|stuttgart|düsseldorf|dusseldorf|dresden|nuremberg|heidelberg"),
-    ("Europe (other)", r"france|paris|netherlands|amsterdam|spain|madrid|barcelona|italy|milan|rome|poland|warsaw|ireland|dublin|austria|vienna|switzerland|zurich|belgium|brussels|sweden|stockholm|denmark|copenhagen|finland|helsinki|norway|oslo|portugal|lisbon|czech|prague|\beurope\b"),
-    ("EMEA", r"emea"),
-    ("APAC", r"apac|asia|singapore|japan|tokyo|india|australia|sydney|china|beijing|shanghai|hong kong|korea|taiwan|new zealand|vietnam|thailand|indonesia|philippines|malaysia"),
-    ("LATAM", r"latam|brazil|mexico|argentina|colombia|chile|peru"),
-    ("Africa", r"africa|nigeria|kenya|egypt|ghana"),
-]
-ELIGIBLE = {"Germany", "United Kingdom", "Europe (other)", "EMEA", "Remote (unspecified)"}
+ELIGIBLE = {"Germany", "United Kingdom", "Europe", "EMEA", "Remote, worldwide"}
 
 
-def region_of(loc):
-    s = " %s " % str(loc or "").lower()
-    for label, pattern in REGION_RULES:
-        if re.search(pattern, s):
-            return label
-    if re.search(r"remote|anywhere|worldwide|global", s):
-        return "Remote (unspecified)"
-    return "Unrecognised"
+def funnel_region(r):
+    """Eligible region or None. A row must clear the postal and US-title
+    guards even when its location maps to a friendly region, because
+    "Remote - TX" style values read as worldwide to a naive rule."""
+    loc = r.get("location") or ""
+    title = r.get("title") or ""
+    if us_postal_signal(loc) or us_only_title(title):
+        return None
+    reg = region_of(loc, title)
+    return reg if reg in ELIGIBLE else None
 
 
 def sanity_checks(rows):
@@ -132,8 +134,8 @@ def main():
     print("stage 2: and remote                %5d  (%.2f%% of total)" % (len(jrr), 100.0 * len(jrr) / total))
 
     for r in rows:
-        r["_region"] = region_of(r.get("location"))
-    jre = [r for r in jrr if r["_region"] in ELIGIBLE]
+        r["_region"] = funnel_region(r)
+    jre = [r for r in jrr if r["_region"]]
     print("stage 3: and eligible region      %5d" % len(jre))
     regions = {}
     for r in jre:
@@ -168,7 +170,7 @@ def main():
     # keyword blind spot: titles that a 'junior' filter misses
     extra = [r for r in rows if EXTRA_JR_RE.search(r.get("title") or "")
              and not JUNIOR_RE.search(r.get("title") or "")]
-    extra_remote = [r for r in extra if str(r.get("remote")) == "1" and region_of(r.get("location")) in ELIGIBLE]
+    extra_remote = [r for r in extra if str(r.get("remote")) == "1" and funnel_region(r)]
     print("\nkeyword blind spot: %d ads use phrasing like new grad / early careers / trainee "
           "without junior-graduate-entry in the title" % len(extra))
     print("  of those, remote and eligible: %d" % len(extra_remote))

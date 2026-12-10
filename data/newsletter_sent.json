@@ -22612,5 +22612,839 @@
   "company": "Finanzcheck.de",
   "url": "https://de.linkedin.com/jobs/view/bankkaufmann-frau-als-kreditspezialist-im-homeoffice-w-m-d-at-finanzcheck-de-4495796461",
   "first_sent": "2026-12-09"
+ },
+ "mobile engineer apac|remote people": {
+  "title": "Mobile Engineer (APAC)",
+  "company": "Remote People",
+  "url": "https://job-boards.eu.greenhouse.io/remotepeople/jobs/5073412101",
+  "first_sent": "2026-12-10"
+ },
+ "senior infrastructure engineer|mozilla": {
+  "title": "Senior Infrastructure Engineer",
+  "company": "Mozilla",
+  "url": "https://job-boards.greenhouse.io/mozilla/jobs/7997152",
+  "first_sent": "2026-12-10"
+ },
+ "senior machine learning engineer|mozilla": {
+  "title": "Senior Machine Learning Engineer",
+  "company": "Mozilla",
+  "url": "https://job-boards.greenhouse.io/mozilla/jobs/8471779",
+  "first_sent": "2026-12-10"
+ },
+ "engineering manager switchboard|gitlab": {
+  "title": "Engineering Manager, Switchboard",
+  "company": "GitLab",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8586632002",
+  "first_sent": "2026-12-10"
+ },
+ "professional services technical architect|gitlab": {
+  "title": "Professional Services Technical Architect",
+  "company": "GitLab",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8967026002",
+  "first_sent": "2026-12-10"
+ },
+ "senior backend engineer|gitlab": {
+  "title": "Senior Backend Engineer",
+  "company": "GitLab",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955472002",
+  "first_sent": "2026-12-10"
+ },
+ "solutions architect singapore|gitlab": {
+  "title": "Solutions Architect (Singapore)",
+  "company": "GitLab",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977518002",
+  "first_sent": "2026-12-10"
+ },
+ "staff backend engineer sf extensibility and ecosystem|gitlab": {
+  "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+  "company": "GitLab",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965472002",
+  "first_sent": "2026-12-10"
+ },
+ "deal desk analyst 2|twilio": {
+  "title": "Deal Desk Analyst 2",
+  "company": "Twilio",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8469295",
+  "first_sent": "2026-12-10"
+ },
+ "software engineer l2 applied search|twilio": {
+  "title": "Software Engineer (L2), Applied Search",
+  "company": "Twilio",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8003041",
+  "first_sent": "2026-12-10"
+ },
+ "software engineer ii fullstack capital orchestration|affirm": {
+  "title": "Software Engineer II, Fullstack (Capital Orchestration)",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/7749753003",
+  "first_sent": "2026-12-10"
+ },
+ "senior backend product software engineer|dropbox": {
+  "title": "Senior Backend Product Software Engineer",
+  "company": "Dropbox",
+  "url": "https://jobs.dropbox.com/listing/6330333",
+  "first_sent": "2026-12-10"
+ },
+ "staff backend product software engineer tigris agent cloud|dropbox": {
+  "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+  "company": "Dropbox",
+  "url": "https://jobs.dropbox.com/listing/8443111",
+  "first_sent": "2026-12-10"
+ },
+ "staff infrastructure software engineer tigris agent cloud|dropbox": {
+  "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+  "company": "Dropbox",
+  "url": "https://jobs.dropbox.com/listing/8469726",
+  "first_sent": "2026-12-10"
+ },
+ "strategic program manager gtm growth|dropbox": {
+  "title": "Strategic Program Manager, GTM Growth",
+  "company": "Dropbox",
+  "url": "https://jobs.dropbox.com/listing/8430522",
+  "first_sent": "2026-12-10"
+ },
+ "data director eu|monzo": {
+  "title": "Data Director, EU",
+  "company": "Monzo",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8258208",
+  "first_sent": "2026-12-10"
+ },
+ "data director growth and marketing|monzo": {
+  "title": "Data Director, Growth and Marketing",
+  "company": "Monzo",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8336726",
+  "first_sent": "2026-12-10"
+ },
+ "data director payments|monzo": {
+  "title": "Data Director, Payments",
+  "company": "Monzo",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8146871",
+  "first_sent": "2026-12-10"
+ },
+ "process continuous improvement partner|monzo": {
+  "title": "Process & Continuous Improvement Partner",
+  "company": "Monzo",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8468465",
+  "first_sent": "2026-12-10"
+ },
+ "senior credit analyst credit decisioning platform|monzo": {
+  "title": "Senior Credit Analyst, Credit Decisioning Platform",
+  "company": "Monzo",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8472795",
+  "first_sent": "2026-12-10"
+ },
+ "senior financial crime investigators screening|monzo": {
+  "title": "Senior Financial Crime Investigators, Screening",
+  "company": "Monzo",
+  "url": "https://job-boards.greenhouse.io/monzo/jobs/8463866",
+  "first_sent": "2026-12-10"
+ },
+ "growth marketing manger|affirmedrx pbc": {
+  "title": "Growth Marketing Manger",
+  "company": "AffirmedRx, PBC",
+  "url": "https://job-boards.greenhouse.io/affirmedrxpbc/jobs/5506657008",
+  "first_sent": "2026-12-10"
+ },
+ "vice president strategic growth|affirmedrx pbc": {
+  "title": "Vice President Strategic Growth",
+  "company": "AffirmedRx, PBC",
+  "url": "https://job-boards.greenhouse.io/affirmedrxpbc/jobs/5506361008",
+  "first_sent": "2026-12-10"
+ },
+ "senior software engineer clearing|alpaca": {
+  "title": "Senior Software Engineer - Clearing",
+  "company": "Alpaca",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/5985818004",
+  "first_sent": "2026-12-10"
+ },
+ "senior creative specialist|bybit": {
+  "title": "Senior Creative Specialist",
+  "company": "Bybit",
+  "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5059639101",
+  "first_sent": "2026-12-10"
+ },
+ "observability systems engineer|backblaze external website": {
+  "title": "Observability Systems Engineer",
+  "company": "Backblaze External Website",
+  "url": "https://job-boards.greenhouse.io/backblaze/jobs/5492167008",
+  "first_sent": "2026-12-10"
+ },
+ "talent acquisition partner|alphasense": {
+  "title": "Talent Acquisition Partner",
+  "company": "AlphaSense",
+  "url": "https://job-boards.greenhouse.io/alphasense/jobs/8978191002",
+  "first_sent": "2026-12-10"
+ },
+ "sr product marketing manager|crossnokaye": {
+  "title": "Sr. Product Marketing Manager",
+  "company": "CrossnoKaye",
+  "url": "https://job-boards.greenhouse.io/crossnokaye/jobs/6284324004",
+  "first_sent": "2026-12-10"
+ },
+ "applied ai engineer|dwelly": {
+  "title": "Applied AI Engineer",
+  "company": "Dwelly",
+  "url": "https://job-boards.eu.greenhouse.io/dwelly/jobs/4954106101",
+  "first_sent": "2026-12-10"
+ },
+ "staff software engineer|dwelly": {
+  "title": "Staff Software Engineer",
+  "company": "Dwelly",
+  "url": "https://job-boards.eu.greenhouse.io/dwelly/jobs/4833416101",
+  "first_sent": "2026-12-10"
+ },
+ "enterprise account executive|easyship": {
+  "title": "Enterprise Account Executive",
+  "company": "Easyship",
+  "url": "https://boards.greenhouse.io/easyship/jobs/4735415006",
+  "first_sent": "2026-12-10"
+ },
+ "senior enterprise account executive|easyship": {
+  "title": "Senior Enterprise Account Executive",
+  "company": "Easyship",
+  "url": "https://boards.greenhouse.io/easyship/jobs/4735418006",
+  "first_sent": "2026-12-10"
+ },
+ "senior account executive msp|fixify": {
+  "title": "Senior Account Executive (MSP)",
+  "company": "Fixify",
+  "url": "https://job-boards.greenhouse.io/fixify/jobs/5460291008",
+  "first_sent": "2026-12-10"
+ },
+ "vp clinical services|form health": {
+  "title": "VP, Clinical Services",
+  "company": "Form Health",
+  "url": "https://job-boards.greenhouse.io/formhealth/jobs/5327046008",
+  "first_sent": "2026-12-10"
+ },
+ "account executive|garner health": {
+  "title": "Account Executive",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6284080004",
+  "first_sent": "2026-12-10"
+ },
+ "business development representative provider|garner health": {
+  "title": "Business Development Representative, Provider",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6226746004",
+  "first_sent": "2026-12-10"
+ },
+ "enterprise sales vp labor and trust|garner health": {
+  "title": "Enterprise Sales VP, Labor and Trust",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6139049004",
+  "first_sent": "2026-12-10"
+ },
+ "field marketing manager central and pacific|garner health": {
+  "title": "Field Marketing Manager - Central and Pacific",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6113144004",
+  "first_sent": "2026-12-10"
+ },
+ "provider sales director|garner health": {
+  "title": "Provider Sales Director",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6228202004",
+  "first_sent": "2026-12-10"
+ },
+ "provider sales vp|garner health": {
+  "title": "Provider Sales VP",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6217270004",
+  "first_sent": "2026-12-10"
+ },
+ "provider solutions consultant vp|garner health": {
+  "title": "Provider Solutions Consultant VP",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6207114004",
+  "first_sent": "2026-12-10"
+ },
+ "regional sales director central|garner health": {
+  "title": "Regional Sales Director - Central",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6254537004",
+  "first_sent": "2026-12-10"
+ },
+ "regional sales director northeast|garner health": {
+  "title": "Regional Sales Director - Northeast",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6276417004",
+  "first_sent": "2026-12-10"
+ },
+ "senior account executive northeast|garner health": {
+  "title": "Senior Account Executive - Northeast",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6132204004",
+  "first_sent": "2026-12-10"
+ },
+ "senior security engineer|garner health": {
+  "title": "Senior Security Engineer",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6238004004",
+  "first_sent": "2026-12-10"
+ },
+ "senior staff site reliability engineer|garner health": {
+  "title": "Senior Staff Site Reliability Engineer",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6261236004",
+  "first_sent": "2026-12-10"
+ },
+ "senior strategic accounts manager small market central or mid west|garner health": {
+  "title": "Senior Strategic Accounts Manager, Small Market (Central or Mid-West)",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6126863004",
+  "first_sent": "2026-12-10"
+ },
+ "solutions consultant vp|garner health": {
+  "title": "Solutions Consultant VP",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6123551004",
+  "first_sent": "2026-12-10"
+ },
+ "sr grc analyst external assurance|garner health": {
+  "title": "Sr. GRC Analyst - External Assurance",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6215952004",
+  "first_sent": "2026-12-10"
+ },
+ "sr grc analyst internal governance|garner health": {
+  "title": "Sr. GRC Analyst - Internal Governance",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6239932004",
+  "first_sent": "2026-12-10"
+ },
+ "staff security engineer|garner health": {
+  "title": "Staff Security Engineer",
+  "company": "Garner Health",
+  "url": "https://job-boards.greenhouse.io/garnerhealth/jobs/6200743004",
+  "first_sent": "2026-12-10"
+ },
+ "coverage consultation center trainer|horace mann": {
+  "title": "Coverage Consultation Center Trainer",
+  "company": "Horace Mann",
+  "url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6283869004",
+  "first_sent": "2026-12-10"
+ },
+ "director of clinical programming|hopscotch primary care": {
+  "title": "Director of Clinical Programming",
+  "company": "Hopscotch Primary Care",
+  "url": "https://job-boards.greenhouse.io/hopscotchprimarycare/jobs/6281588004",
+  "first_sent": "2026-12-10"
+ },
+ "senior care solutions specialist|honor": {
+  "title": "Senior Care Solutions Specialist",
+  "company": "Honor",
+  "url": "https://boards.greenhouse.io/honor/jobs/8912552002",
+  "first_sent": "2026-12-10"
+ },
+ "vip lead northeast asia|okx": {
+  "title": "VIP Lead, Northeast Asia",
+  "company": "OKX",
+  "url": "https://job-boards.greenhouse.io/okx/jobs/8231364003",
+  "first_sent": "2026-12-10"
+ },
+ "technical program analyst|motive": {
+  "title": "Technical Program Analyst",
+  "company": "Motive",
+  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8978288002",
+  "first_sent": "2026-12-10"
+ },
+ "product designer contractor|alltrails": {
+  "title": "Product Designer Contractor",
+  "company": "alltrails",
+  "url": "https://jobs.lever.co/alltrails/0ed17050-42a4-467c-b6a6-5bd6643f422a",
+  "first_sent": "2026-12-10"
+ },
+ "virtual care advocate tier 1 february cohort|includedhealth": {
+  "title": "Virtual Care Advocate, Tier 1 (February Cohort)",
+  "company": "includedhealth",
+  "url": "https://jobs.lever.co/includedhealth/c4e692c0-d576-4aa5-a4b6-55185d0ca955",
+  "first_sent": "2026-12-10"
+ },
+ "sales lead mid market east|elevenlabs": {
+  "title": "Sales Lead - Mid-Market - East",
+  "company": "elevenlabs",
+  "url": "https://jobs.ashbyhq.com/elevenlabs/6d4c4080-b53b-4b00-8b1d-3ec1e0955135",
+  "first_sent": "2026-12-10"
+ },
+ "member of technical staff security|clera": {
+  "title": "Member of Technical Staff, Security",
+  "company": "clera",
+  "url": "https://jobs.ashbyhq.com/clera/01ddde52-7417-465c-8631-1d394d8b62f0",
+  "first_sent": "2026-12-10"
+ },
+ "dexpi specialist p id data exchange|clera": {
+  "title": "DEXPI Specialist (P&ID Data Exchange)",
+  "company": "clera",
+  "url": "https://jobs.ashbyhq.com/clera/1d7258af-c454-4261-a73a-3b52d20be875",
+  "first_sent": "2026-12-10"
+ },
+ "mid level software engineer|clera": {
+  "title": "Mid-Level Software Engineer",
+  "company": "clera",
+  "url": "https://jobs.ashbyhq.com/clera/2da0c00e-f7f7-47a4-8338-c1363cec2a0a",
+  "first_sent": "2026-12-10"
+ },
+ "software engineer spark apac|supabase": {
+  "title": "Software Engineer - Spark (APAC)",
+  "company": "supabase",
+  "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
+  "first_sent": "2026-12-10"
+ },
+ "talent operations coordinator|supabase": {
+  "title": "Talent Operations Coordinator",
+  "company": "supabase",
+  "url": "https://jobs.ashbyhq.com/supabase/56454582-c177-4e7b-97b7-afa10b1d113a",
+  "first_sent": "2026-12-10"
+ },
+ "head of support engineering remote europe|n8n": {
+  "title": "Head of Support Engineering (Remote Europe)",
+  "company": "n8n",
+  "url": "https://jobs.ashbyhq.com/n8n/c0d382eb-aaab-49ac-b184-b2725144050c",
+  "first_sent": "2026-12-10"
+ },
+ "product marketing manager|floqast": {
+  "title": "Product Marketing Manager",
+  "company": "floqast",
+  "url": "https://jobs.lever.co/floqast/0a87e658-fc00-4d5c-a309-56c47445ccd5",
+  "first_sent": "2026-12-10"
+ },
+ "sales manager alta valtellina based in bormio livigno all genders|holidu": {
+  "title": "Sales Manager Alta Valtellina - based in Bormio/Livigno (all genders)",
+  "company": "holidu",
+  "url": "https://jobs.ashbyhq.com/holidu/859cee79-3277-4515-a63d-8183ddea7b45",
+  "first_sent": "2026-12-10"
+ },
+ "senior site reliability engineer apj remote|clickhouse": {
+  "title": "Senior Site Reliability Engineer- (APJ-Remote)",
+  "company": "clickhouse",
+  "url": "https://jobs.ashbyhq.com/clickhouse/586876a1-0847-4652-b799-1680eb2ef880",
+  "first_sent": "2026-12-10"
+ },
+ "enterprise account executive dach germany based|clickup": {
+  "title": "Enterprise Account Executive - DACH- Germany Based",
+  "company": "clickup",
+  "url": "https://jobs.ashbyhq.com/clickup/cf2c5ce9-5e57-4ada-a4fb-406dc13bf167",
+  "first_sent": "2026-12-10"
+ },
+ "account executive hts|hopper": {
+  "title": "Account Executive, HTS",
+  "company": "hopper",
+  "url": "https://jobs.ashbyhq.com/hopper/7bd6311d-104d-4444-9c44-b7b45e23ee5d",
+  "first_sent": "2026-12-10"
+ },
+ "principal program manager|monarchmoney": {
+  "title": "Principal Program Manager",
+  "company": "monarchmoney",
+  "url": "https://jobs.ashbyhq.com/monarchmoney/554424fc-875a-4481-b65a-5941b2868ce0",
+  "first_sent": "2026-12-10"
+ },
+ "remote sales development representative dach m f d|roompricegenie": {
+  "title": "Remote Sales Development Representative DACH (m/f/d)",
+  "company": "roompricegenie",
+  "url": "https://jobs.ashbyhq.com/roompricegenie/a58e63a7-06f0-4781-90cf-95d9a644dd5e",
+  "first_sent": "2026-12-10"
+ },
+ "senior backend engineer blipay|tilthq": {
+  "title": "Senior Backend Engineer, Blipay",
+  "company": "tilthq",
+  "url": "https://jobs.ashbyhq.com/tilthq/a1bdd46c-a121-4325-bd96-e1f1de5f89fb",
+  "first_sent": "2026-12-10"
+ },
+ "customer success manager|vitalize": {
+  "title": "Customer Success Manager",
+  "company": "vitalize",
+  "url": "https://jobs.ashbyhq.com/vitalize/51e875a7-f558-43c6-b4b9-dc71e74ec124",
+  "first_sent": "2026-12-10"
+ },
+ "technical account manager|uipath": {
+  "title": "Technical Account Manager",
+  "company": "uipath",
+  "url": "https://jobs.ashbyhq.com/uipath/842d7dbd-6bab-46da-a8c1-dab527125662",
+  "first_sent": "2026-12-10"
+ },
+ "us software implementation consultant ii senior living|pointclickcare": {
+  "title": "(US) Software Implementation Consultant II - Senior Living",
+  "company": "pointclickcare",
+  "url": "https://jobs.lever.co/pointclickcare/a7bbd56c-c85d-46d7-81b5-f07ca76ecedc",
+  "first_sent": "2026-12-10"
+ },
+ "sales manager healthcare diagnostics|agilent": {
+  "title": "Sales Manager (Healthcare Diagnostics)",
+  "company": "agilent",
+  "url": "https://agilent.wd5.myworkdayjobs.com/en-us/agilent_careers/job/china-remote-location-guangzhou/sales-manager--healthcare-diagnostics-_4037707",
+  "first_sent": "2026-12-10"
+ },
+ "sr cloud engineer|atsg": {
+  "title": "Sr. Cloud Engineer",
+  "company": "atsg",
+  "url": "https://atsg.wd108.myworkdayjobs.com/en-us/xtiumcareers/job/pakistan---remote/sr-cloud-engineer_jr100309",
+  "first_sent": "2026-12-10"
+ },
+ "mfg ops support 1|broadcom": {
+  "title": "Mfg Ops Support 1",
+  "company": "broadcom",
+  "url": "https://broadcom.wd1.myworkdayjobs.com/en-us/external_career/job/malaysia-jitra-remote-location/mfg-ops-support-1_r028226",
+  "first_sent": "2026-12-10"
+ },
+ "advisor plm business operations|ciena": {
+  "title": "Advisor, PLM Business Operations",
+  "company": "ciena",
+  "url": "https://ciena.wd5.myworkdayjobs.com/en-us/careers/job/remote-canada/advisor--plm-business-operations_r032245-1",
+  "first_sent": "2026-12-10"
+ },
+ "solutions architect strategic strike team|cloudera": {
+  "title": "Solutions Architect, Strategic Strike Team",
+  "company": "cloudera",
+  "url": "https://cloudera.wd5.myworkdayjobs.com/en-us/external_career/job/ireland-remote/solutions-architect--strategic-strike-team_261641",
+  "first_sent": "2026-12-10"
+ },
+ "account executive|cohesity": {
+  "title": "Account Executive",
+  "company": "cohesity",
+  "url": "https://cohesity.wd5.myworkdayjobs.com/en-us/cohesity_careers/job/hong-kong---remote/account-executive_r04401-1",
+  "first_sent": "2026-12-10"
+ },
+ "senior security sales specialist|cohesity": {
+  "title": "Senior Security Sales Specialist",
+  "company": "cohesity",
+  "url": "https://cohesity.wd5.myworkdayjobs.com/en-us/cohesity_careers/job/united-kingdom---remote/security-sales-specialist_r04773",
+  "first_sent": "2026-12-10"
+ },
+ "senior security sales engineer|cohesity": {
+  "title": "Senior Security Sales Engineer",
+  "company": "cohesity",
+  "url": "https://cohesity.wd5.myworkdayjobs.com/en-us/cohesity_careers/job/united-kingdom---remote/security-solution-architect_r04775",
+  "first_sent": "2026-12-10"
+ },
+ "senior customer marketing manager international|cohesity": {
+  "title": "Senior Customer Marketing Manager, International",
+  "company": "cohesity",
+  "url": "https://cohesity.wd5.myworkdayjobs.com/en-us/cohesity_careers/job/united-kingdom---remote/senior-customer-marketing-manager--international_r05076",
+  "first_sent": "2026-12-10"
+ },
+ "regional sales director remote deu|crowdstrike": {
+  "title": "Regional Sales Director (Remote, DEU)",
+  "company": "crowdstrike",
+  "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/germany---remote/regional-sales-director--remote--deu-_r31164",
+  "first_sent": "2026-12-10"
+ },
+ "platform professional services analyst remote esp|crowdstrike": {
+  "title": "Platform Professional Services, Analyst (Remote, ESP)",
+  "company": "crowdstrike",
+  "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/spain---remote/platform-professional-services--analyst--remote--esp-_r31208",
+  "first_sent": "2026-12-10"
+ },
+ "regional sales director philippines|crowdstrike": {
+  "title": "Regional Sales Director - Philippines",
+  "company": "crowdstrike",
+  "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/philippines---remote/regional-sales-director---philippines_r31084",
+  "first_sent": "2026-12-10"
+ },
+ "sr data scientist remote romania or spain|crowdstrike": {
+  "title": "Sr. Data Scientist (Remote, Romania or Spain)",
+  "company": "crowdstrike",
+  "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/romania---remote/sr-data-scientist--remote--rou-_r30105-1",
+  "first_sent": "2026-12-10"
+ },
+ "regional sales manager government remote bogota|crowdstrike": {
+  "title": "Regional Sales Manager, Government (Remote, Bogota)",
+  "company": "crowdstrike",
+  "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/colombia---remote/regional-sales-manager--government--remote--bogota-_r31000",
+  "first_sent": "2026-12-10"
+ },
+ "platform architect siem observability security operations|crowdstrike": {
+  "title": "Platform Architect - SIEM, Observability & Security Operations",
+  "company": "crowdstrike",
+  "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/united-kingdom---remote/platform-architect---siem--observability---security-operations_r31174",
+  "first_sent": "2026-12-10"
+ },
+ "business development lead india multiple locations|dexcom": {
+  "title": "Business Development Lead - India (Multiple Locations)",
+  "company": "dexcom",
+  "url": "https://dexcom.wd1.myworkdayjobs.com/en-us/dexcom/job/remote-india/business-development-lead---india--multiple-locations-_jr120694",
+  "first_sent": "2026-12-10"
+ },
+ "design engineer|dyson": {
+  "title": "Design Engineer",
+  "company": "dyson",
+  "url": "https://dyson.wd3.myworkdayjobs.com/en-us/dyson_careers/job/china---xiamen-remote/design-engineer_jr39650",
+  "first_sent": "2026-12-10"
+ },
+ "standby consultant|equiniti": {
+  "title": "Standby Consultant",
+  "company": "equiniti",
+  "url": "https://equiniti.wd3.myworkdayjobs.com/en-us/opportunities/job/uk---remote/standby-consultant_r18396",
+  "first_sent": "2026-12-10"
+ },
+ "territory manager associate|epicorsoftware": {
+  "title": "Territory Manager, Associate",
+  "company": "epicorsoftware",
+  "url": "https://epicorsoftware.wd5.myworkdayjobs.com/en-us/epicorjobs/job/uk-remote/territory-manager--associate_jr105766",
+  "first_sent": "2026-12-10"
+ },
+ "underwriting consultant solutions delivery|foresters": {
+  "title": "Underwriting Consultant, Solutions Delivery",
+  "company": "foresters",
+  "url": "https://foresters.wd3.myworkdayjobs.com/en-us/forestersfinancialcareers/job/remote-office---canada/underwriting-consultant--solutions-delivery_r-2357",
+  "first_sent": "2026-12-10"
+ },
+ "project manager patient safety remote canada|fortrea": {
+  "title": "Project Manager, Patient Safety - Remote, Canada",
+  "company": "fortrea",
+  "url": "https://fortrea.wd1.myworkdayjobs.com/en-us/fortrea/job/toronto/project-manager--patient-safety---remote--canada_266682",
+  "first_sent": "2026-12-10"
+ },
+ "project manager drug safety medical device ivd remote canada|fortrea": {
+  "title": "Project Manager Drug Safety-Medical device & IVD; Remote Canada",
+  "company": "fortrea",
+  "url": "https://fortrea.wd1.myworkdayjobs.com/en-us/fortrea/job/montreal/project-manager-drug-safety-medical-device---ivd--remote-canada_267031",
+  "first_sent": "2026-12-10"
+ },
+ "project manager bloodtrack implementation|haemonetics": {
+  "title": "Project Manager - BloodTrack Implementation",
+  "company": "haemonetics",
+  "url": "https://haemonetics.wd5.myworkdayjobs.com/en-us/hae/job/gb-remote/project-manager---bloodtrack-implementation_r11273-1",
+  "first_sent": "2026-12-10"
+ },
+ "sr engineer ii enterprise ai platform|nextgen": {
+  "title": "Sr Engineer II, Enterprise AI Platform",
+  "company": "nextgen",
+  "url": "https://nextgen.wd5.myworkdayjobs.com/en-us/nextgen_careers/job/work-from-anywhere-india/sr-engineer-ii--enterprise-ai-platform_r-101860",
+  "first_sent": "2026-12-10"
+ },
+ "program manager client services|nextgen": {
+  "title": "Program Manager, Client Services",
+  "company": "nextgen",
+  "url": "https://nextgen.wd5.myworkdayjobs.com/en-us/nextgen_careers/job/work-from-anywhere-india/program-manager--client-services_r-101856",
+  "first_sent": "2026-12-10"
+ },
+ "senior engineering partner manager|redhat": {
+  "title": "Senior Engineering Partner Manager",
+  "company": "redhat",
+  "url": "https://redhat.wd5.myworkdayjobs.com/en-us/jobs/job/remote-japan/senior-engineering-partner-manager_r-060433",
+  "first_sent": "2026-12-10"
+ },
+ "customer success manager taiwan base|salesforce": {
+  "title": "Customer Success Manager (Taiwan base)",
+  "company": "salesforce",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-us/external_career_site/job/taiwan---remote/customer-success-manager--senior-manager_jr369057-1",
+  "first_sent": "2026-12-10"
+ },
+ "sales director jonas fintech|talentmanagementsolution": {
+  "title": "Sales Director (Jonas Fintech)",
+  "company": "talentmanagementsolution",
+  "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/en-us/vestauk/job/remote---uk-vesta/sales-director--jonas-fintech-_r55965",
+  "first_sent": "2026-12-10"
+ },
+ "senior site contracts specialist spain contract negotiations experience|syneoshealth": {
+  "title": "Senior Site Contracts Specialist - Spain contract negotiations experience",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/esp-remote-madrid/senior-site-contracts-specialist---spain-contract-negotiations-experience_25115469",
+  "first_sent": "2026-12-10"
+ },
+ "clinical research associate nederland|syneoshealth": {
+  "title": "Clinical Research Associate - Nederland",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/nld-remote/clinical-research-associate---nederland_25114857",
+  "first_sent": "2026-12-10"
+ },
+ "sponsor dedicated cra ii sr cra i oncology home based ita|syneoshealth": {
+  "title": "Sponsor Dedicated CRA II/Sr CRA I Oncology - Home Based ITA",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/ita-remote/sponsor-dedicated-cra-ii-sr-cra-i-oncology---home-based-ita_25115502-1",
+  "first_sent": "2026-12-10"
+ },
+ "sr cra sponsor dedicated denmark|syneoshealth": {
+  "title": "Sr CRA (Sponsor Dedicated) Denmark",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/dnk-remote/sr-cra--sponsor-dedicated--denmark_25115609",
+  "first_sent": "2026-12-10"
+ },
+ "clinical trial manager|syneoshealth": {
+  "title": "Clinical Trial Manager",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/jpn-tokyo-remote/clinical-trial-manager_25114977",
+  "first_sent": "2026-12-10"
+ },
+ "cmc product lead regulatory consultant in argentina|syneoshealth": {
+  "title": "CMC Product Lead (Regulatory Consultant in Argentina)",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/arg-remote/cmc-product-lead--regulatory-consultant-in-argentina-_25114941-1",
+  "first_sent": "2026-12-10"
+ },
+ "ra regulatory lead regulatory consultant in argentina|syneoshealth": {
+  "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/arg-remote/ra-regulatory-lead--regulatory-consultant-in-argentina-_25114939",
+  "first_sent": "2026-12-10"
+ },
+ "regulatory labelling product lead regulatory consultant in argentina|syneoshealth": {
+  "title": "Regulatory Labelling Product Lead (Regulatory Consultant in Argentina)",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/arg-remote/regulatory-labelling-product-lead--regulatory-consultant-in-argentina-_25114947",
+  "first_sent": "2026-12-10"
+ },
+ "senior salesforce developer|teladoc": {
+  "title": "Senior Salesforce Developer",
+  "company": "teladoc",
+  "url": "https://teladoc.wd503.myworkdayjobs.com/en-us/teladochealth_is_hiring/job/ind---hyderabad---remote/senior-salesforce-developer_jr21405",
+  "first_sent": "2026-12-10"
+ },
+ "regional sales manager uk defence contractors|thales": {
+  "title": "Regional Sales Manager - UK Defence Contractors",
+  "company": "thales",
+  "url": "https://thales.wd3.myworkdayjobs.com/en-us/careers/job/remote-uk/regional-sales-manager---uk-defence-contractors_r0350929-2",
+  "first_sent": "2026-12-10"
+ },
+ "field sales representative vertrieb region nord deutschland|trimble": {
+  "title": "Field Sales Representative, Vertrieb Region Nord Deutschland",
+  "company": "trimble",
+  "url": "https://trimble.wd1.myworkdayjobs.com/en-us/trimblecareers/job/germany---remote/field-sales-representative--vertrieb-region-nord-deutschland_r57062",
+  "first_sent": "2026-12-10"
+ },
+ "representante comercial|viatris": {
+  "title": "Representante Comercial",
+  "company": "viatris",
+  "url": "https://viatris.wd5.myworkdayjobs.com/en-us/external/job/brazil-remote-office/representante-comercial_r5676642",
+  "first_sent": "2026-12-10"
+ },
+ "senior solution sales executive dach fsi sustainability|workiva": {
+  "title": "Senior Solution Sales Executive - DACH FSI Sustainability",
+  "company": "workiva",
+  "url": "https://workiva.wd503.myworkdayjobs.com/en-us/careers/job/remote---germany/senior-solution-sales-executive---dach-fsi-sustainability_r12909",
+  "first_sent": "2026-12-10"
+ },
+ "senior sales and business development representative|wk": {
+  "title": "Senior Sales and Business Development Representative",
+  "company": "wk",
+  "url": "https://wk.wd3.myworkdayjobs.com/en-us/external/job/can-ontario-remote/senior-sales-and-business-development-representative_r0061439-1",
+  "first_sent": "2026-12-10"
+ },
+ "senior associate key account swine|zoetis": {
+  "title": "Senior Associate Key Account, Swine",
+  "company": "zoetis",
+  "url": "https://zoetis.wd5.myworkdayjobs.com/en-us/broadbean_external/job/vn-vietnam-remote/senior-associate-key-account--swine_jr00022331-1",
+  "first_sent": "2026-12-10"
+ },
+ "technical manager swine central|zoetis": {
+  "title": "Technical Manager, Swine (Central)",
+  "company": "zoetis",
+  "url": "https://zoetis.wd5.myworkdayjobs.com/en-us/broadbean_external/job/vn-vietnam-remote/technical-manager--swine--central-_jr00022332-1",
+  "first_sent": "2026-12-10"
+ },
+ "manager technical product|andrew": {
+  "title": "Manager, Technical Product",
+  "company": "ANDREW",
+  "url": "https://www.adzuna.co.uk/jobs/details/5987608877",
+  "first_sent": "2026-12-10"
+ },
+ "interim data analyst business central fully remote 3 month contract|pearson carter": {
+  "title": "Interim Data Analyst – Business Central – Fully Remote – 3-Month Contract",
+  "company": "Pearson Carter",
+  "url": "https://www.adzuna.co.uk/jobs/details/5996803613",
+  "first_sent": "2026-12-10"
+ },
+ "commercial sme|langham recruitment": {
+  "title": "Commercial SME",
+  "company": "Langham Recruitment",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5996453260",
+  "first_sent": "2026-12-10"
+ },
+ "ai enabler|vmray": {
+  "title": "AI Enabler",
+  "company": "VMRay",
+  "url": "https://www.adzuna.co.uk/jobs/details/5996797045",
+  "first_sent": "2026-12-10"
+ },
+ "data analyst|phare consulting group": {
+  "title": "Data Analyst",
+  "company": "Phare Consulting Group",
+  "url": "https://www.adzuna.de/details/5991968207",
+  "first_sent": "2026-12-10"
+ },
+ "information security analyst|phare consulting group": {
+  "title": "Information Security Analyst",
+  "company": "Phare Consulting Group",
+  "url": "https://www.adzuna.de/details/5991968050",
+  "first_sent": "2026-12-10"
+ },
+ "data warehouse bi architect|understanding recruitment": {
+  "title": "Data Warehouse & BI Architect",
+  "company": "Understanding Recruitment",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5996457653",
+  "first_sent": "2026-12-10"
+ },
+ "data delivery lead project manager sc cleared|tenth revolution group": {
+  "title": "Data Delivery Lead/Project Manager (SC cleared)",
+  "company": "Tenth Revolution Group",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5996457116",
+  "first_sent": "2026-12-10"
+ },
+ "network operations engineer|crg tec": {
+  "title": "Network Operations Engineer",
+  "company": "CRG TEC",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5996344775",
+  "first_sent": "2026-12-10"
+ },
+ "freshservice engineer|xcede": {
+  "title": "FreshService Engineer",
+  "company": "Xcede",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5996432712",
+  "first_sent": "2026-12-10"
+ },
+ "ai software engineer|ensono": {
+  "title": "AI Software Engineer",
+  "company": "Ensono",
+  "url": "https://www.adzuna.co.uk/jobs/details/5996797071",
+  "first_sent": "2026-12-10"
+ },
+ "senior software engineer platform infrasec|grafana labs": {
+  "title": "Senior Software Engineer - Platform InfraSec",
+  "company": "Grafana Labs",
+  "url": "https://www.adzuna.co.uk/jobs/details/5996797066",
+  "first_sent": "2026-12-10"
+ },
+ "energieberater in im homeoffice raum dortmund m w d|enwendo by studibo": {
+  "title": "Energieberater/in im Homeoffice Raum Dortmund (m/w/d)",
+  "company": "Enwendo by Studibo",
+  "url": "https://de.linkedin.com/jobs/view/energieberater-in-im-homeoffice-raum-dortmund-m-w-d-at-enwendo-by-studibo-4496108474",
+  "first_sent": "2026-12-10"
+ },
+ "technical sales engineer bess m f d remote in de|circunomics": {
+  "title": "Technical Sales Engineer BESS (m/f/d) Remote in DE",
+  "company": "Circunomics",
+  "url": "https://de.linkedin.com/jobs/view/technical-sales-engineer-bess-m-f-d-remote-in-de-at-circunomics-4497455437",
+  "first_sent": "2026-12-10"
+ },
+ "computational biologist remote|crossing hurdles": {
+  "title": "Computational Biologist | Remote",
+  "company": "Crossing Hurdles",
+  "url": "https://de.linkedin.com/jobs/view/computational-biologist-remote-at-crossing-hurdles-4498718025",
+  "first_sent": "2026-12-10"
+ },
+ "senior business value engineer germany remote|grafana labs": {
+  "title": "Senior Business Value Engineer | Germany | Remote",
+  "company": "Grafana Labs",
+  "url": "https://de.linkedin.com/jobs/view/senior-business-value-engineer-germany-remote-at-grafana-labs-4456727768",
+  "first_sent": "2026-12-10"
+ },
+ "sap is u berater datenmodelle prozessoptimierung anpassung 100 remote mwd|vesterling ag": {
+  "title": "SAP IS-U Berater | Datenmodelle, Prozessoptimierung, Anpassung | 100% remote (mwd)",
+  "company": "Vesterling AG",
+  "url": "https://de.linkedin.com/jobs/view/sap-is-u-berater-datenmodelle-prozessoptimierung-anpassung-100%25-remote-mwd-at-vesterling-ag-4500271016",
+  "first_sent": "2026-12-10"
+ },
+ "junior e commerce manager cro amp funnel m w d remote|evolve digital gmbh": {
+  "title": "Junior E-Commerce Manager (CRO &amp; Funnel) (m/w/d) · Remote",
+  "company": "Evolve Digital GmbH",
+  "url": "https://de.linkedin.com/jobs/view/junior-e-commerce-manager-cro-funnel-m-w-d-%c2%b7-remote-at-evolve-digital-gmbh-4498526097",
+  "first_sent": "2026-12-10"
+ },
+ "teamassistenz verwaltung und organisation m w d 30h woche tz 100 remote|buchmeister gmbh deutschland": {
+  "title": "Teamassistenz Verwaltung und Organisation (m/w/d) – 30h/ Woche TZ | 100 % Remote",
+  "company": "Buchmeister GmbH - Deutschland",
+  "url": "https://de.linkedin.com/jobs/view/teamassistenz-verwaltung-und-organisation-m-w-d-%e2%80%93-30h-woche-tz-100-%25-remote-at-buchmeister-gmbh-deutschland-4497953768",
+  "first_sent": "2026-12-10"
  }
 }

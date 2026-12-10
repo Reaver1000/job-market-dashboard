@@ -31,7 +31,7 @@ REGION_RULES = [
     ("United States", r"united states|\busa\b|u\.s\.|\bus\b|\bamerica\b|new york|san francisco|los angeles|chicago|boston|austin|seattle|denver|atlanta|dallas|miami|philadelphia|phoenix|houston|washington"),
     ("Canada", r"canada|toronto|vancouver|montreal|ottawa|calgary|british columbia|victoria(?=,?\s*b\.?c\b)"),
     ("United Kingdom", r"united kingdom|\buk\b|\bengland\b|scotland|wales|london|manchester|birmingham|\bleeds\b|bristol|edinburgh|glasgow"),
-    ("Germany", r"germany|deutschland|berlin|munich|m\u00fcnchen|hamburg|frankfurt|cologne|k\u00f6ln|leipzig|stuttgart|d\u00fcsseldorf|dusseldorf|dresden|nuremberg|heidelberg"),
+    ("Germany", r"germany|deutschland|berlin|munich|m\u00fcnchen|hamburg|frankfurt|cologne|k\u00f6ln|leipzig|stuttgart|d\u00fcsseldorf|dusseldorf|dresden|nuremberg|heidelberg|niedersachsen|bayern|hessen|th\u00fcringen|thuringen|brandenburg|schleswig-holstein|rheinland-pfalz|nordrhein-westfalen|baden-w\u00fcrttemberg|baden-wurttemberg|mecklenburg|saarland|sachsen-anhalt|\b(?:oldenburg|osnabr\u00fcck|osnabruck|dortmund|hanau|n\u00fcrnberg|nurnberg|mannheim|chemnitz|kassel|dessau|wiesbaden|augsburg|m\u00f6nchengladbach|monchengladbach|darmstadt|krefeld|mainz|bremen|bonn|braunschweig|bielefeld|bochum|duisburg|wuppertal|gelsenkirchen|m\u00fcnster|munster|karlsruhe|freiburg|kiel|l\u00fcbeck|lubeck|erfurt|magdeburg|rostock|potsdam|saarbr\u00fccken|saarbrucken|jena|trier|ulm|regensburg|ingolstadt|wolfsburg|g\u00f6ttingen|gottingen|aachen|kaiserslautern|pforzheim|hagen|giebelstadt)\b"),
     ("Europe", r"france|paris|netherlands|amsterdam|spain|madrid|barcelona|italy|milan|rome|poland|warsaw|ireland|dublin|austria|vienna|switzerland|zurich|belgium|brussels|sweden|stockholm|denmark|copenhagen|finland|helsinki|norway|oslo|portugal|lisbon|czech|prague|\beu\b"),
     ("EMEA", r"emea"),
     ("APAC", r"apac|asia|singapore|japan|tokyo|india|australia|sydney|china|hong kong|korea|taiwan|new zealand|vietnam|thailand|indonesia|philippines|malaysia"),
@@ -344,8 +344,9 @@ def save_wd_cache():
 
 
 def _page_candidate(r):
-    """Rows that would be labelled "Remote, worldwide" and whose provider has
-    no structured country field, so the advert page is the only evidence."""
+    """Rows that would be labelled "Remote, worldwide" or "Other" and whose
+    provider has no structured country field, so the advert page is the only
+    evidence."""
     if str(r.get("remote")) != "1":
         return False
     url = (r.get("url") or "").strip()
@@ -355,7 +356,7 @@ def _page_candidate(r):
         return False
     if us_postal_signal(r.get("location")):
         return False
-    return region_of(r.get("location"), r.get("title")) == "Remote, worldwide"
+    return region_of(r.get("location"), r.get("title")) in ("Remote, worldwide", "Other")
 
 
 def prefetch_pages(rows):
@@ -379,8 +380,8 @@ def page_verdict(url, retry_unknown=False):
     Returns "us", "other" or "unknown". The three-way answer matters because
     a failed fetch must not read as "not US": on 2026-12-09 Garner Health
     (a US-only role) took a free slot after its page returned nothing during
-    the concurrent prefetch. The paid list may keep an unverified row; a free
-    slot needs positive proof."""
+    the concurrent prefetch. A free slot needs positive proof, and so does a
+    paid "Other" row; a worldwide row keeps its place without one."""
     cached = _PAGE_BLOCK_CACHE.get(url)
     if cached is not None and not (retry_unknown and cached == "unknown"):
         return cached
@@ -504,16 +505,24 @@ def eligible(csv_path, as_of):
         ):
             if page_us_only(url):
                 continue
-        # A bare "Remote" on Workday hides the real country in the page's
-        # JSON-LD; check it before claiming the role is open anywhere. If the
-        # page cannot be read, the role keeps its place in the paid list but
-        # loses the worldwide label, so it cannot take a free slot.
-        if reg in ("Remote, worldwide", "Other") and "myworkdayjobs.com" in url:
+        # Workday's JSON-LD names the country when the location field does not.
+        if "myworkdayjobs.com" in url and reg in ("Remote, worldwide", "Other"):
             verdict = workday_country(url)
             if verdict == "us":
                 continue
-            if verdict == "unknown":
+            if verdict != "other":
                 reg = "Other"
+        # "Other" is a role whose country the sweep could not read. It keeps a
+        # paid slot only with positive proof that it is not US: a Workday
+        # JSON-LD country or an advert page with no US-only phrase. Unknown is
+        # not proof, so the row is dropped, exactly as for the free ten. On
+        # 2026-12-09 the section was added without this rule and carried US
+        # adverts whose location field never mapped (US Bank "Remote, CA").
+        if reg == "Other":
+            verdict = (workday_country(url) if "myworkdayjobs.com" in url
+                       else page_verdict(url, retry_unknown=True))
+            if verdict != "other":
+                continue
         p = (r.get("posted") or "").strip()
         if not re.match(r"\d{4}-\d{2}-\d{2}$", p):
             continue
