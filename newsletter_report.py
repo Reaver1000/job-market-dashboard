@@ -119,6 +119,7 @@ SUPPRESS_URLS = {
 _PAGE_US_CACHE = {}
 _ASHBY_CACHE = {}
 _ADZUNA_CACHE = {}
+_ADZUNA_LOCATION = {}
 _WD_CACHE = {}
 _PAGE_BLOCK_CACHE = {}
 
@@ -177,8 +178,59 @@ def adzuna_says_us(url):
                 location = re.sub(r"<[^>]+>", " ", found.group(1))
         if re.search(r"\bUnited States\b|\bUS\b", location, re.I):
             result = True
+        _ADZUNA_LOCATION[url] = location
     _ADZUNA_CACHE[url] = result
     return result
+
+
+def adzuna_country_proven(url):
+    """True only when the Adzuna detail page named a location that resolves to
+    a real non-US region. A 403 leaves no location, "Remote" alone is the weak
+    claim the free rule exists to reject, and on 2026-12-11 a Pearson Carter
+    row reached a free slot on exactly that: the lane said "UK", the advert
+    page said "Remote", and the failed gate fetch was read as clean."""
+    if url not in _ADZUNA_CACHE:
+        adzuna_says_us(url)
+    location = (_ADZUNA_LOCATION.get(url) or "").strip()
+    if not location:
+        return False
+    reg = region_of(location)
+    return reg not in (None, "United States", "Remote, worldwide")
+
+
+def ashby_region_proof(url):
+    """Resolve an Ashby posting to "us", "other" or "unknown" from the board
+    API. The address is often blank even when the job names its region, so the
+    location and secondaryLocations are read too. A bare "Remote" resolves to
+    Remote, worldwide, which proves nothing about the US: on 2026-12-11 the
+    Camunda EMEA role was dropped because only the blank country was read."""
+    match = re.match(r"https?://jobs\.ashbyhq\.com/([^/]+)/([^/?#]+)", url or "", re.I)
+    if not match:
+        return "unknown"
+    board, job_id = match.group(1), match.group(2)
+    ashby_says_us(url)
+    job = _ASHBY_CACHE.get(board, {}).get(job_id)
+    if not job:
+        return "unknown"
+    places = []
+    code = ((job.get("address") or {}).get("postalAddress") or {}).get("addressCountry", "")
+    if code:
+        places.append(str(code))
+    if job.get("location"):
+        places.append(str(job["location"]))
+    for sec in job.get("secondaryLocations") or []:
+        if sec.get("location"):
+            places.append(str(sec["location"]))
+        sec_code = ((sec.get("address") or {}).get("postalAddress") or {}).get("addressCountry", "")
+        if sec_code:
+            places.append(str(sec_code))
+    regions = [region_of(p) for p in places if p.strip()]
+    if "United States" in regions:
+        return "us"
+    real = [r for r in regions if r and r not in ("United States", "Remote, worldwide", "Other")]
+    if real:
+        return "other"
+    return "us" if ashby_says_us(url) else "unknown"
 
 
 def ashby_says_us(url):
@@ -682,12 +734,18 @@ def main():
     free_rows = []
     for entry in pick_order([e for e in new_rows if e[3] != "Other"]):
         url = (entry[0].get("url") or "").strip()
-        # A free slot has to be provable. Ashby, Adzuna and Workday rows were
-        # already checked against structured country data in eligible(); for
-        # everything else the advert page itself has to say something other
-        # than the US, and a page we could not read does not count.
-        if any(h in url for h in ("jobs.ashbyhq.com", "adzuna.", "myworkdayjobs.com", "careers.airbnb.com")):
-            verdict = "other"
+        # A free slot has to be provable, not merely unrefuted. Structured
+        # providers answer from their own country field when they answer at
+        # all; a failure is unknown and cannot fill a slot. On 2026-12-11 an
+        # Adzuna 403 and a Workday 429 both read as "not US" before this.
+        if "myworkdayjobs.com" in url:
+            verdict = workday_country(url)
+        elif "adzuna." in url:
+            verdict = "other" if adzuna_country_proven(url) else "unknown"
+        elif "jobs.ashbyhq.com" in url:
+            verdict = ashby_region_proof(url)
+        elif "careers.airbnb.com" in url:
+            verdict = page_verdict(url, retry_unknown=True)
         else:
             verdict = page_verdict(url, retry_unknown=True)
         if verdict != "other":
