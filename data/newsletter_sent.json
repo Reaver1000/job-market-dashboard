@@ -24136,5 +24136,383 @@
   "company": "Findr",
   "url": "https://de.linkedin.com/jobs/view/forward-deployed-ai-engineer-llms-agentic-ai-python-remote-germany-%e2%82%ac120-000-at-findr-4500856819",
   "first_sent": "2026-12-11"
+ },
+ "solutions architect latam|gitlab": {
+  "title": "Solutions Architect, LATAM",
+  "company": "GitLab",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8971670002",
+  "first_sent": "2026-12-12"
+ },
+ "developer advocate service management emea|datadog": {
+  "title": "Developer Advocate - Service Management EMEA",
+  "company": "Datadog",
+  "url": "https://careers.datadoghq.com/detail/8161455",
+  "first_sent": "2026-12-12"
+ },
+ "director enterprise sales|datadog": {
+  "title": "Director, Enterprise Sales",
+  "company": "Datadog",
+  "url": "https://careers.datadoghq.com/detail/8368886",
+  "first_sent": "2026-12-12"
+ },
+ "major account manager uk|datadog": {
+  "title": "Major Account Manager (UK)",
+  "company": "Datadog",
+  "url": "https://careers.datadoghq.com/detail/7244867",
+  "first_sent": "2026-12-12"
+ },
+ "principal gsi partner manager accenture emea|datadog": {
+  "title": "Principal GSI Partner Manager - Accenture (EMEA)",
+  "company": "Datadog",
+  "url": "https://careers.datadoghq.com/detail/8203733",
+  "first_sent": "2026-12-12"
+ },
+ "senior sales engineer key accounts canada|datadog": {
+  "title": "Senior Sales Engineer - Key Accounts (Canada)",
+  "company": "Datadog",
+  "url": "https://careers.datadoghq.com/detail/8448180",
+  "first_sent": "2026-12-12"
+ },
+ "senior sales engineer majors uk nordics netherlands|datadog": {
+  "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)",
+  "company": "Datadog",
+  "url": "https://careers.datadoghq.com/detail/7904634",
+  "first_sent": "2026-12-12"
+ },
+ "strategic account executive israel|datadog": {
+  "title": "Strategic Account Executive - Israel",
+  "company": "Datadog",
+  "url": "https://careers.datadoghq.com/detail/7297575",
+  "first_sent": "2026-12-12"
+ },
+ "strategic account executive italy|datadog": {
+  "title": "Strategic Account Executive (Italy)",
+  "company": "Datadog",
+  "url": "https://careers.datadoghq.com/detail/5742916",
+  "first_sent": "2026-12-12"
+ },
+ "presales engineer french speaker|twilio": {
+  "title": "Presales Engineer (French speaker)",
+  "company": "Twilio",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8437959",
+  "first_sent": "2026-12-12"
+ },
+ "analytics lead full stack merchant pricing|affirm": {
+  "title": "Analytics Lead, Full Stack (Merchant Pricing)",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8223056003",
+  "first_sent": "2026-12-12"
+ },
+ "senior software engineer backend|affirm": {
+  "title": "Senior Software Engineer, Backend",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8197327003",
+  "first_sent": "2026-12-12"
+ },
+ "fde ai platform engineering manager corp it|dropbox": {
+  "title": "FDE & AI Platform Engineering Manager, Corp IT",
+  "company": "Dropbox",
+  "url": "https://jobs.dropbox.com/listing/8328492",
+  "first_sent": "2026-12-12"
+ },
+ "principal product manager tigris agent cloud|dropbox": {
+  "title": "Principal Product Manager, Tigris Agent Cloud",
+  "company": "Dropbox",
+  "url": "https://jobs.dropbox.com/listing/8469734",
+  "first_sent": "2026-12-12"
+ },
+ "lifecycle crm lead eu|bybit": {
+  "title": "Lifecycle CRM Lead EU",
+  "company": "Bybit",
+  "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5059640101",
+  "first_sent": "2026-12-12"
+ },
+ "head of multimodal clearing us|alpaca": {
+  "title": "Head of Multimodal Clearing, US",
+  "company": "Alpaca",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6268865004",
+  "first_sent": "2026-12-12"
+ },
+ "trading ops associate apac|alpaca": {
+  "title": "Trading Ops Associate - APAC",
+  "company": "Alpaca",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6288951004",
+  "first_sent": "2026-12-12"
+ },
+ "account executive|easyship": {
+  "title": "Account Executive",
+  "company": "Easyship",
+  "url": "https://boards.greenhouse.io/easyship/jobs/4723310006",
+  "first_sent": "2026-12-12"
+ },
+ "hr specialist|g p": {
+  "title": "HR Specialist",
+  "company": "G-P",
+  "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8199302003",
+  "first_sent": "2026-12-12"
+ },
+ "operations enablement lead|g p": {
+  "title": "Operations Enablement Lead",
+  "company": "G-P",
+  "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8231595003",
+  "first_sent": "2026-12-12"
+ },
+ "director customer success canada|motive": {
+  "title": "Director, Customer Success - Canada",
+  "company": "Motive",
+  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8419784002",
+  "first_sent": "2026-12-12"
+ },
+ "enterprise account executive quebec|motive": {
+  "title": "Enterprise Account Executive- Quebec",
+  "company": "Motive",
+  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8945709002",
+  "first_sent": "2026-12-12"
+ },
+ "gestionnaire de comptes d entreprise qu bec|motive": {
+  "title": "Gestionnaire de comptes d'entreprise - Québec",
+  "company": "Motive",
+  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8984107002",
+  "first_sent": "2026-12-12"
+ },
+ "manufacture quality engineer|motive": {
+  "title": "Manufacture Quality Engineer",
+  "company": "Motive",
+  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8970646002",
+  "first_sent": "2026-12-12"
+ },
+ "product manager|motive": {
+  "title": "Product Manager",
+  "company": "Motive",
+  "url": "https://job-boards.greenhouse.io/gomotive/jobs/8976019002",
+  "first_sent": "2026-12-12"
+ },
+ "director commercial medical strategic planning and project management|iovance biotherapeutics": {
+  "title": "Director, Commercial & Medical Strategic Planning and Project Management",
+  "company": "Iovance Biotherapeutics",
+  "url": "https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5509091008",
+  "first_sent": "2026-12-12"
+ },
+ "senior gsi partner director emea|camunda": {
+  "title": "Senior GSI Partner Director- EMEA",
+  "company": "camunda",
+  "url": "https://jobs.ashbyhq.com/camunda/90119161-9f9c-45b4-9eab-38348144f4c8",
+  "first_sent": "2026-12-12"
+ },
+ "canada learning designer|pointclickcare": {
+  "title": "(Canada) Learning Designer",
+  "company": "pointclickcare",
+  "url": "https://jobs.lever.co/pointclickcare/4127008b-8bf2-43b1-9500-102642f0b1e8",
+  "first_sent": "2026-12-12"
+ },
+ "founding gtm|clera": {
+  "title": "Founding GTM",
+  "company": "clera",
+  "url": "https://jobs.ashbyhq.com/clera/89ba85e4-1188-4bc5-b2e7-c5a7809f9f0c",
+  "first_sent": "2026-12-12"
+ },
+ "finance manager|clera": {
+  "title": "Finance Manager",
+  "company": "clera",
+  "url": "https://jobs.ashbyhq.com/clera/52312f6b-1022-4be7-8a1b-673492ac13fd",
+  "first_sent": "2026-12-12"
+ },
+ "ai engineer core product|clera": {
+  "title": "AI Engineer, Core Product",
+  "company": "clera",
+  "url": "https://jobs.ashbyhq.com/clera/03286169-2a35-41db-b096-0044c13cfe44",
+  "first_sent": "2026-12-12"
+ },
+ "staff security engineer|rho": {
+  "title": "Staff Security Engineer",
+  "company": "rho",
+  "url": "https://jobs.ashbyhq.com/rho/0362678f-9e38-4d9d-bd94-85b20ba94008",
+  "first_sent": "2026-12-12"
+ },
+ "fuse forward deployed engineer business optimization|silver": {
+  "title": "Fuse - Forward Deployed Engineer, Business Optimization",
+  "company": "silver",
+  "url": "https://jobs.ashbyhq.com/silver/99a049fe-6640-43ff-a1e8-e0e6bcfab8c0",
+  "first_sent": "2026-12-12"
+ },
+ "fuse ai engineer people operations|silver": {
+  "title": "Fuse - AI Engineer, People Operations",
+  "company": "silver",
+  "url": "https://jobs.ashbyhq.com/silver/b1a799ad-cc54-465d-9497-9a7f6e5748f5",
+  "first_sent": "2026-12-12"
+ },
+ "enterprise account executive retail travel logistics ttl|uipath": {
+  "title": "Enterprise Account Executive – Retail, Travel & Logistics (TTL)",
+  "company": "uipath",
+  "url": "https://jobs.ashbyhq.com/uipath/b9b2f7af-6bad-4da9-80b9-c0497e8a4e5e",
+  "first_sent": "2026-12-12"
+ },
+ "surgical iol manager surgical field sales north east yorkshire humber east midlands east anglia essex north home counties|alcon": {
+  "title": "Surgical IOL Manager - Surgical Field Sales - North East, Yorkshire & Humber/East Midlands/East Anglia, Essex & North Home Counties",
+  "company": "alcon",
+  "url": "https://alcon.wd5.myworkdayjobs.com/en-us/careers_alcon/job/remote---england/surgical-iol-manager---surgical-field-sales---north-east--yorkshire---humber-east-midlands-east-anglia--essex---north-home-counties_r-2026-51495-1",
+  "first_sent": "2026-12-12"
+ },
+ "technical adoption manager|broadcom": {
+  "title": "Technical Adoption Manager",
+  "company": "broadcom",
+  "url": "https://broadcom.wd1.myworkdayjobs.com/en-us/external_career/job/brazil-remote-location/technical-adoption-manager_r028281",
+  "first_sent": "2026-12-12"
+ },
+ "senior account executive|darktrace": {
+  "title": "Senior Account Executive",
+  "company": "darktrace",
+  "url": "https://darktrace.wd3.myworkdayjobs.com/en-us/darktaceexternal/job/mexico-remote/senior-account-executive_jr102659",
+  "first_sent": "2026-12-12"
+ },
+ "everpro cross sell account executive remote canada|evercommerce": {
+  "title": "EverPro - Cross-sell Account Executive (Remote, Canada)",
+  "company": "evercommerce",
+  "url": "https://evercommerce.wd1.myworkdayjobs.com/en-us/evercommerce_careers/job/remote-canada/everpro---cross-sell-account-executive--remote--canada-_r-106791",
+  "first_sent": "2026-12-12"
+ },
+ "senior director analyst ai cost and value|gartner": {
+  "title": "Senior Director, Analyst, AI Cost and Value",
+  "company": "gartner",
+  "url": "https://gartner.wd5.myworkdayjobs.com/en-us/ext/job/remote---united-kingdom/senior-director--analyst--ai-cost-and-value_116744",
+  "first_sent": "2026-12-12"
+ },
+ "site activation specialist home based in s o paulo brazil sponsor dedicated|syneoshealth": {
+  "title": "Site Activation Specialist Home-Based in São Paulo/Brazil (Sponsor Dedicated)",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/bra-remote/site-activation-specialist-home-based-in-so-paulo-brazil--sponsor-dedicated-_25115325",
+  "first_sent": "2026-12-12"
+ },
+ "central monitor ii remote mexico|syneoshealth": {
+  "title": "Central Monitor II - Remote Mexico",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/mex-remote/central-monitor-ii---remote-mexico_25115525-1",
+  "first_sent": "2026-12-12"
+ },
+ "principal biostatistician phase ii iii oncology studies sponsor dedicated open to various countries in europe|syneoshealth": {
+  "title": "Principal Biostatistician - Phase II/III Oncology studies - Sponsor dedicated - open to various countries in Europe",
+  "company": "syneoshealth",
+  "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/fra-remote/principal-biostatistician---phase-ii-iii-oncology-studies---sponsor-dedicated---open-to-various-countries-in-europe_25115631",
+  "first_sent": "2026-12-12"
+ },
+ "accounts payable specialist|teladoc": {
+  "title": "Accounts Payable Specialist",
+  "company": "teladoc",
+  "url": "https://teladoc.wd503.myworkdayjobs.com/en-us/teladochealth_is_hiring/job/arg---any-location-remote/accounts-payable-specialist_jr21432",
+  "first_sent": "2026-12-12"
+ },
+ "backend engineer|stott may professional search limited": {
+  "title": "Backend Engineer",
+  "company": "Stott & May Professional Search Limited",
+  "url": "https://www.adzuna.co.uk/jobs/details/5999879220",
+  "first_sent": "2026-12-12"
+ },
+ "technical support engineer|beyondtrust": {
+  "title": "Technical Support Engineer",
+  "company": "BeyondTrust",
+  "url": "https://www.adzuna.co.uk/jobs/details/6000494490",
+  "first_sent": "2026-12-12"
+ },
+ "technical design authority|ecs": {
+  "title": "Technical Design Authority",
+  "company": "ECS",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5999150359",
+  "first_sent": "2026-12-12"
+ },
+ "publishing operations analyst|public library of science": {
+  "title": "Publishing Operations Analyst",
+  "company": "Public Library of Science",
+  "url": "https://www.adzuna.co.uk/jobs/details/5999348462",
+  "first_sent": "2026-12-12"
+ },
+ "cyber security engineer fully remote|sanderson": {
+  "title": "Cyber Security Engineer - fully remote",
+  "company": "Sanderson",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5999891106",
+  "first_sent": "2026-12-12"
+ },
+ "agentic ai co founder head of product|ewor gmbh": {
+  "title": "Agentic AI Co-Founder / Head of Product",
+  "company": "EWOR GmbH",
+  "url": "https://www.adzuna.co.uk/jobs/details/6000494562",
+  "first_sent": "2026-12-12"
+ },
+ "quantum computing co founder cso|ewor gmbh": {
+  "title": "Quantum Computing Co-Founder / CSO",
+  "company": "EWOR GmbH",
+  "url": "https://www.adzuna.co.uk/jobs/details/6000494542",
+  "first_sent": "2026-12-12"
+ },
+ "network engineer|damia group ltd": {
+  "title": "Network Engineer",
+  "company": "Damia Group Ltd",
+  "url": "https://www.adzuna.co.uk/jobs/details/6000171085",
+  "first_sent": "2026-12-12"
+ },
+ "m365 migration engineer 12 month fully remote contract|cloud bridge tech recruitment": {
+  "title": "M365 Migration Engineer - 12 month Fully Remote Contract",
+  "company": "Cloud Bridge Tech Recruitment",
+  "url": "https://www.adzuna.co.uk/jobs/details/6000598725",
+  "first_sent": "2026-12-12"
+ },
+ "business central support|ambis resourcing": {
+  "title": "Business Central Support",
+  "company": "Ambis Resourcing",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5999569741",
+  "first_sent": "2026-12-12"
+ },
+ "sales operations specialist remote|huzzle com": {
+  "title": "Sales Operations Specialist - Remote",
+  "company": "Huzzle.com",
+  "url": "https://uk.linkedin.com/jobs/view/sales-operations-specialist-remote-at-huzzle-com-4501330870",
+  "first_sent": "2026-12-12"
+ },
+ "senior consultant simcorp kapitalmarkt digital asset management 100 homeoffice mwd|vesterling ag": {
+  "title": "Senior Consultant SimCorp / Kapitalmarkt | Digital Asset Management | 100% HomeOffice (mwd)",
+  "company": "Vesterling AG",
+  "url": "https://de.linkedin.com/jobs/view/senior-consultant-simcorp-kapitalmarkt-digital-asset-management-100%25-homeoffice-mwd-at-vesterling-ag-4391122930",
+  "first_sent": "2026-12-12"
+ },
+ "teamlead network amp cloud security services m w d wuppertal remote|accompio": {
+  "title": "Teamlead Network &amp; Cloud Security Services (m/w/d) - Wuppertal/remote",
+  "company": "accompio",
+  "url": "https://de.linkedin.com/jobs/view/teamlead-network-cloud-security-services-m-w-d-wuppertal-remote-at-accompio-4499079404",
+  "first_sent": "2026-12-12"
+ },
+ "customer experience specialist m w d boostbar 100 remote|boost inc": {
+  "title": "Customer Experience Specialist m/w/d, Boostbar (100%, Remote)",
+  "company": "Boost inc",
+  "url": "https://de.linkedin.com/jobs/view/customer-experience-specialist-m-w-d-boostbar-100%25-remote-at-boost-inc-4501378626",
+  "first_sent": "2026-12-12"
+ },
+ "operations coordinator remote deutschlandweit|23data": {
+  "title": "Operations Coordinator - remote - deutschlandweit",
+  "company": "23DATA",
+  "url": "https://de.linkedin.com/jobs/view/operations-coordinator-remote-deutschlandweit-at-23data-4498790671",
+  "first_sent": "2026-12-12"
+ },
+ "remote data entry specialist assistant administrator|reliant systems": {
+  "title": "Remote Data Entry Specialist - Assistant Administrator",
+  "company": "Reliant Systems",
+  "url": "https://de.linkedin.com/jobs/view/remote-data-entry-specialist-assistant-administrator-at-reliant-systems-4501338878",
+  "first_sent": "2026-12-12"
+ },
+ "sachbearbeiter kundenservice amp abrechnung homeoffice m w d|parentpay deutschland": {
+  "title": "Sachbearbeiter Kundenservice &amp; Abrechnung – Homeoffice (m/w/d)",
+  "company": "ParentPay Deutschland",
+  "url": "https://de.linkedin.com/jobs/view/sachbearbeiter-kundenservice-abrechnung-%e2%80%93-homeoffice-m-w-d-at-parentpay-deutschland-4496155961",
+  "first_sent": "2026-12-12"
+ },
+ "customer support team lead m w d 100 remote|nature heart": {
+  "title": "Customer Support Team Lead (m/w/d) – 100 % Remote",
+  "company": "Nature Heart",
+  "url": "https://de.linkedin.com/jobs/view/customer-support-team-lead-m-w-d-%e2%80%93-100-%25-remote-at-nature-heart-4500142888",
+  "first_sent": "2026-12-12"
+ },
+ "tariff portfolio analyst portfolioanalyse amp business cases freelance 95 remote m w d|fratch": {
+  "title": "Tariff Portfolio Analyst – Portfolioanalyse &amp; Business Cases (Freelance, 95 % remote) (m/w/d)",
+  "company": "FRATCH",
+  "url": "https://de.linkedin.com/jobs/view/tariff-portfolio-analyst-%e2%80%93-portfolioanalyse-business-cases-freelance-95-%25-remote-m-w-d-at-fratch-4499874448",
+  "first_sent": "2026-12-12"
  }
 }

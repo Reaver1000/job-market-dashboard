@@ -114,12 +114,17 @@ SUPPRESS_URLS = {
     "https://www.adzuna.co.uk/jobs/details/5985620464",
     "https://www.adzuna.co.uk/jobs/land/ad/5990991008",
     "https://www.adzuna.co.uk/jobs/land/ad/5991284631",
+    # 2026-12-12: the advert page says only "Remote", but the Greenhouse board
+    # API names the office "United States - Remote". It took a free slot before
+    # the office check existed, and it does not belong in the paid list either.
+    "https://job-boards.greenhouse.io/defenseunicorns/jobs/5265009007",
 }
 
 _PAGE_US_CACHE = {}
 _ASHBY_CACHE = {}
 _ADZUNA_CACHE = {}
 _ADZUNA_LOCATION = {}
+_GH_CACHE = {}
 _WD_CACHE = {}
 _PAGE_BLOCK_CACHE = {}
 
@@ -196,6 +201,49 @@ def adzuna_country_proven(url):
         return False
     reg = region_of(location)
     return reg not in (None, "United States", "Remote, worldwide")
+
+
+def greenhouse_region(url):
+    """Resolve a Greenhouse posting from the board API's office names.
+
+    The advert page can say only "Remote" while offices[].name says "United
+    States - Remote". On 2026-12-12 a Defense Unicorns role took a free slot
+    that way. A mixed list with at least one real non-US region is "other";
+    all-US offices are "us"; anything else is "unknown" and cannot fill a
+    free slot without the page check."""
+    match = re.match(
+        r"https?://(?:job-boards|boards)\.(?:eu\.)?greenhouse\.io/([^/]+)/jobs/(\d+)",
+        url or "",
+        re.I,
+    )
+    if not match:
+        return "unknown"
+    board, job_id = match.group(1), match.group(2)
+    key = (board, job_id)
+    if key not in _GH_CACHE:
+        data = None
+        try:
+            req = urllib.request.Request(
+                "https://boards-api.greenhouse.io/v1/boards/%s/jobs/%s" % (board, job_id),
+                headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0", "Accept": "application/json"},
+            )
+            data = json.loads(urllib.request.urlopen(req, timeout=15).read().decode("utf-8", "replace"))
+        except Exception:
+            data = None
+        _GH_CACHE[key] = data
+    data = _GH_CACHE[key]
+    if not data:
+        return "unknown"
+    places = [((data.get("location") or {}).get("name") or "")]
+    for office in data.get("offices") or []:
+        if office.get("name"):
+            places.append(office["name"])
+    regions = [region_of(p) for p in places if str(p).strip()]
+    if "United States" in regions:
+        real = [r for r in regions if r not in (None, "United States", "Remote, worldwide", "Other")]
+        return "other" if real else "us"
+    real = [r for r in regions if r not in (None, "Remote, worldwide", "Other")]
+    return "other" if real else "unknown"
 
 
 def ashby_region_proof(url):
@@ -740,6 +788,10 @@ def main():
         # Adzuna 403 and a Workday 429 both read as "not US" before this.
         if "myworkdayjobs.com" in url:
             verdict = workday_country(url)
+        elif "greenhouse.io" in url and "/jobs/" in url:
+            verdict = greenhouse_region(url)
+            if verdict == "unknown":
+                verdict = page_verdict(url, retry_unknown=True)
         elif "adzuna." in url:
             verdict = "other" if adzuna_country_proven(url) else "unknown"
         elif "jobs.ashbyhq.com" in url:
