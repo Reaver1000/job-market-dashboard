@@ -18,7 +18,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from collections import defaultdict
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
 
@@ -780,8 +780,15 @@ def main():
     # Country-locked roles stay in the paid list with an Other label but do not
     # take a free slot that a genuinely open role could use.
     free_rows = []
+    picked_companies = Counter()
     for entry in pick_order([e for e in new_rows if e[3] != "Other"]):
         url = (entry[0].get("url") or "").strip()
+        company_key = (entry[0].get("company") or "").strip().lower()
+        # Six Dyson roles took free slots on 2026-12-13 because the pool was
+        # thin and every one of them proved out. A shortlist that repeats one
+        # employer is padding, so a company gets at most two free slots a day.
+        if picked_companies[company_key] >= 2:
+            continue
         # A free slot has to be provable, not merely unrefuted. Structured
         # providers answer from their own country field when they answer at
         # all; a failure is unknown and cannot fill a slot. On 2026-12-11 an
@@ -805,8 +812,13 @@ def main():
                   % (verdict, (entry[0].get("title") or "")[:50], entry[0].get("company")))
             continue
         free_rows.append(entry)
+        picked_companies[company_key] += 1
         if len(free_rows) >= FREE_CAP:
             break
+    # Proofs fetched during the pick are as good as the prefetch ones, but the
+    # prefetch saves before this loop runs, so without this call a proved
+    # Workday country was lost and the next day's audit called it unknown.
+    save_wd_cache()
     paid_rows = full_rows
 
     full_path = os.path.join(DATA, "newsletter_full_%s.csv" % today)
