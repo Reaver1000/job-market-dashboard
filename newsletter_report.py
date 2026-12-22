@@ -840,6 +840,12 @@ def main():
 
     head = "# Remote jobs outside the US, %s" % date.today().strftime("%B %d, %Y")
     method_note = ""
+    season_note = ""
+    if "2026-12-22" <= today <= "2027-01-03":
+        season_note = (
+            "Festive note: updates will be sporadic over Christmas and New Year. "
+            "I will be back to daily issues in the new year."
+        )
     if today == "2026-11-27":
         method_note = (
             "Note: the sweep query pack narrowed today to mid-level and junior operations, "
@@ -858,6 +864,7 @@ def main():
     free_body = render(free_rows, with_headers=False)
     combined = [
         head, "", intro_free, "",
+        *([season_note, ""] if season_note else []),
         *([method_note, ""] if method_note else []),
         "## Today's free shortlist (%d new)" % len(free_rows), "",
         free_body.rstrip(),
@@ -883,6 +890,7 @@ def main():
         "The daily free shortlist: %d new remote postings outside the US. "
         "Subscribers to the newsletter get every still-active remote role, %d today including %d new. "
         % (len(free_rows), len(paid_rows), len(new_rows)),
+        *([season_note, ""] if season_note else []),
         *([method_note, ""] if method_note else []),
         "", "## Free shortlist (%s)" % today, "",
         free_body.rstrip(),
