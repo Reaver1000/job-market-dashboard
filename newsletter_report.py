@@ -120,6 +120,17 @@ SUPPRESS_URLS = {
     "https://job-boards.greenhouse.io/defenseunicorns/jobs/5265009007",
 }
 
+# Free slots need positive proof of non-US; a worldwide row from a provider with
+# no country field that the page check can only fail to refute is not proof
+# enough to stand behind in the free ten. These keep their paid slot but never
+# take a free one. 2026-12-23: Databento VP of Design (Greenhouse location
+# "Remote", ad says "Based in or able to work in North American time zones",
+# USD pay, 401(k) matching) was picked on page_verdict's not-US answer. It is
+# not US-only, so it stays in paid under Remote, worldwide.
+FREE_SKIP_URLS = {
+    "https://job-boards.greenhouse.io/databento/jobs/8501070",
+}
+
 _PAGE_US_CACHE = {}
 _ASHBY_CACHE = {}
 _ADZUNA_CACHE = {}
@@ -127,6 +138,9 @@ _ADZUNA_LOCATION = {}
 _GH_CACHE = {}
 _WD_CACHE = {}
 _PAGE_BLOCK_CACHE = {}
+PAGE_CACHE_FILE = os.path.join(DATA, "page_verdicts.json")
+_PAGE_DISK = {}
+_PAGE_DISK_LOADED = {"done": False}
 
 US_PAGE_SIGNAL = re.compile(
     r"remotely (?:from|within) (?:anywhere in )?the (?:united states|u\.s\.)|"
@@ -358,7 +372,7 @@ def workday_country(url):
 
 
 def _fetch_workday_country(url):
-    for attempt in range(2):
+    for attempt in range(4):
         try:
             req = urllib.request.Request(
                 url,
@@ -384,8 +398,8 @@ def _fetch_workday_country(url):
             # 429 and friends will not improve on an immediate retry.
             return "unknown"
         except Exception:
-            if attempt == 0:
-                time.sleep(1.5)
+            if attempt < 3:
+                time.sleep(min(2 + attempt * 2, 6))
     return "unknown"
 
 
@@ -443,6 +457,31 @@ def save_wd_cache():
         pass
 
 
+def load_page_cache():
+    if _PAGE_DISK_LOADED["done"]:
+        return
+    _PAGE_DISK_LOADED["done"] = True
+    if not os.path.exists(PAGE_CACHE_FILE):
+        return
+    try:
+        loaded = json.loads(open(PAGE_CACHE_FILE, encoding="utf-8").read())
+        if isinstance(loaded, dict):
+            _PAGE_DISK.update(loaded)
+    except Exception:
+        pass
+
+
+def save_page_cache():
+    # Same rule as the Workday cache: "unknown" is a failed fetch, not a fact
+    # about the posting, so only answered verdicts are written to disk.
+    try:
+        stable = {k: v for k, v in _PAGE_DISK.items() if v in ("us", "other")}
+        with open(PAGE_CACHE_FILE, "w", encoding="utf-8") as f:
+            json.dump(stable, f, ensure_ascii=False, indent=0)
+    except Exception:
+        pass
+
+
 def _page_candidate(r):
     """Rows that would be labelled "Remote, worldwide" or "Other" and whose
     provider has no structured country field, so the advert page is the only
@@ -461,14 +500,29 @@ def _page_candidate(r):
 
 def prefetch_pages(rows):
     """Same idea as the Workday prefetch: read the world-wide-labelled adverts
-    concurrently once, then the filter loop reads the cache."""
+    concurrently once, then the filter loop reads the cache. Thresholded
+    verdicts persist in page_verdicts.json so a flaky afternoon does not
+    re-open pages that were already answered."""
+    load_page_cache()
     urls = [r["url"].strip() for r in rows if _page_candidate(r) and r["url"].strip() not in _PAGE_BLOCK_CACHE]
     if not urls:
         return
     with ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(page_verdict, urls))
+        results = list(pool.map(lambda u: page_verdict(u, retry_unknown=True), urls))
     for url, result in zip(urls, results):
         _PAGE_BLOCK_CACHE[url] = result
+    retry_urls = [u for u, r in zip(urls, results) if r == "unknown"]
+    if retry_urls:
+        # A burst of failed fetches (connection resets, soft rate limits) reads
+        # as "unknown", which keeps a worldwide row that is really US-only.
+        # Pause for the limiter to cool down, then retry the stragglers one at
+        # a time so they do not collide again.
+        time.sleep(8)
+        for u in retry_urls:
+            _PAGE_BLOCK_CACHE.pop(u, None)
+            _PAGE_BLOCK_CACHE[u] = page_verdict(u, retry_unknown=True)
+            time.sleep(0.4)
+    save_page_cache()
 
 
 def page_verdict(url, retry_unknown=False):
@@ -485,8 +539,15 @@ def page_verdict(url, retry_unknown=False):
     cached = _PAGE_BLOCK_CACHE.get(url)
     if cached is not None and not (retry_unknown and cached == "unknown"):
         return cached
+    if cached is None:
+        load_page_cache()
+        disk = _PAGE_DISK.get(url)
+        if disk in ("us", "other"):
+            _PAGE_BLOCK_CACHE[url] = disk
+            return disk
     result = "unknown"
-    for attempt in range(2 if retry_unknown else 1):
+    attempts = 4 if retry_unknown else 1
+    for attempt in range(attempts):
         try:
             req = urllib.request.Request(
                 url,
@@ -504,9 +565,12 @@ def page_verdict(url, retry_unknown=False):
             break
         except Exception:
             result = "unknown"
-            if attempt == 0:
-                time.sleep(1.5)
+            if attempt < attempts - 1:
+                time.sleep(min(1.5 + attempt * 1.5, 5))
     _PAGE_BLOCK_CACHE[url] = result
+    if result in ("us", "other"):
+        load_page_cache()
+        _PAGE_DISK[url] = result
     return result
 
 
@@ -783,6 +847,10 @@ def main():
     picked_companies = Counter()
     for entry in pick_order([e for e in new_rows if e[3] != "Other"]):
         url = (entry[0].get("url") or "").strip()
+        if url in FREE_SKIP_URLS:
+            print("  dropped from free (weak proof): %s @ %s"
+                  % ((entry[0].get("title") or "")[:50], entry[0].get("company")))
+            continue
         company_key = (entry[0].get("company") or "").strip().lower()
         # Six Dyson roles took free slots on 2026-12-13 because the pool was
         # thin and every one of them proved out. A shortlist that repeats one
@@ -819,6 +887,7 @@ def main():
     # prefetch saves before this loop runs, so without this call a proved
     # Workday country was lost and the next day's audit called it unknown.
     save_wd_cache()
+    save_page_cache()
     paid_rows = full_rows
 
     full_path = os.path.join(DATA, "newsletter_full_%s.csv" % today)
