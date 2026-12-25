@@ -118,6 +118,19 @@ SUPPRESS_URLS = {
     # API names the office "United States - Remote". It took a free slot before
     # the office check existed, and it does not belong in the paid list either.
     "https://job-boards.greenhouse.io/defenseunicorns/jobs/5265009007",
+    # 2026-12-25: Restricted to US citizens / US security clearance holders.
+    # Capital Technology Group says "applicants MUST BE US Citizens"; Axle's
+    # application asks about eligibility for a US Government Security
+    # Clearance and offers 401(k) and FSA benefits. All three took free slots
+    # because page_verdict did not match their wording.
+    "https://boards.greenhouse.io/capitaltg/jobs/5336720007",
+    "https://job-boards.greenhouse.io/axle/jobs/5336665007",
+    "https://job-boards.greenhouse.io/axle/jobs/5326314007",
+    # 2026-12-25: AllTrails says "looking for a U.S.-based Outdoor Data
+    # Operations Contractor"; Guild Garage Group is a US LLC with USD pay,
+    # US Central/Mountain time zones and ADA/AA/EOE wording, no non-US mention.
+    "https://jobs.lever.co/alltrails/d7389e57-253f-4e10-9fd7-cc4eac13e6d1",
+    "https://job-boards.greenhouse.io/guildgaragegroup/jobs/4568778009",
 }
 
 # Free slots need positive proof of non-US; a worldwide row from a provider with
@@ -149,6 +162,10 @@ US_PAGE_SIGNAL = re.compile(
     r"this (?:position|role|job) (?:is|will be) (?:based|located) in the (?:united states|u\.s\.)|"
     r"open (?:only )?to (?:candidates|applicants) (?:located|residing) in the (?:us|united states)|"
     r"authorized to work in the (?:united states|us)(?!\w)|"
+    r"must be (?:a |an )?(?:us|u\.s\.|united states) citizens?\b|"
+    r"us citizens? only\b|"
+    r"(?:us|u\.s\.) government security clearance\b|"
+    r"\bu\.?s\.?[- ]based\b|"
     r"us[- ]only\b",
     re.I,
 )
