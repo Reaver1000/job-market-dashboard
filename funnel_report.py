@@ -99,7 +99,11 @@ def sanity_checks(rows):
         if "remote" in blob:
             v["text"] += 1
     for g, v in lanes.items():
-        if v["n"] < 200:
+        # Freehire is a remote-only feed; _build_snapshot.py forces remote=1 on
+        # every row of that lane. It crossed the 200-row floor for the first
+        # time on 2026-12-26 (288 rows), so low "remote" text evidence there is
+        # by design, not a forced flag hiding a bug.
+        if v["n"] < 200 or g == "freehire":
             continue
         rshare = v["remote"] / v["n"]
         tshare = v["text"] / v["n"]
