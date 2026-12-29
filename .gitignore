@@ -1,4 +1,7 @@
 __pycache__/
 *.tmp
 *.pbix.bak
-data/newsletter_full_*.csv
+data/*
+!data/latest.csv
+!data/history.csv
+!data/site_feed.json

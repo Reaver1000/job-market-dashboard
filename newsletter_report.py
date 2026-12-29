@@ -943,7 +943,6 @@ def main():
         "The shortlist below is today's free %d. Subscribers get every still-active remote role "
         "outside the US: that is **%d roles today, including %d new**, every posting linking to the "
         "original advert, pay shown where the ad shows it. "
-        "Generated from [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily)."
         % (len(free_rows), len(paid_rows), len(new_rows))
     )
 
@@ -983,7 +982,6 @@ def main():
         "",
         "---",
         "Method: [remote-job-engine](https://github.com/Reaver1000/remote-job-engine) sweeps 80+ public sources. "
-        "Full open data: [job-market-daily](https://huggingface.co/datasets/Reaver1000/job-market-daily); "
         "live dashboard: https://reaver1000-job-market-dashboard.static.hf.space; "
         "subscribe: https://remotenotamerica.substack.com",
         "",
