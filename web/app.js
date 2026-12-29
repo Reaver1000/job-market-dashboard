@@ -187,10 +187,12 @@ function aggregate(rows, windowDays, asOf) {
 
 if (typeof window !== "undefined" && typeof document !== "undefined") {
   const DATA_URL = "https://raw.githubusercontent.com/Reaver1000/job-market-dashboard/main/data/latest.csv";
+  const FEED_URL = "https://raw.githubusercontent.com/Reaver1000/job-market-dashboard/main/data/dashboard_feed.json";
   const PALETTE = ["#4e79a7", "#f28e2b", "#e15759", "#76b7b2", "#59a14f",
     "#edc948", "#b07aa1", "#ff9da7", "#9c755f", "#bab0ac"];
 
   let ROWS = [];
+  let FEED = null;
   let charts = [];
   const state = {
     sources: [], remoteOnly: false, juniorOnly: false, excludeUS: false,
@@ -201,6 +203,10 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
 
   async function init() {
     setStatus("loading the latest sweep...");
+    try {
+      const f = await fetch(FEED_URL, { cache: "no-store" });
+      if (f.ok) FEED = await f.json();
+    } catch (e) { FEED = null; }
     let text = null, err = null;
     for (let i = 0; i < 5; i++) {
       try {
@@ -210,9 +216,11 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
         break;
       } catch (e) { err = e; await new Promise(r => setTimeout(r, 3000)); }
     }
-    if (text === null) { setStatus("could not load the snapshot: " + (err && err.message), true); return; }
-    ROWS = derive(parseCSV(text));
-    setStatus("");
+    if (text === null && !FEED) { setStatus("could not load the snapshot: " + (err && err.message), true); return; }
+    ROWS = text === null ? [] : derive(parseCSV(text));
+    if (FEED) {
+      setStatus("Live aggregates as of " + FEED.snapshot_date + " · filters and search run on the public dataset (" + (FEED.public_snapshot_date || "latest") + ")");
+    } else setStatus("");
     buildFilters();
     render();
   }
@@ -224,10 +232,10 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
   }
 
   function buildFilters() {
-    const all = countBy(ROWS, "source");
+    const all = FEED && FEED.sources_all ? FEED.sources_all : countBy(ROWS, "source");
     const box = $("sourceBox");
-    const top = all.slice(0, 10).map(e => e[0]);
-    state.sources = top;
+    const top = FEED && FEED.default_sources ? FEED.default_sources.slice() : all.slice(0, 10).map(e => e[0]);
+    state.sources = top.slice();
     all.forEach(([src, n]) => {
       const label = document.createElement("label");
       const cb = document.createElement("input");
@@ -261,8 +269,10 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
   function render() {
     charts.forEach(c => c.destroy());
     charts = [];
-    const rows = applyFilters(ROWS, state);
-    const a = aggregate(rows, state.windowDays);
+    const winKey = state.windowDays === 0 ? "all" : String(state.windowDays);
+    const sameSources = !!(FEED && FEED.default_sources && state.sources.length === FEED.default_sources.length && FEED.default_sources.every(s => state.sources.includes(s)));
+    const useFresh = !!(FEED && FEED.windows && FEED.windows[winKey] && sameSources && !state.remoteOnly && !state.juniorOnly && !state.excludeUS && !state.search);
+    const a = useFresh ? FEED.windows[winKey] : aggregate(applyFilters(ROWS, state), state.windowDays);
 
     $("kTotal").textContent = a.kpi.total.toLocaleString();
     $("kRemote").textContent = a.kpi.remote.toLocaleString();
@@ -275,7 +285,7 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
     $("kStale60").textContent = a.kpi.stale60.toLocaleString();
     $("kStale60Pct").textContent = a.kpi.stale60Pct + "%";
     $("countNote").textContent =
-      a.kpi.total.toLocaleString() + " postings in view";
+      a.kpi.total.toLocaleString() + " postings in view" + (FEED ? (useFresh ? " · live" : " · filtered view uses the 7-day-lagged dataset") : "");
 
     const labels = a.perDay.map(p => p.day);
     chart("cPerDay", {

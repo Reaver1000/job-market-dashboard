@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Job Market Snapshot</title>
-<meta name="description" content="A live dashboard over one day's sweep of the remote job market: about 16,000 postings from 80+ public sources. Postings per day, remote and junior splits by region, top hiring companies.">
+<meta name="description" content="A live dashboard over one day's sweep of the remote job market: about 62,000 postings from 80+ public sources. Postings per day, remote and junior splits by region, top hiring companies.">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -15,9 +15,11 @@
   <p class="sub">
     Live postings collected from 80+ public sources by
     <a href="https://github.com/Reaver1000/remote-job-engine">remote-job-engine</a>.
-    Everything runs in your browser: the data is the published
+    The charts use fresh aggregates from
+    <a href="https://raw.githubusercontent.com/Reaver1000/job-market-dashboard/main/data/dashboard_feed.json">dashboard_feed.json</a>;
+    the interactive filters and search run on the public
     <a href="https://raw.githubusercontent.com/Reaver1000/job-market-dashboard/main/data/latest.csv">latest.csv</a>
-    from <a href="https://github.com/Reaver1000/job-market-dashboard">job-market-dashboard</a>.
+    from <a href="https://github.com/Reaver1000/job-market-dashboard">job-market-dashboard</a> (published one week behind the live sweep).
     <span id="countNote"></span>
   </p>
 </header>

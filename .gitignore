@@ -5,3 +5,4 @@ data/*
 !data/latest.csv
 !data/history.csv
 !data/site_feed.json
+!data/dashboard_feed.json
