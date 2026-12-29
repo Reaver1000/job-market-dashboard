@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-28",
-  "generated_at": "2026-12-29T11:38:21Z",
+  "generated_at": "2026-12-29T12:03:35Z",
   "stats": {
     "live_postings": 62249,
     "companies": 1705,
@@ -26,13 +26,13 @@
   },
   "roles": [
     {
-      "title": "Retail Expert - White City, London Part Time (18 Hours)",
-      "company": "Dyson",
-      "region": "United Kingdom",
-      "url": "https://dyson.wd3.myworkdayjobs.com/en-us/dyson_careers/job/united-kingdom---england-remote/retail-expert---white-city--london-part-time--18-hours-_jr39404",
+      "title": "GRC Analyst",
+      "company": "infios",
+      "region": "LATAM",
+      "url": "https://infios.wd502.myworkdayjobs.com/en-us/infios/job/remote-mexico/grc-analyst_jr103113",
       "posted": "2026-12-28",
       "check_status": 200,
-      "verified_at": "2026-12-29T11:38:21Z"
+      "verified_at": "2026-12-29T12:03:35Z"
     },
     {
       "title": "Senior Customer Success Manager - French speaking (Remote)",
@@ -41,16 +41,16 @@
       "url": "https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776",
       "posted": "2026-12-28",
       "check_status": 200,
-      "verified_at": "2026-12-29T11:38:21Z"
+      "verified_at": "2026-12-29T12:03:35Z"
     },
     {
-      "title": "GRC Analyst",
-      "company": "infios",
-      "region": "LATAM",
-      "url": "https://infios.wd502.myworkdayjobs.com/en-us/infios/job/remote-mexico/grc-analyst_jr103113",
+      "title": "EverPro - Senior Growth Marketing Manager – Fieldpoint Marketing Leader (ABM)(Remote, Canada)",
+      "company": "EverCommerce",
+      "region": "Canada",
+      "url": "https://evercommerce.wd1.myworkdayjobs.com/en-us/evercommerce_careers/job/remote-canada/everpro---senior-growth-marketing-manager---fieldpoint-marketing-leader--abm--remote--canada-_r-106837",
       "posted": "2026-12-28",
-      "check_status": 200,
-      "verified_at": "2026-12-29T11:38:21Z"
+      "check_status": 429,
+      "verified_at": null
     },
     {
       "title": "Sales Leader",

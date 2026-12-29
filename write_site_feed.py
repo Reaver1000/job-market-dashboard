@@ -30,6 +30,25 @@ DISPLAY_COMPANY = {
     "dyson": "Dyson", "gehc": "GE HealthCare", "alcon": "Alcon",
     "sailpoint": "SailPoint", "wfscorp": "WFScorp", "evercommerce": "EverCommerce",
 }
+# The portfolio hero is aimed at recruiters and tech leads, so keep shop-floor
+# retail and store roles out of the five featured cards even when they are the
+# first verified picks in the free shortlist. Prefer analytical and technical
+# titles, then fall back to the rest of the shortlist.
+SKIP_TITLE_WORDS = (
+    "retail", "store leader", "store manager", "store supervisor", "warehouse operative",
+    "driver", "cleaner", "barista", "cashier", "merchandiser",
+)
+PREFER_TITLE_WORDS = (
+    ("analyst", 6), ("engineer", 6), ("developer", 6), ("data", 5), ("machine learning", 5),
+    ("software", 5), ("ai ", 4), ("grC", 4), ("compliance", 3), ("security", 3),
+    ("technical", 3), ("solution", 3), ("platform", 3), ("consultant", 3), ("product", 2),
+    ("operations", 2), ("success", 2), ("marketing", 1), ("manager", 1),
+)
+
+
+def role_score(role):
+    blob = (role.get("title", "") + " " + role.get("company", "")).lower()
+    return sum(points for word, points in PREFER_TITLE_WORDS if word in blob)
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 HEADERS = {
@@ -216,14 +235,20 @@ def build_feed(day):
         "boards": 1372,
     }
 
-    # Pick up to five roles, one per company, preferring URLs that answer 200 now.
+    # Pick up to five roles, one per company, preferring relevant titles and URLs
+    # that answer 200 now. Retail and store roles stay in the newsletter but are
+    # not featured on the portfolio.
     candidates, seen_company = [], set()
     for role in free_roles:
+        low = role["title"].lower()
+        if any(word in low for word in SKIP_TITLE_WORDS):
+            continue
         key = role["company"].strip().lower()
         if key in seen_company:
             continue
         seen_company.add(key)
         candidates.append(role)
+    candidates.sort(key=lambda r: -role_score(r))
     verified, unverified = [], []
     for role in candidates:
         ok, status = verify_url(role["url"], role["title"])
