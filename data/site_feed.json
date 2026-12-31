@@ -1,74 +1,74 @@
 {
-  "snapshot_date": "2026-12-30",
-  "generated_at": "2026-12-30T10:57:29Z",
+  "snapshot_date": "2026-12-31",
+  "generated_at": "2026-12-31T11:35:15Z",
   "stats": {
-    "live_postings": 65648,
-    "companies": 2002,
+    "live_postings": 65130,
+    "companies": 1812,
     "sources": 13,
-    "remote_share": 13.7,
-    "active_non_us": 302,
-    "new_today": 36,
+    "remote_share": 13.8,
+    "active_non_us": 234,
+    "new_today": 27,
     "free_roles": 10,
     "tracked_urls": 139807,
     "gone_urls": 139807,
-    "snapshots": 37,
-    "pct_pay_disclosed": 19.7,
-    "ads_scanned": 34551,
-    "pct_junior_no_bar": 82.8,
-    "junior_ads": 267,
-    "pct_60_plus": 19.8,
-    "count_60_plus": 12998,
-    "pct_90_plus": 14.5,
-    "count_90_plus": 9551,
-    "remote_count": 9003,
-    "ats_roles": 65004,
+    "snapshots": 38,
+    "pct_pay_disclosed": 19.8,
+    "ads_scanned": 34455,
+    "pct_junior_no_bar": 83.0,
+    "junior_ads": 265,
+    "pct_60_plus": 19.9,
+    "count_60_plus": 12953,
+    "pct_90_plus": 14.8,
+    "count_90_plus": 9611,
+    "remote_count": 8976,
+    "ats_roles": 64771,
     "boards": 1372
   },
   "roles": [
     {
-      "title": "Senior Full Stack Product Software Engineer",
-      "company": "Dropbox",
-      "region": "LATAM",
-      "url": "https://jobs.dropbox.com/listing/7172905",
-      "posted": "2026-12-29",
-      "check_status": 200,
-      "verified_at": "2026-12-30T10:57:29Z"
-    },
-    {
-      "title": "Sr. Backend Engineer - Charlotte AI (Hybrid, Toronto)",
-      "company": "crowdstrike",
-      "region": "Canada",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-us/crowdstrikecareers/job/canada---remote-on/sr-backend-engineer---charlotte-ai--hybrid--toronto-_r31360-1",
-      "posted": "2026-12-30",
-      "check_status": 200,
-      "verified_at": "2026-12-30T10:57:29Z"
-    },
-    {
-      "title": "DevEx Engineering Manager",
-      "company": "Prolific",
-      "region": "United Kingdom",
-      "url": "https://job-boards.eu.greenhouse.io/prolific/jobs/5089886101",
-      "posted": "2026-12-30",
-      "check_status": 200,
-      "verified_at": "2026-12-30T10:57:29Z"
-    },
-    {
-      "title": "EU Product Operations Expert - Assets & Liquidity",
-      "company": "Bybit",
+      "title": "Senior Software Engineer, Privacy",
+      "company": "Mozilla",
       "region": "Europe",
-      "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5072030101",
-      "posted": "2026-12-29",
+      "url": "https://job-boards.greenhouse.io/mozilla/jobs/8315204",
+      "posted": "2026-12-31",
       "check_status": 200,
-      "verified_at": "2026-12-30T10:57:29Z"
+      "verified_at": "2026-12-31T11:35:15Z"
     },
     {
-      "title": "Senior Manager, Operations Enablement",
-      "company": "Affirm",
+      "title": "Senior Software Engineer II - Storage",
+      "company": "Honeycomb.io",
       "region": "Canada",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8241579003",
+      "url": "https://job-boards.greenhouse.io/honeycomb/jobs/5389582008",
+      "posted": "2026-12-30",
+      "check_status": 200,
+      "verified_at": "2026-12-31T11:35:15Z"
+    },
+    {
+      "title": "L2 SOC Analyst",
+      "company": "Wrike",
+      "region": "LATAM",
+      "url": "https://job-boards.greenhouse.io/wrike/jobs/4767364005",
+      "posted": "2026-12-30",
+      "check_status": 200,
+      "verified_at": "2026-12-31T11:35:15Z"
+    },
+    {
+      "title": "Account Executive",
+      "company": "infios",
+      "region": "United Kingdom",
+      "url": "https://infios.wd502.myworkdayjobs.com/en-us/infios/job/remote-united-kingdom/account-executive_jr103120",
       "posted": "2026-12-29",
       "check_status": 200,
-      "verified_at": "2026-12-30T10:57:29Z"
+      "verified_at": "2026-12-31T11:35:15Z"
+    },
+    {
+      "title": "Executive Director, Business Insights",
+      "company": "syneoshealth",
+      "region": "United Kingdom",
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/en-us/syneos_health_external_site/job/gbr-remote/exec-director--strategic-bd_25107661-1",
+      "posted": "2026-12-29",
+      "check_status": 200,
+      "verified_at": "2026-12-31T11:35:15Z"
     }
   ],
   "links": {

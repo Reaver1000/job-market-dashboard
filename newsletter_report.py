@@ -29,13 +29,13 @@ FREE_CAP = 10
 
 REGION_RULES = [
     ("United States", r"united states|\busa\b|u\.s\.|\bus\b|\bamerica\b|new york|san francisco|los angeles|chicago|boston|austin|seattle|denver|atlanta|dallas|miami|philadelphia|phoenix|houston|washington"),
-    ("Canada", r"canada|toronto|vancouver|montreal|ottawa|calgary|british columbia|victoria(?=,?\s*b\.?c\b)"),
-    ("United Kingdom", r"united kingdom|\buk\b|\bengland\b|scotland|wales|london|manchester|birmingham|\bleeds\b|bristol|edinburgh|glasgow"),
+    ("Canada", r"canada|toronto|vancouver|montreal|ottawa|calgary|british columbia|victoria(?=,?\s*b\.?c\b)|ontario(?!\s*,?\s*(?:ca|california)\b)|quebec|alberta|manitoba|saskatchewan|nova scotia|new brunswick|newfoundland|yukon|northwest territories|nunavut"),
+    ("United Kingdom", r"united kingdom|\buk\b|\bengland\b|scotland|wales|london|manchester|birmingham|\bleeds\b|bristol|edinburgh|glasgow|\bgbr\b"),
     ("Germany", r"germany|deutschland|berlin|munich|m\u00fcnchen|hamburg|frankfurt|cologne|k\u00f6ln|leipzig|stuttgart|d\u00fcsseldorf|dusseldorf|dresden|nuremberg|heidelberg|niedersachsen|bayern|hessen|th\u00fcringen|thuringen|brandenburg|schleswig-holstein|rheinland-pfalz|nordrhein-westfalen|baden-w\u00fcrttemberg|baden-wurttemberg|mecklenburg|saarland|sachsen-anhalt|\b(?:oldenburg|osnabr\u00fcck|osnabruck|dortmund|hanau|n\u00fcrnberg|nurnberg|mannheim|chemnitz|kassel|dessau|wiesbaden|augsburg|m\u00f6nchengladbach|monchengladbach|darmstadt|krefeld|mainz|bremen|bonn|braunschweig|bielefeld|bochum|duisburg|wuppertal|gelsenkirchen|m\u00fcnster|munster|karlsruhe|freiburg|kiel|l\u00fcbeck|lubeck|erfurt|magdeburg|rostock|potsdam|saarbr\u00fccken|saarbrucken|jena|trier|ulm|regensburg|ingolstadt|wolfsburg|g\u00f6ttingen|gottingen|aachen|kaiserslautern|pforzheim|hagen|giebelstadt)\b"),
-    ("Europe", r"france|paris|netherlands|amsterdam|spain|madrid|barcelona|italy|milan|rome|poland|warsaw|ireland|dublin|austria|vienna|switzerland|zurich|belgium|brussels|sweden|stockholm|denmark|copenhagen|finland|helsinki|norway|oslo|portugal|lisbon|czech|prague|\beu\b"),
+    ("Europe", r"france|paris|netherlands|amsterdam|spain|madrid|barcelona|italy|milan|rome|poland|warsaw|ireland|dublin|austria|vienna|switzerland|zurich|belgium|brussels|sweden|stockholm|denmark|copenhagen|finland|helsinki|norway|oslo|portugal|lisbon|czech|prague|\bita\b|\bpol\b|\beu\b"),
     ("EMEA", r"emea"),
     ("APAC", r"apac|asia|singapore|japan|tokyo|india|australia|sydney|china|hong kong|korea|taiwan|new zealand|vietnam|thailand|indonesia|philippines|malaysia"),
-    ("LATAM", r"latam|brazil|mexico|argentina|colombia|chile|peru"),
+    ("LATAM", r"latam|brazil|mexico|argentina|colombia|chile|peru|costa rica"),
     ("Africa", r"africa|nigeria|kenya|egypt|ghana"),
 ]
 REGION_ORDER = ["United Kingdom", "Germany", "Europe", "EMEA", "Canada", "APAC", "LATAM", "Africa", "Remote, worldwide"]
