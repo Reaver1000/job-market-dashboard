@@ -109,6 +109,19 @@ US_ONLY_HOSTS = {
     "caresource.wd1.myworkdayjobs.com",
 }
 
+# Employers whose board is entirely US and whose postings still carry a bare
+# "Remote" location, which region_of() reads as "Remote, worldwide".
+# 2027-01-01: Horace Mann (NYSE: HMN) is a US insurer; its Greenhouse board
+# lists 16 jobs, 13 of them "Remote", the rest named US states (MA/ME/CT/NH,
+# Cherry Hill NJ, Plano TX, "Regional Agent - IL, OH, OK"). The two roles that
+# took free slots (AVP Marketing Strategy & Analytics, Compliance Examiner -
+# Broker Dealer) had USD pay bands, a California privacy notice, FINRA/SEC and
+# US state regulation duties and "4,100 school districts nationwide" copy. No
+# non-US place anywhere in the adverts. Lowercased company name.
+US_ONLY_COMPANIES = {
+    "horace mann",
+}
+
 # Same role, different ad copy. Keep the newer posting.
 SUPPRESS_URLS = {
     "https://www.adzuna.co.uk/jobs/details/5985620464",
@@ -131,6 +144,80 @@ SUPPRESS_URLS = {
     # US Central/Mountain time zones and ADA/AA/EOE wording, no non-US mention.
     "https://jobs.lever.co/alltrails/d7389e57-253f-4e10-9fd7-cc4eac13e6d1",
     "https://job-boards.greenhouse.io/guildgaragegroup/jobs/4568778009",
+    # 2027-01-01: the two Horace Mann roles that took free slots today on a bare
+    # "Remote" location (seen US_ONLY_COMPANIES). Listed here as well so the
+    # ledger of past-published links shows why they went.
+    "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6188872004",
+    "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6115922004",
+    # 2027-01-01: Alpaca "Account Executive - US" (Greenhouse office "Remote -
+    # North America", closes business "across the United States", FINRA Series 7,
+    # travel across the US, candidates in Austin, Chicago or New York) and
+    # Definitive Healthcare "Account Executive, Agency Partnerships" (Greenhouse
+    # office Framingham MA, US 401(k), California/Colorado/NYC/Washington pay
+    # notices) both reached paid under "Other"/"Remote, worldwide".
+    "https://job-boards.greenhouse.io/alpaca/jobs/6294566004",
+    "https://job-boards.greenhouse.io/definitivehc/jobs/6211248004",
+    # 2027-01-01: Adzuna UK lists jobs from other countries. adzuna_says_us()
+    # no longer finds the location on these pages (the job dict / ui-location
+    # markup it reads is gone), so the sweep's "UK" label let them through to
+    # the paid list. Each detail page header names the country, read in Brave:
+    # "REMOTE <company> United States". These 11 say United States.
+    "https://www.adzuna.co.uk/jobs/details/6023109467",  # Deluxe
+    "https://www.adzuna.co.uk/jobs/details/6025721977",  # All State
+    "https://www.adzuna.co.uk/jobs/details/6022389642",  # CannonDesign
+    "https://www.adzuna.co.uk/jobs/details/6024997413",  # AlphaX
+    "https://www.adzuna.co.uk/jobs/details/6027095726",  # 3Cloud
+    "https://www.adzuna.co.uk/jobs/details/6021380516",  # CDW
+    "https://www.adzuna.co.uk/jobs/details/6020324755",  # ATEC Spine
+    "https://www.adzuna.co.uk/jobs/details/6024997480",  # Walmart
+    "https://www.adzuna.co.uk/jobs/details/6024997491",  # Data Systems Analysts Inc
+    "https://www.adzuna.co.uk/jobs/details/6025721562",  # Guidehouse
+    "https://www.adzuna.co.uk/jobs/details/6020325367",  # Optiv
+    # 2027-01-01: the page says "this job is no longer available".
+    "https://www.adzuna.co.uk/jobs/details/6020324808",  # CARTO
+    # 2027-01-01, second pass: the remaining Adzuna UK rows whose detail page
+    # header reads "REMOTE <company> United States" (read in Brave once the
+    # rate limit cleared). All from the freehire_adzuna lane labelled "UK".
+    "https://www.adzuna.co.uk/jobs/details/6025721877",  # Palo Alto Networks
+    "https://www.adzuna.co.uk/jobs/details/6021380352",  # Cigna
+    "https://www.adzuna.co.uk/jobs/details/6027095794",  # SHI (VMware)
+    "https://www.adzuna.co.uk/jobs/details/6021380534",  # SHI (Network)
+    "https://www.adzuna.co.uk/jobs/details/6026596519",  # T Mobile
+    "https://www.adzuna.co.uk/jobs/details/6021380520",  # RELX
+    "https://www.adzuna.co.uk/jobs/details/6020324932",  # NCR Atleos
+    "https://www.adzuna.co.uk/jobs/details/6024568555",  # Cigna
+    "https://www.adzuna.co.uk/jobs/details/6021380521",  # CrowdStrike
+    "https://www.adzuna.co.uk/jobs/details/6021940061",  # Constellation Software
+    "https://www.adzuna.co.uk/jobs/details/6024997171",  # Guidehouse
+    "https://www.adzuna.co.uk/jobs/details/6021380403",  # Walmart
+    # 2027-01-01: "this job is no longer available".
+    "https://www.adzuna.co.uk/jobs/details/6023432335",  # Lucanet Group
+    # 2027-01-01, third pass: same Adzuna UK lane, detail page header says
+    # United States (read in Brave; GE Vernova UK, NVIDIA Australia, Broadcom
+    # UK, Pfizer China, LHH / VIQU / Tempting London or Hampshire are kept).
+    "https://www.adzuna.co.uk/jobs/details/6021380404",  # Walmart
+    "https://www.adzuna.co.uk/jobs/details/6020324517",  # Bentley Systems
+    "https://www.adzuna.co.uk/jobs/details/6025721973",  # ModMed
+    "https://www.adzuna.co.uk/jobs/details/6026595961",  # Postpartum Support International
+    "https://www.adzuna.co.uk/jobs/details/6025721700",  # Unisys
+    "https://www.adzuna.co.uk/jobs/details/6021380465",  # SS&C Technologies
+    "https://www.adzuna.co.uk/jobs/details/6020325365",  # SS&C Technologies
+    "https://www.adzuna.co.uk/jobs/details/6021380464",  # SS&C Technologies
+    "https://www.adzuna.co.uk/jobs/details/6020324834",  # Ciena
+    # 2027-01-01, fourth pass: same Adzuna UK lane, header says United States.
+    "https://www.adzuna.co.uk/jobs/details/6026036352",  # 24 Mag
+    "https://www.adzuna.co.uk/jobs/details/6026596654",  # Corro Health
+    "https://www.adzuna.co.uk/jobs/details/6020325142",  # Key Bank
+    # 2027-01-01, fifth pass: PTC and Everway arrived in the 18:15 run and the
+    # detail page header says United States for both. Removed from the 18:15
+    # list by hand before publishing (paid 240 -> 238, new 14 -> 12).
+    "https://www.adzuna.co.uk/jobs/details/6025722010",  # PTC
+    "https://www.adzuna.co.uk/jobs/details/6026595939",  # Everway
+    # 2027-01-02: Zayo's Long Haul Technician III postings for Paris, TN and
+    # Brazil, IN. US-only Workday roles whose place names collided with Paris
+    # (France) and Brazil (country), so they reached paid under Europe/LATAM.
+    "https://zayo.wd1.myworkdayjobs.com/en-us/zayo_careers/job/remote---tn/long-haul-technician-iii---paris--tn_r0017960",
+    "https://zayo.wd1.myworkdayjobs.com/en-us/zayo_careers/job/remote---in/long-haul-technician-iii---brazil--in_r0017959",
 }
 
 # Free slots need positive proof of non-US; a worldwide row from a provider with
@@ -148,6 +235,21 @@ _PAGE_US_CACHE = {}
 _ASHBY_CACHE = {}
 _ADZUNA_CACHE = {}
 _ADZUNA_LOCATION = {}
+ADZUNA_LOCATIONS_FILE = os.path.join(DATA, "adzuna_locations.json")
+
+
+def _load_adzuna_locations():
+    try:
+        with open(ADZUNA_LOCATIONS_FILE, encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception:
+        return {}
+
+
+# Browser-verified Adzuna detail locations (CloudFront 403s urllib; see
+# adzuna_cache.py). Cached entries are authoritative: ok = detail location,
+# dead/error/no_location = cannot prove non-US, suppress from public lists.
+_ADZUNA_SAVED = _load_adzuna_locations()
 _GH_CACHE = {}
 _WD_CACHE = {}
 _PAGE_BLOCK_CACHE = {}
@@ -175,6 +277,20 @@ def adzuna_says_us(url):
     """Adzuna UK lists jobs from other countries. The detail page names the country."""
     if url in _ADZUNA_CACHE:
         return _ADZUNA_CACHE[url]
+    saved = _ADZUNA_SAVED.get(url)
+    if isinstance(saved, dict):
+        status = saved.get("status")
+        location = (saved.get("location") or "").strip()
+        if status == "ok" and location:
+            _ADZUNA_LOCATION[url] = location
+            result = bool(re.search(r"\bUnited States\b|\bUSA\b|\bUS\b", location, re.I)) or region_of(location) == "United States"
+            _ADZUNA_CACHE[url] = result
+            return result
+        if status in ("dead", "error", "no_location"):
+            # Unproven or dead Adzuna pages never enter the public lists.
+            _ADZUNA_LOCATION[url] = ""
+            _ADZUNA_CACHE[url] = True
+            return True
     result = False
     raw = ""
     for attempt in range(3):
@@ -666,6 +782,8 @@ def eligible(csv_path, as_of):
             continue
         if re.sub(r"^https?://", "", url).split("/")[0].lower() in US_ONLY_HOSTS:
             continue
+        if (r.get("company") or "").strip().lower() in US_ONLY_COMPANIES:
+            continue
         if "careers.airbnb.com" in url and page_says_us(url):
             continue
         if "jobs.ashbyhq.com" in url and ashby_says_us(url):
@@ -676,6 +794,10 @@ def eligible(csv_path, as_of):
         if "\ufffd" in ((r.get("title") or "") + (r.get("location") or "") + (r.get("company") or "")):
             continue
         reg = region_of(r.get("location"), r.get("title"))
+        if "adzuna." in url and (_ADZUNA_LOCATION.get(url) or "").strip():
+            # Adzuna's UK lane can carry Canadian, Australian or US adverts;
+            # the detail-page location is the proof. Use it for the section.
+            reg = region_of(_ADZUNA_LOCATION[url])
         if reg is None or reg == "United States":
             continue
         # "Remote" with no country is the weakest claim in the list, so read

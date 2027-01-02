@@ -69,15 +69,35 @@ def pct(part, whole):
     return round(100.0 * part / whole, 1) if whole else 0.0
 
 
-def parse_roles(md_text):
+def parse_roles(md_text, lookup=None):
+    """Parse free-role bullets from either the generated or editorial free markdown.
+
+    The editorial pass rewrites bullets as prose ("**Title** @ Company. Remote
+    Canada, posted 1 January. ... - URL"), so use the verified full CSV row for
+    title/company/region/posted when a lookup is supplied.
+    """
     roles = []
     for line in md_text.splitlines():
-        if not line.startswith("- "):
+        if not line.startswith("- **"):
             continue
         m = re.match(r"^- \*\*(.+?)\*\* @ (.+)$", line)
         if not m:
             continue
         title, rest = m.group(1).strip(), m.group(2).strip()
+        url_match = re.search(r" - (https?://\S+)\s*$", rest)
+        if not url_match:
+            continue
+        url = url_match.group(1).strip()
+        if lookup and url in lookup:
+            row = lookup[url]
+            roles.append({
+                "title": (row.get("title") or title).strip(),
+                "company": (row.get("company") or "").strip(),
+                "region": (row.get("region") or "").strip(),
+                "posted": (row.get("posted") or "").strip(),
+                "url": url,
+            })
+            continue
         m2 = re.match(r"^(.*?)(?: \[pay shown\])? \((.+), posted (\d{4}-\d{2}-\d{2})\) - (https?://\S+)$", rest)
         if not m2:
             continue
@@ -188,9 +208,13 @@ def build_feed(day):
     gone = sum(1 for r in hist if r.get("last_seen") != day)
 
     free_md_path = DATA / ("newsletter_free_%s.md" % day)
-    free_roles = parse_roles(free_md_path.read_text(encoding="utf-8")) if free_md_path.exists() else []
     full_csv = DATA / ("newsletter_full_%s.csv" % day)
-    active_non_us = sum(1 for _ in open(full_csv, encoding="utf-8")) - 1 if full_csv.exists() else 0
+    full_lookup = {}
+    if full_csv.exists():
+        for row in csv.DictReader(open(full_csv, encoding="utf-8")):
+            full_lookup[(row.get("url") or "").strip()] = row
+    free_roles = parse_roles(free_md_path.read_text(encoding="utf-8"), full_lookup) if free_md_path.exists() else []
+    active_non_us = len(full_lookup)
     ledger_path = DATA / "newsletter_sent.json"
     new_today = 0
     if ledger_path.exists():

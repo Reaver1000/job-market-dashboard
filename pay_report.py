@@ -5,9 +5,13 @@ question of every posting: does the advert state actual pay, before you apply?
 
 Three signals, counted separately:
 
-1. STRUCTURED: Ashby exposes a compensation object when the employer filled it
-   (Greenhouse's list endpoint carries no compensation at all; Lever and
-   Workable showed none on the watchlisted boards).
+1. STRUCTURED: the employer filled the board's own pay field. Ashby exposes a
+   compensation object (asked for with includeCompensation=true), Greenhouse
+   returns pay_input_ranges only when the request adds pay_transparency=true,
+   and Lever carries a salaryRange object on some postings. Workable showed
+   none on the watchlisted boards. (Corrected 1 Jan 2027: before that the
+   Greenhouse and Lever fields were never requested, see
+   data/pay_correction_2027-01-01.md.)
 2. TEXT: the description contains a money figure big enough to be a salary
    (10,000+ or the 50k form), in any of the common European and US formats,
    including German "50.000 - 60.000 EUR" style.
@@ -117,13 +121,55 @@ def ashby_comp_string(comp):
     return ""
 
 
+def greenhouse_comp_string(job):
+    """pay_input_ranges on a Greenhouse job. Only returned when the board URL
+    carries pay_transparency=true; without it the key is absent."""
+    ranges = job.get("pay_input_ranges") or []
+    if not isinstance(ranges, list):
+        return ""
+    parts = []
+    for r in ranges:
+        if not isinstance(r, dict):
+            continue
+        lo, hi = r.get("min_cents"), r.get("max_cents")
+        if lo is None and hi is None:
+            continue
+        try:
+            lo_s = "{:,}".format(int(round(int(lo) / 100))) if lo is not None else ""
+            hi_s = "{:,}".format(int(round(int(hi) / 100))) if hi is not None else ""
+        except (TypeError, ValueError):
+            continue
+        span = ("%s-%s" % (lo_s, hi_s)).strip("-")
+        title = (r.get("title") or "").strip()
+        parts.append((" ".join(x for x in (r.get("currency_type") or "", span, title) if x)).strip())
+    return "; ".join(parts)
+
+
+def lever_comp_string(job):
+    """salaryRange on a Lever posting: min and max are in whole currency units."""
+    sr = job.get("salaryRange")
+    if not isinstance(sr, dict):
+        return ""
+    lo, hi = sr.get("min"), sr.get("max")
+    if lo is None and hi is None:
+        return ""
+    try:
+        lo_s = "{:,}".format(int(round(float(lo)))) if lo is not None else ""
+        hi_s = "{:,}".format(int(round(float(hi)))) if hi is not None else ""
+    except (TypeError, ValueError):
+        return ""
+    span = ("%s-%s" % (lo_s, hi_s)).strip("-")
+    return " ".join(x for x in (sr.get("currency") or "", span, sr.get("interval") or "") if x).strip()
+
+
 def fetch_board(prov, slug):
     """Return [(title, url, posted, description, structured)] or None on failure."""
     try:
         if prov == "greenhouse":
-            data = get_json("https://boards-api.greenhouse.io/v1/boards/%s/jobs?content=true" % slug)
+            data = get_json("https://boards-api.greenhouse.io/v1/boards/%s/jobs?content=true&pay_transparency=true" % slug)
             return [(j.get("title") or "", j.get("absolute_url") or "",
-                     str(j.get("updated_at") or "")[:10], strip_html(j.get("content") or ""), "")
+                     str(j.get("updated_at") or "")[:10], strip_html(j.get("content") or ""),
+                     greenhouse_comp_string(j))
                     for j in data.get("jobs", [])]
         if prov == "ashby":
             data = get_json("https://api.ashbyhq.com/posting-api/job-board/%s?includeCompensation=true" % slug)
@@ -143,7 +189,8 @@ def fetch_board(prov, slug):
                     except Exception:
                         pass
                 out.append((j.get("text") or "", j.get("hostedUrl") or "",
-                            posted, strip_html(j.get("descriptionPlain") or j.get("description") or ""), ""))
+                            posted, strip_html(j.get("descriptionPlain") or j.get("description") or ""),
+                            lever_comp_string(j)))
             return out
         data = get_json("https://apply.workable.com/api/v1/widget/accounts/%s?details=true" % slug)
         return [(j.get("title") or "", j.get("url") or "",
@@ -223,10 +270,11 @@ def main():
     structured_n = sum(1 for r in rows if r["structured_pay"])
     print("\n== the structured signal ==")
     print("  ads with employer-filled structured pay: %d of %d (%.1f%%)" % (structured_n, total, pct(structured_n)))
-    ash = [r for r in rows if r["provider"] == "ashby"]
-    if ash:
-        a = sum(1 for r in ash if r["structured_pay"])
-        print("  ashby only: %d of %d (%.1f%%)" % (a, len(ash), 100.0 * a / len(ash)))
+    for prov in ("greenhouse", "ashby", "lever", "workable"):
+        sub = [r for r in rows if r["provider"] == prov]
+        if sub:
+            a = sum(1 for r in sub if r["structured_pay"])
+            print("  %-12s %d of %d (%.1f%%)" % (prov, a, len(sub), 100.0 * a / len(sub)))
 
     cur = {"EUR": 0, "USD": 0, "GBP": 0}
     for r in rows:
